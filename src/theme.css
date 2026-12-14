@@ -1,0 +1,326 @@
+@theme {
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;
+  --color-text-subtle: #8b919a;
+
+  /* Semantic aliases over the loaded theme vars (themes win; the values
+     below are only the no-theme fallback). */
+  --color-canvas: var(--color-canvas, var(--color-background, #191a19));
+  --color-surface: var(--color-surface, var(--color-card, #212221));
+  --color-surface-elevated: var(--color-surface-elevated, #2a2b2a);
+  --color-line: var(--color-line, var(--input-border-color, #353735));
+  --color-fg: var(--color-fg, var(--color-workbench-foreground, #eceeec));
+  --color-fg-secondary: var(--color-fg-secondary, var(--color-text-secondary, #adb1ad));
+  --color-fg-disabled: var(--color-fg-disabled, #6f736f);
+  --color-accent-on: var(--color-accent-on, var(--color-button-primary-foreground, #141600));
+  --color-changed: var(--color-changed, #5cc8ff);
+  --color-error: var(--color-error, #ff6b6b);
+  --color-warning: var(--color-warning, #f5b942);
+  --color-success: var(--color-success, #3dd68c);
+
+  --text-body: 13px;
+  --text-body--line-height: 1.4;
+  --text-label: 12px;
+  --text-label--line-height: 1.3;
+  --text-title-sm: 16px;
+  --text-title-lg: 20px;
+  --control-height: 32px;
+
+  --container-8xl: 88rem;
+
+  --tracking-display: -0.022em;
+  --tracking-title: -0.011em;
+  --tracking-eyebrow: 0.06em;
+  --leading-display: 1.05;
+  --leading-title: 1.25;
+
+  --material-blur: 20px;
+  --material-saturate: 180%;
+
+  --radius-field: var(--field-border-radius, 6px);
+  --radius-field-inner: calc(var(--field-border-radius, 6px) - 3px);
+  --radius-control: 6px;
+  --radius-panel: 10px;
+  --radius-surface: 12px;
+  --shadow-menu: 0 10px 15px -3px rgb(0 0 0 / 0.25), 0 4px 6px -4px rgb(0 0 0 / 0.25);
+  --shadow-panel: 0 20px 25px -5px rgb(0 0 0 / 0.25), 0 8px 10px -6px rgb(0 0 0 / 0.25);
+  --shadow-modal: 0 25px 50px -12px rgb(0 0 0 / 0.35);
+  --text-caption: 11px;
+  --text-caption--letter-spacing: 0.014em;
+  --text-micro: 10px;
+  --text-micro--letter-spacing: 0.02em;
+  --duration-fast: 100ms;
+  --duration-base: 150ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --color-background: var(--color-background, #191a19);
+  --color-primary-dark: var(--color-primary-dark, #212221);
+  --color-text-secondary: var(--color-text-secondary, #adb1ad);
+  --color-primary: var(--color-primary, #c5f32c);
+  --color-primary-alt: var(--color-primary-alt, #d4f94a);
+  --color-text-muted: var(--color-text-muted, #d5d7d8);
+  --color-text-prominent: var(--color-text-prominent, #eceeec);
+  --color-accent: var(--color-accent, #c5f32c);
+  --color-accent-hover: var(--color-accent-hover, #d4f94a);
+  --color-card: var(--color-card, #212221);
+  --color-card-background: var(--color-card-background, #212221);
+
+  --color-woodsmoke-50: #fafafa;
+  --color-woodsmoke-100: #f4f5f5;
+  --color-woodsmoke-200: #e5e6e6;
+  --color-woodsmoke-300: #d5d7d7;
+  --color-woodsmoke-400: #a3a8a8;
+  --color-woodsmoke-500: #737878;
+  --color-woodsmoke-600: #545959;
+  --color-woodsmoke-700: #404545;
+  --color-woodsmoke-800: #282929;
+  --color-woodsmoke-900: #1b1d1d;
+  --color-woodsmoke-950: #090b0b;
+
+  --color-pelorous-50: #eefcfd;
+  --color-pelorous-100: #d4f5f9;
+  --color-pelorous-200: #aee9f3;
+  --color-pelorous-300: #76d8ea;
+  --color-pelorous-400: #37bed9;
+  --color-pelorous-500: #1fb5d6;
+  --color-pelorous-600: #1a81a0;
+  --color-pelorous-700: #1c6882;
+  --color-pelorous-800: #1f566b;
+  --color-pelorous-900: #1e485b;
+  --color-pelorous-950: #0e2f3e;
+}
+
+:root {
+  --color-background: #191a19;
+  --color-primary-dark: #212221;
+  --color-text-secondary: #adb1ad;
+  --color-text-subtle: #8b919a;
+  --color-primary: #c5f32c;
+  --color-primary-alt: #d4f94a;
+  --color-text-muted: #d5d7d8;
+  --color-text-prominent: #eceeec;
+  --color-accent: #c5f32c;
+  --color-accent-hover: #d4f94a;
+  --color-card: #212221;
+  --color-card-background: #212221;
+  --card-background: #212221;
+
+  /* Semantic tokens: alias the loaded theme vars, requested palette is
+     only the fallback. Elevated is derived so any theme gets a step up. */
+  --color-canvas: var(--color-background);
+  --color-surface: var(--color-card);
+  --color-surface-elevated: color-mix(in srgb, var(--color-card) 72%, var(--color-input-background, #2a2b2a));
+  --color-line: var(--input-border-color, #353735);
+  --color-fg: var(--color-workbench-foreground);
+  --color-fg-secondary: var(--color-text-secondary);
+  --color-fg-disabled: #6f736f;
+  --color-accent-on: var(--color-button-primary-foreground, #141600);
+  --color-changed: #5cc8ff;
+  --color-error: #ff6b6b;
+  --color-warning: #f5b942;
+  --color-success: #3dd68c;
+  --control-height: 32px;
+
+  --color-workbench-background: var(--color-background, #1a1a1a);
+  --color-workbench-foreground: var(--color-text-prominent, #fbfbfb);
+  --color-button-primary-background: var(--color-accent, #20e28e);
+  --color-button-primary-foreground: var(--color-background, #1a1a1a);
+  --color-button-primary-hover-background: var(--color-accent-hover, #69e7b0);
+  --color-button-primary-active-background: #9ec41f;
+  --color-button-primary-border-color: #00000000;
+  --color-button-secondary-background: var(--color-card, #242424);
+  --color-button-secondary-foreground: var(--color-text-prominent, #fbfbfb);
+  --color-button-secondary-hover-background: #2e2e2e;
+  --color-button-secondary-active-background: #1f1f1f;
+  --color-button-secondary-border-color: #404040;
+  --color-button-outline-foreground: var(--color-text-muted, #d5d7d8);
+  --color-button-outline-hover-background: #242424;
+  --color-button-outline-active-background: #2e2e2e;
+  --color-button-outline-border-color: #404040;
+  --color-button-outline-hover-border-color: var(--color-accent, #20e28e);
+  --color-button-ghost-foreground: var(--color-text-muted, #d5d7d8);
+  --color-button-ghost-hover-background: #242424;
+  --color-button-ghost-active-background: #2e2e2e;
+  --button-ghost-hover-background: #242424;
+  --button-ghost-active-background: #2e2e2e;
+
+  --color-checkbox-background: #282828;
+  --color-checkbox-foreground: var(--color-text-prominent, #fbfbfb);
+  --color-checkbox-checked-background: var(--color-accent, #20e28e);
+  --color-checkbox-checked-foreground: var(--color-background, #1a1a1a);
+  --color-checkbox-border: #404040;
+  --color-checkbox-checked-border: var(--color-accent, #20e28e);
+
+  --color-switch-background: #404040;
+  --color-switch-foreground: var(--color-text-prominent, #fbfbfb);
+  --color-switch-border-color: #404040;
+  --color-switch-thumb-background: var(--color-text-muted, #d5d7d8);
+  --color-switch-active-background: var(--color-accent, #20e28e);
+  --color-switch-active-foreground: var(--color-background, #1a1a1a);
+  --color-switch-active-border-color: var(--color-accent, #20e28e);
+  --color-switch-active-thumb-background: var(--color-background, #1a1a1a);
+
+  --color-radio-background: #282828;
+  --color-radio-foreground: var(--color-text-prominent, #fbfbfb);
+  --color-radio-border-color: #404040;
+  --color-radio-active-background: var(--color-accent, #20e28e);
+  --color-radio-active-foreground: var(--color-background, #1a1a1a);
+  --color-radio-active-border-color: var(--color-accent, #20e28e);
+
+  --color-input-background: #282828;
+  --color-input-foreground: #fbfbfb;
+  --color-input-placeholder: #9ba2ab;
+  --color-input-border-color: #353735;
+  --color-input-focus-border-color: var(--color-accent, #20e28e);
+  --color-input-border-radius: 6px;
+  --focus-ring-color: var(--color-accent, #20e28e);
+  --focus-ring-offset: var(--color-background, #1a1a1a);
+
+  --color-selection-background: rgba(197, 243, 44, 0.2);
+  --color-selection-foreground: var(--color-text-prominent, #fbfbfb);
+  --color-selection-border-color: var(--color-accent, #20e28e);
+
+  --color-statusbar-background: var(--color-background, #1a1a1a);
+  --color-statusbar-foreground: var(--color-text-muted, #d5d7d8);
+  --color-statusbar-border-color: #404040;
+
+  --color-code-background: var(--color-background, #1a1a1a);
+  --color-code-foreground: var(--color-text-prominent, #fbfbfb);
+  --color-code-comment: #737373;
+  --color-code-string: #6ee7b7;
+  --color-code-number: #facc15;
+  --color-code-keyword: var(--color-accent, #20e28e);
+  --color-code-operator: var(--color-text-muted, #d5d7d8);
+  --color-code-punctuation: #94a3b8;
+  --color-code-property: #f472b6;
+  --color-code-constant: #c084fc;
+  --color-code-function: #38bdf8;
+  --color-code-modifier: #86efac;
+  --color-code-tag: #f472b6;
+
+  --button-primary-bg: var(--color-button-primary-background);
+  --button-primary-fg: var(--color-button-primary-foreground);
+  --button-primary-background: var(--color-button-primary-background);
+  --button-primary-foreground: var(--color-button-primary-foreground);
+  --button-primary-hover-background: var(--color-button-primary-hover-background);
+  --button-primary-active-background: var(--color-button-primary-active-background);
+  --button-primary-border-color: var(--color-button-primary-border-color);
+  --button-secondary-background: var(--color-button-secondary-background);
+  --button-secondary-foreground: var(--color-button-secondary-foreground);
+  --button-secondary-hover-background: var(--color-button-secondary-hover-background);
+  --button-secondary-active-background: var(--color-button-secondary-active-background);
+  --button-secondary-border-color: var(--color-button-secondary-border-color);
+  --outline-foreground: var(--color-button-outline-foreground);
+  --outline-hover-background: var(--color-button-outline-hover-background);
+  --outline-active-background: var(--color-button-outline-active-background);
+  --outline-border-color: var(--color-button-outline-border-color);
+  --outline-hover-border-color: var(--color-button-outline-hover-border-color);
+  --ghost-foreground: var(--color-button-ghost-foreground);
+  --ghost-hover-background: var(--color-button-ghost-hover-background);
+  --ghost-active-background: var(--color-button-ghost-active-background);
+
+  --checkbox-background: var(--color-checkbox-background);
+  --checkbox-foreground: var(--color-checkbox-foreground);
+  --checkbox-checked-background: var(--color-checkbox-checked-background);
+  --checkbox-checked-foreground: var(--color-checkbox-checked-foreground);
+  --checkbox-border: var(--color-checkbox-border);
+  --checkbox-checked-border: var(--color-checkbox-checked-border);
+
+  --switch-background: var(--color-switch-background);
+  --switch-foreground: var(--color-switch-foreground);
+  --switch-border-color: var(--color-switch-border-color);
+  --switch-thumb-background: var(--color-switch-thumb-background);
+  --switch-active-background: var(--color-switch-active-background);
+  --switch-active-foreground: var(--color-switch-active-foreground);
+  --switch-active-border-color: var(--color-switch-active-border-color);
+  --switch-active-thumb-background: var(--color-switch-active-thumb-background);
+
+  --radio-background: var(--color-radio-background);
+  --radio-foreground: var(--color-radio-foreground);
+  --radio-border-color: var(--color-radio-border-color);
+  --radio-active-background: var(--color-radio-active-background);
+  --radio-active-foreground: var(--color-radio-active-foreground);
+  --radio-active-border-color: var(--color-radio-active-border-color);
+
+  --input-background: var(--color-input-background);
+  --input-foreground: var(--color-input-foreground);
+  --input-placeholder: var(--color-input-placeholder);
+  --input-border-color: var(--color-input-border-color);
+  --input-focus-border-color: var(--color-input-focus-border-color);
+  --field-border-radius: var(--color-input-border-radius, 6px);
+  --input-border-radius: var(--field-border-radius);
+
+  --selection-background: var(--color-selection-background);
+  --selection-foreground: var(--color-selection-foreground);
+  --selection-border-color: var(--color-selection-border-color);
+
+  --statusbar-background: var(--color-statusbar-background);
+  --statusbar-foreground: var(--color-statusbar-foreground);
+  --statusbar-border-color: var(--color-statusbar-border-color);
+
+  --code-background: var(--color-code-background);
+  --code-foreground: var(--color-code-foreground);
+  --code-comment: var(--color-code-comment);
+  --code-string: var(--color-code-string);
+  --code-number: var(--color-code-number);
+  --code-keyword: var(--color-code-keyword);
+  --code-operator: var(--color-code-operator);
+  --code-punctuation: var(--color-code-punctuation);
+  --code-property: var(--color-code-property);
+  --code-constant: var(--color-code-constant);
+  --code-function: var(--color-code-function);
+  --code-modifier: var(--color-code-modifier);
+  --code-tag: var(--color-code-tag);
+
+  --background: var(--color-background, #1a1a1a);
+  --foreground: var(--color-workbench-foreground, #fbfbfb);
+  --workbench-background: var(--color-background, #1a1a1a);
+  --workbench-foreground: var(--color-workbench-foreground, #fbfbfb);
+
+  --editor-background: var(--color-background, #1a1a1a);
+  --editor-foreground: var(--color-workbench-foreground, #fbfbfb);
+  --editor-tab-size: 2;
+  --editor-line-height: 1.65;
+
+  --ui-font-scale: 1;
+  --mono-font-scale: 1;
+  --mono-font-size: calc(13.5px * var(--mono-font-scale, 1));
+
+  --toaster-background: var(--color-card, #242424);
+  --toaster-foreground: var(--color-workbench-foreground, #fbfbfb);
+  --toaster-border: #404040;
+  --toaster-radius: var(--field-border-radius, 6px);
+  --toaster-close-button-bg: var(--toaster-background, #202220);
+  --toaster-close-button-border: var(--toaster-border, #2e2e33);
+  --toaster-close-button-text: var(--toaster-foreground, #e5e6e6);
+
+  --app-titlebar-height: 2.5rem;
+
+  --z-drawer: 40;
+  --z-dialog: 50;
+  --z-titlebar: 60;
+
+  --drawer-background: var(--workbench-background, var(--color-background, #1a1a1a));
+  --drawer-foreground: var(--workbench-foreground, var(--color-workbench-foreground, #fbfbfb));
+  --drawer-border: var(--input-border-color, #404040);
+  --drawer-handle: var(--color-text-muted, #e2e2e4);
+  --drawer-overlay: rgba(0, 0, 0, 0.6);
+
+  --activitybar-background: var(--color-background, #1a1a1a);
+  --activitybar-foreground: var(--color-workbench-foreground, #fbfbfb);
+  --activitybar-inactive-foreground: var(--color-text-muted, #a3a8a8);
+  --activitybar-border: var(--input-border-color, #2e2e33);
+  --activitybar-active-border: var(--color-accent, #20e28e);
+  --activitybar-badge-background: var(--color-accent, #20e28e);
+  --activitybar-badge-foreground: var(--color-background, #1a1a1a);
+
+  --material-chrome-background: color-mix(in srgb, var(--color-background, #1a1a1a) 72%, transparent);
+  --material-panel-background: color-mix(in srgb, var(--drawer-background, var(--color-background, #1a1a1a)) 82%, transparent);
+  --material-edge-highlight: rgb(255 255 255 / 0.08);
+
+  /* Scrollbar (neutral secondary scale: normal -> lighter hover -> lightest active) */
+  --scrollbar-track: transparent;
+  --scrollbar-handle: #4a4a4a;
+  --scrollbar-handle-hover: #666666;
+  --scrollbar-handle-active: #8a8a8a;
+}

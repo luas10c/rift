@@ -1,0 +1,11 @@
+id = "rift.engine-skyfire-548"
+publisher = "rift"
+verified = true
+name = "Project SkyFire 5.4.8 Engine"
+version = "0.0.1"
+description = "Suporte ao Project SkyFire para o World of Warcraft Mists of Pandaria 5.4.8 (build 18414)."
+kind = "engine"
+
+[[contributes.engines]]
+spec = "engine.json"
+engine = "skyfire-548"

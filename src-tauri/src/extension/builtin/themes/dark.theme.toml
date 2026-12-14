@@ -1,0 +1,342 @@
+id = "rift.theme-dark"
+identifier = "dark"
+publisher = "rift"
+name = "Dark Theme"
+verified = true
+version = "0.0.1"
+description = "Balanced dark theme for Rift — inverted counterpart of Light, same vivid cyan primary."
+
+# Dark — inverted counterpart of the Light builtin: same cyan primary
+# ramp (#06B6D4 rest with dark text, #22D3EE hover, #0891B2 active;
+# accent #22D3EE readable on dark surfaces) over a neutral dark ramp
+# that mirrors Light's layered whites step for step.
+
+[[colors.workbench]]
+background = "#17181A"
+foreground = "#F2F2F0"
+
+[[colors.button]]
+primaryBackground = "#06B6D4"
+primaryForeground = "#0B0B0D"
+primaryHoverBackground = "#22D3EE"
+primaryActiveBackground = "#0891B2"
+primaryBorderColor = "#00000000"
+
+secondaryBackground = "#222427"
+secondaryForeground = "#F2F2F0"
+secondaryHoverBackground = "#2A2C30"
+secondaryActiveBackground = "#1E2023"
+secondaryBorderColor = "#2E3033"
+
+outlineForeground = "#C9C9CE"
+outlineHoverBackground = "#222427"
+outlineActiveBackground = "#26282B"
+outlineBorderColor = "#2E3033"
+outlineHoverBorderColor = "#3A3D42"
+
+ghostForeground = "#9C9CA3"
+ghostHoverBackground = "#202226"
+ghostActiveBackground = "#26282B"
+
+[[colors.checkbox]]
+background = "#1C1E20"
+foreground = "#F2F2F0"
+checkedBackground = "#06B6D4"
+checkedForeground = "#0B0B0D"
+border = "#3A3D42"
+checkedBorder = "#06B6D4"
+
+[[colors.switch]]
+background = "#2E3033"
+foreground = "#F2F2F0"
+borderColor = "#3A3D42"
+thumbBackground = "#8A8A92"
+activeBackground = "#06B6D4"
+activeForeground = "#0B0B0D"
+activeBorderColor = "#06B6D4"
+activeThumbBackground = "#0B0B0D"
+
+[[colors.radio]]
+background = "#1C1E20"
+foreground = "#F2F2F0"
+borderColor = "#3A3D42"
+activeBackground = "#06B6D4"
+activeForeground = "#0B0B0D"
+activeBorderColor = "#06B6D4"
+
+[[colors.input]]
+background = "#1C1E20"
+foreground = "#F2F2F0"
+placeholder = "#8A8A92"
+borderColor = "#2E3033"
+focusBorderColor = "#22D3EE"
+borderRadius = "6px"
+
+[[colors.selection]]
+background = "#06B6D4"
+foreground = "#0B0B0D"
+borderColor = "#06B6D4"
+
+[[colors.scrollbar]]
+track = "#17181A"
+thumb = "#3A3D42"
+thumbHover = "#4A4E55"
+thumbActive = "#22D3EE"
+
+[[colors.statusBar]]
+background = "#101214"
+foreground = "#9C9CA3"
+borderColor = "#232527"
+
+[[colors.code]]
+background = "#121416"
+foreground = "#F2F2F0"
+comment = "#8A8A92"
+string = "#4ADE80"
+number = "#FBBF24"
+keyword = "#22D3EE"
+operator = "#C9C9CE"
+punctuation = "#9C9CA3"
+property = "#F472B6"
+constant = "#FCA85C"
+
+[[colors.editor]]
+background = "#17181A"
+foreground = "#F2F2F0"
+
+[[colors.toaster]]
+background = "#26282B"
+foreground = "#F2F2F0"
+border = "#2E3033"
+
+[[colors.tokenColors]]
+scope = "comment"
+settings.foreground = "#8A8A92"
+settings.fontStyle = "italic"
+
+[[colors.tokenColors]]
+scope = "keyword"
+settings.foreground = "#22D3EE"
+settings.fontStyle = "bold"
+
+[[colors.tokenColors]]
+scope = ["entity.name.function", "entity.name.method", "support.function"]
+settings.foreground = "#A78BFA"
+
+[[colors.tokenColors]]
+scope = ["constant.numeric", "number"]
+settings.foreground = "#FBBF24"
+
+[[colors.tokenColors]]
+scope = "string"
+settings.foreground = "#4ADE80"
+
+[[colors.tokenColors]]
+scope = ["variable.other.property", "entity.name.tag", "meta.property-name"]
+settings.foreground = "#F472B6"
+
+[[colors.tokenColors]]
+scope = "constant"
+settings.foreground = "#FCA85C"
+
+[[colors.tokenColors]]
+scope = "keyword.operator"
+settings.foreground = "#C9C9CE"
+
+[[colors.tokenColors]]
+scope = "punctuation"
+settings.foreground = "#9C9CA3"
+
+# ─── Design-system tokens (CSS custom properties) ───────────────────────────
+[colors.tokens]
+
+# Primary
+color-primary = "#22D3EE"
+color-primary-hover = "#67E8F9"
+color-primary-active = "#06B6D4"
+color-primary-muted = "#0C2B33"
+color-primary-foreground = "#0B0B0D"
+
+# Secondary
+color-secondary = "#0E7490"
+color-secondary-hover = "#155E75"
+color-secondary-text = "#FFFFFF"
+color-secondary-muted = "#0E2A33"
+
+# Accent
+color-accent = "#22D3EE"
+color-accent-hover = "#67E8F9"
+
+# Background
+color-background = "#17181A"
+color-background-elevated = "#1F2124"
+color-background-subtle = "#101214"
+color-primary-alt = "#67E8F9"
+
+# Surfaces
+color-surface = "#1F2124"
+color-surface-secondary = "#1C1E20"
+color-surface-elevated = "#26282B"
+color-surface-hover = "#2A2C30"
+color-card = "#1F2124"
+color-card-background = "#1F2124"
+card-background = "#1F2124"
+color-card-elevated = "#26282B"
+color-card-hover = "#2A2C30"
+color-section = "#1A1C1F"
+color-section-elevated = "#1F2124"
+color-input = "#1C1E20"
+
+# Borders
+color-border = "#2E3033"
+color-border-subtle = "#232527"
+color-border-strong = "#3A3D42"
+color-border-hover = "#4A4E55"
+color-border-focus = "#22D3EE"
+color-primary-dark = "#1F2124"
+
+# Typography
+color-text-title = "#FFFFFF"
+color-text-primary = "#F2F2F0"
+color-text-secondary = "#C9C9CE"
+color-text-muted = "#9C9CA3"
+color-text-subtle = "#7E7E86"
+color-text-disabled = "#55555C"
+color-text-inverse = "#17181A"
+color-workbench-foreground = "#F2F2F0"
+color-text-prominent = "#FFFFFF"
+
+# Buttons
+color-button-primary-background = "#06B6D4"
+color-button-primary-foreground = "#0B0B0D"
+color-button-primary-hover-background = "#22D3EE"
+color-button-primary-active-background = "#0891B2"
+color-button-primary-border-color = "#00000000"
+color-button-secondary-background = "#222427"
+color-button-secondary-foreground = "#F2F2F0"
+color-button-secondary-hover-background = "#2A2C30"
+color-button-secondary-active-background = "#1E2023"
+color-button-secondary-border-color = "#2E3033"
+
+# Checkboxes / switches / radios / inputs
+color-checkbox-background = "#1C1E20"
+color-checkbox-foreground = "#F2F2F0"
+color-checkbox-checked-background = "#06B6D4"
+color-checkbox-checked-foreground = "#0B0B0D"
+color-checkbox-border = "#3A3D42"
+color-checkbox-checked-border = "#06B6D4"
+color-switch-background = "#2E3033"
+color-switch-foreground = "#F2F2F0"
+color-switch-border-color = "#3A3D42"
+color-switch-thumb-background = "#8A8A92"
+color-switch-active-background = "#06B6D4"
+color-switch-active-foreground = "#0B0B0D"
+color-switch-active-border-color = "#06B6D4"
+color-switch-active-thumb-background = "#0B0B0D"
+color-radio-background = "#1C1E20"
+color-radio-foreground = "#F2F2F0"
+color-radio-border-color = "#3A3D42"
+color-radio-active-background = "#06B6D4"
+color-radio-active-foreground = "#0B0B0D"
+color-radio-active-border-color = "#06B6D4"
+color-input-background = "#1C1E20"
+color-input-foreground = "#F2F2F0"
+color-input-placeholder = "#8A8A92"
+color-input-border-color = "#2E3033"
+color-input-focus-border-color = "#22D3EE"
+
+# Selection
+color-selection-background = "#06B6D4"
+color-selection-foreground = "#0B0B0D"
+color-selection-border-color = "#06B6D4"
+
+# Scrollbars
+color-scrollbar-track = "#17181A"
+color-scrollbar-thumb = "#3A3D42"
+color-scrollbar-thumb-hover = "#4A4E55"
+color-scrollbar-thumb-active = "#22D3EE"
+
+# Status bar
+color-statusbar-background = "#101214"
+color-statusbar-foreground = "#9C9CA3"
+color-statusbar-border-color = "#232527"
+
+# Editor / code
+color-code-background = "#121416"
+color-code-foreground = "#F2F2F0"
+color-code-comment = "#8A8A92"
+color-code-string = "#4ADE80"
+color-code-number = "#FBBF24"
+color-code-keyword = "#22D3EE"
+color-code-operator = "#C9C9CE"
+color-code-punctuation = "#9C9CA3"
+color-code-property = "#F472B6"
+color-code-constant = "#FCA85C"
+color-code-function = "#A78BFA"
+color-code-modifier = "#2DD4BF"
+color-code-tag = "#F472B6"
+editor-background = "#17181A"
+editor-foreground = "#F2F2F0"
+
+# Toast / overlays
+color-toaster-background = "#26282B"
+color-toaster-foreground = "#F2F2F0"
+color-toaster-border = "#2E3033"
+
+# Workbench
+color-workbench-background = "#17181A"
+color-button-border-color = "#2E3033"
+field-border-radius = "6px"
+input-border-radius = "6px"
+color-input-border-radius = "6px"
+
+# Raw design-system tokens (as CSS custom properties)
+background = "#17181A"
+background-secondary = "#101214"
+background-elevated = "#1F2124"
+background-subtle = "#101214"
+surface = "#1F2124"
+surface-secondary = "#1C1E20"
+surface-elevated = "#26282B"
+surface-hover = "#2A2C30"
+card = "#1F2124"
+card-elevated = "#26282B"
+card-hover = "#2A2C30"
+section = "#1A1C1F"
+section-secondary = "#1C1E20"
+section-elevated = "#1F2124"
+input = "#1C1E20"
+border = "#2E3033"
+border-subtle = "#232527"
+border-strong = "#3A3D42"
+border-hover = "#4A4E55"
+border-focus = "#22D3EE"
+text-primary = "#F2F2F0"
+text-secondary = "#C9C9CE"
+text-muted = "#9C9CA3"
+text-subtle = "#7E7E86"
+text-disabled = "#55555C"
+text-inverse = "#17181A"
+heading = "#FFFFFF"
+primary = "#22D3EE"
+primary-hover = "#67E8F9"
+primary-active = "#06B6D4"
+secondary = "#0E7490"
+secondary-hover = "#155E75"
+accent = "#22D3EE"
+button-primary = "#06B6D4"
+button-primary-hover = "#22D3EE"
+button-primary-active = "#0891B2"
+button-primary-text = "#0B0B0D"
+button-secondary = "#222427"
+button-secondary-hover = "#2A2C30"
+button-secondary-text = "#F2F2F0"
+chart-primary = "#22D3EE"
+chart-secondary = "#0891B2"
+chart-tertiary = "#FBBF24"
+
+# Shadows
+shadow-card = "0 4px 16px rgba(0,0,0,.35)"
+shadow-elevated = "0 12px 32px rgba(0,0,0,.4)"
+shadow-floating = "0 20px 48px rgba(0,0,0,.5)"
+shadow-primary-glow = "0 0 24px rgba(6,182,212,.25)"

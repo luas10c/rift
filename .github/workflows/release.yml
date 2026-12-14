@@ -1,0 +1,131 @@
+name: Release
+
+on:
+  release:
+    types:
+      - created
+
+concurrency:
+  group: release-${{ github.event.release.tag_name }}
+  cancel-in-progress: false
+
+jobs:
+  release:
+    if: ${{ !github.event.release.prerelease || startsWith(github.event.release.tag_name, 'v') }}
+
+    permissions:
+      contents: write
+
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: Linux-x86_64
+            platform: 'ubuntu-latest' # for Tauri v1 you could replace this with ubuntu-20.04.
+            target: x86_64-unknown-linux-gnu
+            arch: x64
+
+          - name: Linux-ARM64
+            platform: 'ubuntu-24.04-arm'
+            target: aarch64-unknown-linux-gnu
+            arch: arm64
+
+          - name: macOS-Apple
+            platform: 'macos-latest' # for Arm based macs (M1 and above).
+            target: aarch64-apple-darwin
+            arch: arm64
+
+          - name: macOS-Intel
+            platform: 'macos-15-intel' # for Intel based macs.
+            target: x86_64-apple-darwin
+            arch: x64
+
+          - name: Windows-x86_64
+            platform: 'windows-latest'
+            target: x86_64-pc-windows-msvc
+            arch: x64
+            portable: true
+
+          - name: Windows-Arm
+            platform: 'windows-11-arm'
+            target: aarch64-pc-windows-msvc
+            arch: arm64
+            portable: true
+
+    name: ${{ matrix.name }}
+    runs-on: ${{ matrix.platform }}
+    env:
+      TAG: ${{ github.event.release.tag_name }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.release.tag_name }}
+
+      - name: Rust setup
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: ${{ matrix.target }}
+
+      - name: Rust cache
+        uses: swatinem/rust-cache@v2
+        with:
+          workspaces: 'src-tauri -> target'
+
+      - name: Install dependencies (ubuntu only)
+        if: matrix.platform == 'ubuntu-latest' || matrix.platform == 'ubuntu-24.04-arm'
+        # You can remove libayatana-appindicator3-dev if you don't use the system tray feature.
+        # If you want to use the tray icon you need to install "libappindicator3-dev"
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y build-essential \
+            curl \
+            wget \
+            file \
+            libwebkit2gtk-4.1-dev \
+            libssl-dev \
+            librsvg2-dev \
+            libayatana-appindicator3-dev \
+            patchelf \
+            xdg-utils
+
+          if [ -x /bin/xdg-open ] && [ ! -e /usr/bin/xdg-open ]; then
+            sudo ln -s /bin/xdg-open /usr/bin/xdg-open
+          fi
+
+          command -v xdg-open
+          ls -l /usr/bin/xdg-open
+
+      - name: Use Node.js 26.x
+        uses: actions/setup-node@v7
+        with:
+          node-version: 26.x
+          cache: 'npm'
+
+      - name: Install frontend dependencies
+        # If you don't have `beforeBuildCommand` configured you may want to build your frontend here too.
+        run: npm ci
+
+      - name: Build the app
+        uses: tauri-apps/tauri-action@v1
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
+          TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
+        with:
+          tagName: ${{ github.event.release.tag_name || github.ref_name }}
+          releaseName: 'v__VERSION__' # the action automatically replaces __VERSION__ with the app version.
+          releaseDraft: true
+          prerelease: ${{ github.event.release.prerelease || false }}
+          args: --target ${{ matrix.target }}
+
+      - name: Upload portable .exe (Windows)
+        if: matrix.portable == true
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $src = "src-tauri/target/${{ matrix.target }}/release/Rift.exe"
+          $dst = "Rift_${env:TAG}_${{ matrix.arch }}-portable.exe"
+          Copy-Item $src $dst
+          gh release upload $env:TAG $dst --clobber

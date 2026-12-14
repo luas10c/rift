@@ -1,0 +1,67 @@
+{
+  "$schema": "../node_modules/@tauri-apps/cli/config.schema.json",
+  "productName": "Rift",
+  "mainBinaryName": "Rift",
+  "version": "0.0.1",
+  "identifier": "com.rift",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist",
+    "devUrl": "http://localhost:1420"
+  },
+  "plugins": {
+    "updater": {
+      "endpoints": [
+        "https://github.com/luas10c/rift/releases/latest/download/latest.json"
+      ],
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDc5NEQzMjZBMEU1RTAwOTYKUldTV0FGNE9hakpOZWMvbko0aVB4YjBVbHJHM3JUQzMxQjNFR2FiZm1sL01TU1dJU2VzSXlPTFUK",
+      "windows": {
+        "installMode": "passive"
+      }
+    }
+  },
+  "app": {
+    "withGlobalTauri": false,
+    "windows": [
+      {
+        "decorations": false,
+        "transparent": true,
+        "fullscreen": false,
+        "title": "Rift",
+        "minHeight": 600,
+        "minWidth": 800,
+        "center": true,
+        "visible": false,
+        "height": 800,
+        "width": 1200
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' asset: https://asset.localhost http://asset.localhost data: blob:; font-src 'self' data:; connect-src 'self' ipc: http://ipc.localhost; object-src 'none'; base-uri 'self'; form-action 'none'",
+      "assetProtocol": {
+        "enable": true,
+        "scope": ["$APPCONFIG/ressources/icons/**"]
+      }
+    }
+  },
+  "bundle": {
+    "active": true,
+    "publisher": "Rift Inc.",
+    "category": "Games",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "windows": {
+      "webviewInstallMode": {
+        "type": "downloadBootstrapper"
+      }
+    },
+    "createUpdaterArtifacts": true,
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,8 @@
+id = "rift.discord-presence"
+publisher = "rift"
+verified = true
+name = "Discord Presence"
+version = "0.0.1"
+description = "Discord Rich Presence for Rift."
+kind = "discordPresence"
+entrypoint = "extension.js"

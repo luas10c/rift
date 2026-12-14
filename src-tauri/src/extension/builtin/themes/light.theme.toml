@@ -1,0 +1,345 @@
+id = "rift.theme-light"
+identifier = "light"
+publisher = "rift"
+name = "Light Theme"
+verified = true
+version = "0.0.1"
+description = "Balanced light theme for Rift — layered whites and soft warm grays with vivid cyan accent."
+
+# Light — balanced whites ramp. Canvas #FAFAF7, surfaces #FFFFFF/#F4F4F0,
+# subtle #F0EFEB, borders kept low-contrast (#E3E2DB normal / #ECEBE6 subtle). Text ramp is deliberately dark for contrast: primary
+# #0B0B0D (19.7:1 on white), secondary #2E2E33 (12.3:1 on canvas), muted
+# #55555C and subtle #606068 stay above AA (4.5:1) on every surface.
+# Primary fill cyan #06B6D4 (same ramp as the Dark builtin) with dark text
+# (8.1:1); accent/focus/keyword keep the deeper #0E7490, which stays
+# readable as text on light surfaces (5.4:1) where #06B6D4 drops to 2.4:1.
+
+[[colors.workbench]]
+background = "#FAFAF7"
+foreground = "#0B0B0D"
+
+[[colors.button]]
+primaryBackground = "#06B6D4"
+primaryForeground = "#0B0B0D"
+primaryHoverBackground = "#22D3EE"
+primaryActiveBackground = "#0891B2"
+primaryBorderColor = "#00000000"
+
+secondaryBackground = "#FFFFFF"
+secondaryForeground = "#0B0B0D"
+secondaryHoverBackground = "#F1F1EE"
+secondaryActiveBackground = "#E9E9E4"
+secondaryBorderColor = "#E3E2DB"
+
+outlineForeground = "#2E2E33"
+outlineHoverBackground = "#F1F1EE"
+outlineActiveBackground = "#E9E9E4"
+outlineBorderColor = "#E3E2DB"
+outlineHoverBorderColor = "#C8C7BF"
+
+ghostForeground = "#55555C"
+ghostHoverBackground = "#F1F1EE"
+ghostActiveBackground = "#E9E9E4"
+
+[[colors.checkbox]]
+background = "#FFFFFF"
+foreground = "#0B0B0D"
+checkedBackground = "#06B6D4"
+checkedForeground = "#0B0B0D"
+border = "#D4D3CB"
+checkedBorder = "#06B6D4"
+
+[[colors.switch]]
+background = "#DEDDD6"
+foreground = "#0B0B0D"
+borderColor = "#D4D3CB"
+thumbBackground = "#FFFFFF"
+activeBackground = "#06B6D4"
+activeForeground = "#0B0B0D"
+activeBorderColor = "#06B6D4"
+activeThumbBackground = "#0B0B0D"
+
+[[colors.radio]]
+background = "#FFFFFF"
+foreground = "#0B0B0D"
+borderColor = "#D4D3CB"
+activeBackground = "#06B6D4"
+activeForeground = "#0B0B0D"
+activeBorderColor = "#06B6D4"
+
+[[colors.input]]
+background = "#FFFFFF"
+foreground = "#0B0B0D"
+placeholder = "#6A6A71"
+borderColor = "#E3E2DB"
+focusBorderColor = "#0E7490"
+borderRadius = "6px"
+
+[[colors.selection]]
+background = "#06B6D4"
+foreground = "#0B0B0D"
+borderColor = "#06B6D4"
+
+[[colors.scrollbar]]
+track = "#FAFAF7"
+thumb = "#C6C5BF"
+thumbHover = "#AFADA4"
+thumbActive = "#8A8A90"
+
+[[colors.statusBar]]
+background = "#F0EFEB"
+foreground = "#3F3F45"
+borderColor = "#E7E6E0"
+
+[[colors.code]]
+background = "#FFFFFF"
+foreground = "#0B0B0D"
+comment = "#55555C"
+string = "#15803D"
+number = "#B45309"
+keyword = "#0E7490"
+operator = "#2E2E33"
+punctuation = "#55555C"
+property = "#BE185D"
+constant = "#9A3412"
+
+[[colors.editor]]
+background = "#FFFFFF"
+foreground = "#0B0B0D"
+
+[[colors.toaster]]
+background = "#FFFFFF"
+foreground = "#0B0B0D"
+border = "#E3E2DB"
+
+[[colors.tokenColors]]
+scope = "comment"
+settings.foreground = "#55555C"
+settings.fontStyle = "italic"
+
+[[colors.tokenColors]]
+scope = "keyword"
+settings.foreground = "#0E7490"
+settings.fontStyle = "bold"
+
+[[colors.tokenColors]]
+scope = ["entity.name.function", "entity.name.method", "support.function"]
+settings.foreground = "#7C3AED"
+
+[[colors.tokenColors]]
+scope = ["constant.numeric", "number"]
+settings.foreground = "#B45309"
+
+[[colors.tokenColors]]
+scope = "string"
+settings.foreground = "#15803D"
+
+[[colors.tokenColors]]
+scope = ["variable.other.property", "entity.name.tag", "meta.property-name"]
+settings.foreground = "#BE185D"
+
+[[colors.tokenColors]]
+scope = "constant"
+settings.foreground = "#9A3412"
+
+[[colors.tokenColors]]
+scope = "keyword.operator"
+settings.foreground = "#2E2E33"
+
+[[colors.tokenColors]]
+scope = "punctuation"
+settings.foreground = "#55555C"
+
+# ─── Design-system tokens (CSS custom properties) ───────────────────────────
+[colors.tokens]
+
+# Primary
+color-primary = "#0E7490"
+color-primary-hover = "#155E75"
+color-primary-active = "#164E63"
+color-primary-muted = "#CFFAFE"
+color-primary-foreground = "#FFFFFF"
+
+# Secondary
+color-secondary = "#0E7490"
+color-secondary-hover = "#155E75"
+color-secondary-text = "#FFFFFF"
+color-secondary-muted = "#E0F5F9"
+
+# Accent
+color-accent = "#0E7490"
+color-accent-hover = "#0891B2"
+
+# Background
+color-background = "#FAFAF7"
+color-background-elevated = "#FFFFFF"
+color-background-subtle = "#F0EFEB"
+color-primary-alt = "#155E75"
+
+# Surfaces
+color-surface = "#FFFFFF"
+color-surface-secondary = "#F4F4F0"
+color-surface-elevated = "#FFFFFF"
+color-surface-hover = "#F1F1EE"
+color-card = "#FFFFFF"
+color-card-background = "#FFFFFF"
+card-background = "#FFFFFF"
+color-card-elevated = "#FFFFFF"
+color-card-hover = "#F1F1EE"
+color-section = "#FFFFFF"
+color-section-elevated = "#F4F4F0"
+color-input = "#FFFFFF"
+
+# Borders
+color-border = "#E3E2DB"
+color-border-subtle = "#ECEBE6"
+color-border-strong = "#D4D3CB"
+color-border-hover = "#C8C7BF"
+color-border-focus = "#0E7490"
+color-primary-dark = "#F0EFEB"
+
+# Typography
+color-text-title = "#0B0B0D"
+color-text-primary = "#0B0B0D"
+color-text-secondary = "#2E2E33"
+color-text-muted = "#55555C"
+color-text-subtle = "#606068"
+color-text-disabled = "#9C9CA3"
+color-text-inverse = "#FFFFFF"
+color-workbench-foreground = "#0B0B0D"
+color-text-prominent = "#0B0B0D"
+
+# Buttons
+color-button-primary-background = "#06B6D4"
+color-button-primary-foreground = "#0B0B0D"
+color-button-primary-hover-background = "#22D3EE"
+color-button-primary-active-background = "#0891B2"
+color-button-primary-border-color = "#00000000"
+color-button-secondary-background = "#FFFFFF"
+color-button-secondary-foreground = "#0B0B0D"
+color-button-secondary-hover-background = "#F1F1EE"
+color-button-secondary-active-background = "#E9E9E4"
+color-button-secondary-border-color = "#E3E2DB"
+
+# Checkboxes / switches / radios / inputs
+color-checkbox-background = "#FFFFFF"
+color-checkbox-foreground = "#0B0B0D"
+color-checkbox-checked-background = "#06B6D4"
+color-checkbox-checked-foreground = "#0B0B0D"
+color-checkbox-border = "#D4D3CB"
+color-checkbox-checked-border = "#06B6D4"
+color-switch-background = "#DEDDD6"
+color-switch-foreground = "#0B0B0D"
+color-switch-border-color = "#D4D3CB"
+color-switch-thumb-background = "#FFFFFF"
+color-switch-active-background = "#06B6D4"
+color-switch-active-foreground = "#0B0B0D"
+color-switch-active-border-color = "#06B6D4"
+color-switch-active-thumb-background = "#0B0B0D"
+color-radio-background = "#FFFFFF"
+color-radio-foreground = "#0B0B0D"
+color-radio-border-color = "#D4D3CB"
+color-radio-active-background = "#06B6D4"
+color-radio-active-foreground = "#0B0B0D"
+color-radio-active-border-color = "#06B6D4"
+color-input-background = "#FFFFFF"
+color-input-foreground = "#0B0B0D"
+color-input-placeholder = "#6A6A71"
+color-input-border-color = "#E3E2DB"
+color-input-focus-border-color = "#0E7490"
+
+# Selection
+color-selection-background = "#06B6D4"
+color-selection-foreground = "#0B0B0D"
+color-selection-border-color = "#06B6D4"
+
+# Scrollbars
+color-scrollbar-track = "#FAFAF7"
+color-scrollbar-thumb = "#C6C5BF"
+color-scrollbar-thumb-hover = "#AFADA4"
+color-scrollbar-thumb-active = "#8A8A90"
+
+# Status bar
+color-statusbar-background = "#F0EFEB"
+color-statusbar-foreground = "#3F3F45"
+color-statusbar-border-color = "#E7E6E0"
+
+# Editor / code
+color-code-background = "#FFFFFF"
+color-code-foreground = "#0B0B0D"
+color-code-comment = "#55555C"
+color-code-string = "#15803D"
+color-code-number = "#B45309"
+color-code-keyword = "#0E7490"
+color-code-operator = "#2E2E33"
+color-code-punctuation = "#55555C"
+color-code-property = "#BE185D"
+color-code-constant = "#9A3412"
+color-code-function = "#7C3AED"
+color-code-modifier = "#0F766E"
+color-code-tag = "#BE185D"
+editor-background = "#FFFFFF"
+editor-foreground = "#0B0B0D"
+
+# Toast / overlays
+color-toaster-background = "#FFFFFF"
+color-toaster-foreground = "#0B0B0D"
+color-toaster-border = "#E3E2DB"
+
+# Workbench
+color-workbench-background = "#FAFAF7"
+color-button-border-color = "#E3E2DB"
+field-border-radius = "6px"
+input-border-radius = "6px"
+color-input-border-radius = "6px"
+
+# Raw design-system tokens (as CSS custom properties)
+background = "#FAFAF7"
+background-secondary = "#F0EFEB"
+background-elevated = "#FFFFFF"
+background-subtle = "#F0EFEB"
+surface = "#FFFFFF"
+surface-secondary = "#F4F4F0"
+surface-elevated = "#FFFFFF"
+surface-hover = "#F1F1EE"
+card = "#FFFFFF"
+card-elevated = "#FFFFFF"
+card-hover = "#F1F1EE"
+section = "#FFFFFF"
+section-secondary = "#F4F4F0"
+section-elevated = "#F4F4F0"
+input = "#FFFFFF"
+border = "#E3E2DB"
+border-subtle = "#ECEBE6"
+border-strong = "#D4D3CB"
+border-hover = "#C8C7BF"
+border-focus = "#0E7490"
+text-primary = "#0B0B0D"
+text-secondary = "#2E2E33"
+text-muted = "#55555C"
+text-subtle = "#606068"
+text-disabled = "#9C9CA3"
+text-inverse = "#FFFFFF"
+heading = "#0B0B0D"
+primary = "#0E7490"
+primary-hover = "#155E75"
+primary-active = "#164E63"
+secondary = "#0E7490"
+secondary-hover = "#155E75"
+accent = "#0E7490"
+button-primary = "#06B6D4"
+button-primary-hover = "#22D3EE"
+button-primary-active = "#0891B2"
+button-primary-text = "#0B0B0D"
+button-secondary = "#FFFFFF"
+button-secondary-hover = "#F1F1EE"
+button-secondary-text = "#0B0B0D"
+chart-primary = "#0891B2"
+chart-secondary = "#0F766E"
+chart-tertiary = "#B45309"
+
+# Shadows
+shadow-card = "0 1px 3px rgba(27,27,30,.08), 0 4px 16px rgba(27,27,30,.06)"
+shadow-elevated = "0 8px 32px rgba(27,27,30,.12)"
+shadow-floating = "0 16px 48px rgba(27,27,30,.16)"
+shadow-primary-glow = "0 0 24px rgba(6,182,212,.20)"

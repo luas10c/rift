@@ -1,0 +1,11 @@
+id = "rift.engine-cmangos-wotlk"
+publisher = "rift"
+verified = true
+name = "CMaNGOS WoTLK Engine"
+version = "0.0.1"
+description = "Suporte ao CMaNGOS WoTLK para o World of Warcraft 3.3.5a (build 12340)."
+kind = "engine"
+
+[[contributes.engines]]
+spec = "engine.json"
+engine = "cmangos-wotlk"

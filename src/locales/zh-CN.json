@@ -1,0 +1,5198 @@
+{
+  "common": {
+    "portraits": {
+      "creature": "NPC 头像",
+      "quest": "任务头像",
+      "gameobject": "游戏对象头像"
+    },
+    "lineAffected_one": "已影响 {{count}} 行 · {{mode}}。",
+    "lineAffected_other": "已影响 {{count}} 行 · {{mode}}。",
+    "cancel": "取消",
+    "fileDropzone": {
+      "prompt": "将文件拖到此处或点击浏览",
+      "replace": "点击以替换文件",
+      "clear": "清除 {{label}}"
+    },
+    "unsavedChanges": {
+      "title": "放弃更改？",
+      "description": "对此条目所做的更改将被放弃。",
+      "continueEditing": "继续编辑",
+      "saveDraft": "保存草稿",
+      "discardChanges": "放弃更改",
+      "discard": "放弃更改",
+      "restoreDraft": "恢复草稿",
+      "pendingChanges_one": "{{count}} 项待处理更改",
+      "pendingChanges_other": "{{count}} 项待处理更改",
+      "unsavedDraft": "未保存的草稿",
+      "savedDraft": "已保存的草稿",
+      "autosaving": "正在保存…",
+      "autosavedAt": "草稿已于 {{time}} 保存",
+      "autosaveError": "草稿保存出错",
+      "inlineBannerLabel": "草稿恢复",
+      "inlineDraftAvailable": "此条目有来自 {{time}} 的未保存更改。",
+      "conflictWarning": "自保存此草稿以来，服务器上的记录已发生变化。",
+      "restoreAction": "恢复",
+      "restoreAnyway": "仍然恢复",
+      "discardAction": "放弃",
+      "discardAllAction": "全部放弃",
+      "recoveryDialogTitle": "发现待处理草稿",
+      "recoveryDialogDescription": "之前会话中的未保存编辑已保留在磁盘上。请选择恢复或放弃。",
+      "noPendingDrafts": "没有待处理草稿。",
+      "recoveryToastTitle_one": "发现 {{count}} 份待处理草稿",
+      "recoveryToastTitle_other": "发现 {{count}} 份待处理草稿",
+      "recoveryToastDescription": "点击以查看、恢复或放弃待处理的编辑。",
+      "reviewDraftsAction": "查看",
+      "corruptRecoveredTitle": "草稿数据库已恢复",
+      "orphanConnection": "已移除的连接（孤立）",
+      "otherConnectionHint": "（另一个连接）",
+      "newEntryBadge": "新建条目",
+      "untitledDraft": "未命名草稿",
+      "confirmDiscardOneTitle": "放弃草稿？",
+      "confirmDiscardAllTitle": "放弃所有草稿？",
+      "confirmDiscardDescription": "这将永久移除已保存的草稿。",
+      "entityTypes": {
+        "item": "物品",
+        "creature": "生物",
+        "quest": "任务",
+        "gameobject": "游戏对象"
+      },
+      "savedDraftDescription": "您可以离开，稍后从资源管理器中继续编辑。"
+    },
+    "fieldHelpLabel": "字段信息：{{field}}",
+    "loading": "正在加载…",
+    "close": "关闭",
+    "code": "代码",
+    "codeWithLang": "{{lang}} 代码",
+    "colorPicker": {
+      "saturation": "颜色饱和度",
+      "saturationValue": "饱和度 {{value}}%",
+      "value": "颜色明度",
+      "brightness": "颜色亮度",
+      "brightnessValue": "亮度 {{value}}%",
+      "format": "颜色格式",
+      "code": "颜色代码"
+    },
+    "referenceEntry": {
+      "emptyPrompt": "输入引用编号以在此预览掉落组。",
+      "loading": "正在加载引用…",
+      "errorTitle": "无法查询数据库",
+      "errorHint": "请检查此数据库中是否存在 reference_loot_template 表。",
+      "retry": "重试",
+      "notFoundTitle": "未找到引用 {{entry}}",
+      "notFoundBefore": "在",
+      "notFoundAfter": "中没有此条目的记录。",
+      "refresh": "刷新",
+      "refreshAria": "刷新引用",
+      "heading": "引用",
+      "itemCount_one": "{{count}} 件物品",
+      "itemCount_other": "{{count}} 件物品",
+      "viewDetails": "查看引用详情",
+      "viewReference": "查看引用 {{value}}"
+    },
+    "save": "保存",
+    "add": "添加",
+    "edit": "编辑",
+    "delete": "删除",
+    "remove": "移除",
+    "refresh": "刷新",
+    "test": "测试",
+    "testing": "测试中...",
+    "active": "已启用",
+    "copied": "已复制"
+  },
+  "form": {
+    "incrementValue": "增加值",
+    "decrementValue": "减少值",
+    "selectOption": "选择",
+    "options": "选项",
+    "searchOptions": "搜索…",
+    "noResults": "无结果",
+    "changed": "已更改",
+    "revertField": "恢复为原始值",
+    "originalValue": "原始值：{{value}}",
+    "none": "无",
+    "loadingRecord": "正在加载记录…",
+    "idLoading": "正在查询…",
+    "idNotFound": "未找到",
+    "idError": "查询失败",
+    "pickId": "查找 {{label}}",
+    "addRow": "添加",
+    "removeRow": "移除第 {{index}} 行",
+    "showColumnNames": "显示列名",
+    "collapseSearchPanel": "折叠搜索面板",
+    "expandSearchPanel": "展开搜索面板",
+    "collapseResults": "折叠结果",
+    "expandResults": "展开结果",
+    "listView": "列表视图",
+    "tableView": "完整表格",
+    "columns": "列",
+    "hideColumn": "隐藏列",
+    "addColumn": "添加列",
+    "collapsePanel": "折叠面板",
+    "expandPanel": "展开面板",
+    "expandEditorPanel": "展开编辑器面板",
+    "reorderRow": "拖动以重新排序第 {{index}} 行（或使用 ↑/↓ 键）"
+  },
+  "sqlQuery": {
+    "title": "合并后的 SQL 查询",
+    "modifiedTables_one": "{{count}} 个已修改的表",
+    "modifiedTables_other": "{{count}} 个已修改的表",
+    "commands_one": "{{count}} 条命令",
+    "commands_other": "{{count}} 条命令",
+    "noPending": "此实体的标签页中没有待处理的更改。",
+    "modeBatch": "增量 (UPDATE)",
+    "modeFull": "完整 (DELETE + INSERT)",
+    "modeSwitch": "在完整和增量 SQL 模式之间切换",
+    "copySql": "复制 SQL",
+    "executing": "正在执行…",
+    "executeAll": "全部执行",
+    "executeSql": "执行 SQL",
+    "allTables": "全部 ({{count}})",
+    "noQueryTitle": "无待处理查询",
+    "noQueryDescription": "在此实体的任意标签页中修改字段——所有查询都会按表分组显示在这里，方便您一并查看、复制或运行。",
+    "viewerDescription": "根据表单更改生成的 SQL",
+    "fullSql": "完整 SQL",
+    "close": "关闭",
+    "executeAria": "在数据库中执行",
+    "viewerTitle": "查询"
+  },
+  "confirm": {
+    "deleteTitle": "执行 DELETE 语句？",
+    "deleteDescription": "这将运行 DELETE 语句（{{label}}）。在插入新版本之前，现有行将被删除。",
+    "executeAnyway": "仍然执行"
+  },
+  "commandPalette": {
+    "placeholder": "搜索或运行命令…",
+    "noResults": "未找到命令",
+    "openPalette": "打开命令面板",
+    "groups": {
+      "navigation": "导航",
+      "application": "应用程序",
+      "connection": "连接"
+    }
+  },
+  "itemEditor": {
+    "sections": {
+      "basic": "基础",
+      "requirements": "需求",
+      "stats": "属性",
+      "damage": "伤害",
+      "resistances": "抗性",
+      "spells": "法术",
+      "sockets": "插槽",
+      "misc": "杂项"
+    },
+    "sectionIndex": "分区",
+    "addStat": "添加属性",
+    "addSpell": "添加法术",
+    "addSocket": "添加插槽",
+    "addDamage": "添加伤害",
+    "newItem": "新建物品",
+    "closeTab": "关闭标签页 {{label}}",
+    "openDocuments": "打开的文档",
+    "preview": "预览",
+    "sql": "SQL",
+    "inspector": "检查器",
+    "collapseInspector": "折叠检查器",
+    "reviewSql": "审查 SQL",
+    "execute": "执行",
+    "executing": "正在执行…",
+    "noChanges": "无更改",
+    "connectionLostDrafts": "连接不可用 — 已禁用执行；更改将自动保存为草稿。",
+    "lootDescriptions": {
+      "item": "打开/使用此物品时掉落的物品（item_loot_template · Entry = 物品）。",
+      "disenchant": "分解此物品获得的物品（disenchant_loot_template · Entry = 物品的 DisenchantID）。",
+      "prospecting": "选矿此矿石获得的物品（prospecting_loot_template · Entry = 矿石物品编号）。",
+      "milling": "研磨此草药获得的物品（milling_loot_template · Entry = 草药物品编号）。",
+      "reference": "按引用共享的物品（reference_loot_template · Entry = 引用 ID）。"
+    },
+    "derivedWeaponDamageHint": "MoP 5.4.8 根据物品等级、品质和攻击速度计算武器伤害（item_template 中没有 dmg_min1/dmg_max1 字段）。",
+    "weaponDpsLabel": "每秒伤害",
+    "weaponSpeedLabel": "速度 (秒)",
+    "tabs": {
+      "Template": "模板",
+      "Item Loot": "物品掉落",
+      "Disenchant Loot": "分解掉落",
+      "Prospecting Loot": "选矿掉落",
+      "Milling Loot": "研磨掉落",
+      "Reference Loot": "引用掉落",
+      "Enchantment": "附魔",
+      "Looted From": "掉落来源",
+      "Sold By": "出售商人",
+      "Involved in": "关联项",
+      "Locales": "本地化"
+    },
+    "meta": {
+      "class": "类别",
+      "inventoryType": "装备部位",
+      "itemLevel": "物品等级",
+      "requiredLevel": "需要等级",
+      "quality": "品质"
+    },
+    "lootTitles": {
+      "item": "物品掉落",
+      "disenchant": "分解掉落",
+      "prospecting": "选矿掉落",
+      "milling": "研磨掉落",
+      "reference": "引用掉落"
+    }
+  },
+  "bitmask": {
+    "all": "全部 ({{count}})",
+    "selectedFilter": "已选 ({{count}})",
+    "openEditor": "打开标志编辑器",
+    "closeEditor": "关闭标志编辑器",
+    "editTitle": "编辑标志",
+    "searchFlags": "搜索标志",
+    "searchPlaceholder": "按名称、描述、位号、十进制或十六进制搜索…",
+    "selectAll": "全选",
+    "invert": "反选",
+    "clear": "清除",
+    "unknownBits": "未映射 {{value}}",
+    "unknownBitsTitle": "超出已知标志范围的位。切换时会保留；仅“清除”会将掩码归零。",
+    "flagsGroup": "标志列表",
+    "noSelected": "未选择任何标志",
+    "noFlagsFound": "未找到标志",
+    "noSelectedHint": "返回“全部”以启用标志。",
+    "noFoundHint": "请尝试其他关键词、位号、十进制或十六进制。",
+    "clearSearch": "清除搜索",
+    "done": "完成",
+    "more": "+{{count}} 更多",
+    "none": "无",
+    "value": "值",
+    "flagTitle": "{{label}} — 十进制：{{decimal}} · 十六进制：{{hex}}"
+  },
+  "templateFields": {
+    "aiName": "AI Name",
+    "allowableClasses": "可用职业",
+    "allowableRaces": "可用种族",
+    "ammoType": "弹药类型",
+    "arcaneResistance": "奥术抗性",
+    "area": "区域",
+    "areadescription": "区域描述",
+    "armor": "护甲",
+    "armorDamageModifier": "护甲伤害修正",
+    "armormodifier": "护甲修正",
+    "bagFamily": "背包类型",
+    "baseattacktime": "基础攻击间隔",
+    "basevariance": "基础波动",
+    "block": "格挡",
+    "bonding": "绑定",
+    "buyCount": "购买数量",
+    "buyPrice": "购买价格",
+    "castbarcaption": "Castbar Caption",
+    "category": "类别",
+    "categoryCooldown": "类别冷却",
+    "charges": "充能次数",
+    "class": "大类",
+    "containerSlots": "背包格数",
+    "cooldown": "冷却时间",
+    "creatureimmunitiesid": "Immunities ID",
+    "damageType1": "伤害类型 1",
+    "damageType2": "伤害类型 2",
+    "damagemodifier": "伤害修正",
+    "delay": "攻击速度",
+    "detectionRange": "Detection Range",
+    "difficultyEntry1": "难度条目 1",
+    "difficultyEntry2": "难度条目 2",
+    "difficultyEntry3": "难度条目 3",
+    "disenchantId": "分解 ID",
+    "displayId": "显示 ID",
+    "dmgschool": "Damage School",
+    "duration": "持续时间",
+    "dynamicflags": "动态标志",
+    "exclusivegroup": "Exclusive Group",
+    "exp": "资料片",
+    "experiencemodifier": "经验值修正",
+    "faction": "阵营",
+    "family": "族系",
+    "fireResistance": "火焰抗性",
+    "flags": "标志",
+    "flagsCustom": "自定义标志",
+    "flagsExtra": "额外标志",
+    "flags3": "标志 3",
+    "statScalingFactor": "属性缩放系数",
+    "currencySubstitutionId": "替代货币 ID",
+    "currencySubstitutionCount": "替代货币数量",
+    "foodType": "食物类型",
+    "frostResistance": "冰霜抗性",
+    "gemProperties": "宝石属性",
+    "gossipMenuId": "对话菜单 ID",
+    "healthmodifier": "生命值修正",
+    "holidayId": "节日 ID",
+    "holyResistance": "神圣抗性",
+    "hoverheight": "悬浮高度",
+    "iconname": "图标",
+    "id": "ID",
+    "inhabitType": "Inhabit Type",
+    "inventoryType": "装备部位",
+    "itemLevel": "物品等级",
+    "itemLimitCategory": "物品限制类别",
+    "itemSet": "套装",
+    "itemdropquantityn": "Item Drop Quantity {{n}}",
+    "killcredit1": "Kill Credit 1",
+    "killcredit2": "Kill Credit 2",
+    "language": "语言",
+    "logdescription": "日志描述",
+    "logtitle": "日志标题",
+    "lootid": "Loot ID",
+    "manamodifier": "法力值修正",
+    "map": "地图",
+    "material": "材质",
+    "maxCount": "最大拥有数",
+    "maxDamage1": "最大伤害 1",
+    "maxDamage2": "最大伤害 2",
+    "maxDurability": "最大耐久度",
+    "maxMoneyLoot": "最大金币掉落",
+    "maxgold": "最多金币",
+    "maxlevel": "最高等级",
+    "mechanicImmuneMask": "机制免疫",
+    "minDamage1": "最小伤害 1",
+    "minDamage2": "最小伤害 2",
+    "minMoneyLoot": "最小金币掉落",
+    "mingold": "最少金币",
+    "minlevel": "最低等级",
+    "modelid1": "Model ID 1",
+    "modelid2": "Model ID 2",
+    "modelid3": "Model ID 3",
+    "modelid4": "Model ID 4",
+    "movementid": "移动 ID",
+    "movementtype": "移动类型",
+    "name": "名称",
+    "natureResistance": "自然抗性",
+    "nextquestid": "Next Quest ID",
+    "npcflag": "NPC 标志",
+    "objectivetextn": "目标文本 {{n}}",
+    "pageMaterial": "页面材质",
+    "pageText": "页面文本",
+    "petspelldataid": "宠物法术 ID",
+    "pickpocketloot": "Pickpocket Loot",
+    "ppmRate": "PPM 触发率",
+    "prequestid": "Previous Quest ID",
+    "quality": "品质",
+    "questcompletionlog": "完成日志",
+    "questdescription": "任务描述",
+    "questinfoid": "任务信息 ID",
+    "questlevel": "任务等级",
+    "questsortid": "区域 / 分类",
+    "questtype": "任务类型",
+    "randomProperty": "随机属性",
+    "randomSuffix": "随机后缀",
+    "rangeattacktime": "远程攻击间隔",
+    "rangedModRange": "远程修正射程",
+    "rangevariance": "远程波动",
+    "rank": "等级类型",
+    "regenhealth": "生命回复",
+    "requiredCityRank": "所需城市军衔",
+    "requiredDisenchantSkill": "所需分解技能",
+    "requiredHonorRank": "所需荣誉军衔",
+    "requiredLevel": "需求等级",
+    "requiredReputationFaction": "所需声望阵营",
+    "requiredReputationRank": "所需声望等级",
+    "requiredSkill": "所需技能",
+    "requiredSkillRank": "所需技能等级",
+    "requiredSpell": "所需法术",
+    "requiredfactionidn": "Required Faction {{n}}",
+    "requiredfactionvaluen": "Required Faction Value {{n}}",
+    "requireditemcountn": "Required Item Count {{n}}",
+    "requirednpcorgocountn": "需要 NPC/GO 数量 {{n}}",
+    "requirednpcorgon": "需要 NPC/GO {{n}}",
+    "requiredplayerkills": "需要击杀玩家",
+    "resistance1": "Holy Resistance",
+    "resistance2": "Fire Resistance",
+    "resistance3": "Nature Resistance",
+    "resistance4": "Frost Resistance",
+    "resistance5": "Shadow Resistance",
+    "resistance6": "Arcane Resistance",
+    "rewardamountn": "奖励数量 {{n}}",
+    "rewardarenapoints": "竞技场点数",
+    "rewardchoiceitemquantityn": "可选奖励数量 {{n}}",
+    "rewardfactionid": "奖励声望阵营 ID",
+    "rewardfactionoverride": "声望覆盖值",
+    "rewardfactionvalue": "声望值",
+    "rewardhonor": "奖励荣誉",
+    "rewardkillhonor": "击杀荣誉",
+    "rewardmoneydifficulty": "金钱难度",
+    "rewardnextquest": "后续任务",
+    "rewardspell": "奖励法术",
+    "rewardtalents": "奖励天赋",
+    "rewardtitle": "奖励头衔",
+    "rewardxpdifficulty": "经验难度",
+    "scale": "缩放",
+    "scalingStatDistribution": "动态属性分布",
+    "scalingStatValue": "动态属性值",
+    "scriptName": "脚本名称",
+    "sellPrice": "出售价格",
+    "shadowResistance": "暗影抗性",
+    "sheathType": "收鞘方式",
+    "size": "大小",
+    "skinloot": "Skinning Loot",
+    "socketBonus": "插槽奖励",
+    "socketNColor": "插槽 {{n}} 颜色",
+    "socketNContent": "插槽 {{n}} 内容",
+    "soundOverrideSubclass": "音效覆盖子类",
+    "specialflags": "Special Flags",
+    "speedFlight": "Flight Speed",
+    "speedRun": "奔跑速度",
+    "speedSwim": "Swim Speed",
+    "speedWalk": "行走速度",
+    "spell1": "法术 1",
+    "spell2": "法术 2",
+    "spell3": "法术 3",
+    "spell4": "法术 4",
+    "spell5": "法术 5",
+    "spell6": "法术 6",
+    "spell7": "法术 7",
+    "spell8": "法术 8",
+    "spellNId": "法术 {{n}} ID",
+    "stackable": "最大堆叠数",
+    "startQuest": "起始任务",
+    "statNType": "属性 {{n}} 类型",
+    "statNValue": "属性 {{n}} 数值",
+    "statsCount": "属性数量",
+    "subclass": "子类",
+    "suggestedgroupnum": "建议人数",
+    "timeallowed": "允许时间",
+    "totemCategory": "图腾类别",
+    "trainerClass": "Trainer Class",
+    "trainerRace": "Trainer Race",
+    "trainerType": "Trainer Type",
+    "trigger": "触发方式",
+    "type": "类型",
+    "typeFlags": "类型标志",
+    "unitClass": "职业",
+    "unitFlags": "单位标志",
+    "unitFlags2": "单位标志 2",
+    "unk1": "Unknown 1",
+    "unkint32": "Unknown Int32",
+    "vehicleid": "Vehicle ID",
+    "verifiedBuild": "已验证构建",
+    "zoneorsort": "区域或分类",
+    "statAllocation": "属性分配",
+    "statSocketCostMultiplier": "插槽系数",
+    "unk430_1": "Unk 430 (1)",
+    "unk430_2": "Unk 430 (2)",
+    "lockId": "锁 ID",
+    "racialleader": "种族领袖",
+    "startitem": "起始物品",
+    "requireditemidn": "Required Item {{n}}",
+    "requiredFactions": "Required Factions",
+    "itemdropn": "Item Drop {{n}}",
+    "rewardmoney": "奖励金钱",
+    "rewarditemn": "奖励物品 {{n}}",
+    "rewardchoiceitemidn": "可选奖励物品 {{n}}"
+  },
+  "contextMenu": {
+    "copy": "复制",
+    "cut": "剪切",
+    "paste": "粘贴",
+    "selectAll": "全选"
+  },
+  "titlebar": {
+    "brand": "Rift",
+    "screens": {
+      "home": "首页",
+      "newConnection": "新建连接",
+      "connections": "连接",
+      "extensions": "扩展",
+      "settings": "设置",
+      "creatures": "生物",
+      "items": "物品",
+      "quests": "任务",
+      "gameobjects": "游戏对象",
+      "smartai": "SmartAI",
+      "gossip": "对话",
+      "waypoints": "路径点",
+      "conditions": "条件"
+    },
+    "menu": {
+      "file": "文件",
+      "view": "视图",
+      "help": "帮助",
+      "newConnection": "新建连接",
+      "quit": "退出",
+      "extensions": "扩展",
+      "creatures": "生物",
+      "items": "物品",
+      "quests": "任务",
+      "gameObjects": "游戏对象",
+      "fullscreen": "全屏",
+      "smartai": "SmartAI",
+      "gossip": "对话",
+      "waypoints": "路径点",
+      "conditions": "条件"
+    },
+    "about": {
+      "title": "关于 Rift",
+      "description": "面向《魔兽世界》服务器的现代化编辑器（AzerothCore、TrinityCore 等）。",
+      "logoAlt": "Rift 徽标",
+      "closeAriaLabel": "关闭",
+      "version": "版本",
+      "commit": "提交",
+      "date": "日期",
+      "tauri": "Tauri",
+      "os": "操作系统",
+      "webview": "Webview",
+      "github": "GitHub",
+      "openGithubError": "无法打开 GitHub",
+      "copy": "复制",
+      "copiedBtn": "已复制！",
+      "copied": "信息已复制到剪贴板！",
+      "copyError": "复制到剪贴板失败。",
+      "close": "确定"
+    },
+    "menubarLabel": "主菜单"
+  },
+  "windowControls": {
+    "minimize": "最小化窗口",
+    "maximize": "最大化窗口",
+    "restore": "还原窗口",
+    "close": "关闭窗口"
+  },
+  "activityBar": {
+    "explorer": "资源管理器",
+    "connections": "连接",
+    "history": "查询历史",
+    "extensions": "扩展",
+    "manage": "管理",
+    "manageWithHint": "管理（设置）",
+    "settingsMenuLabel": "设置菜单",
+    "toolbarLabel": "活动栏",
+    "settings": "设置",
+    "shortcuts": "键盘快捷键",
+    "themes": "颜色主题",
+    "checkForUpdates": "检查更新…",
+    "about": "关于 Rift"
+  },
+  "themePicker": {
+    "title": "颜色主题",
+    "description": "选择界面的颜色主题。",
+    "searchPlaceholder": "选择颜色主题…",
+    "searchLabel": "筛选颜色主题",
+    "listLabel": "可用主题",
+    "empty": "未找到主题。",
+    "current": "当前",
+    "browseMore": "在扩展中浏览更多主题…",
+    "hintNavigate": "导航",
+    "hintApply": "应用",
+    "hintCancel": "取消",
+    "applyError": "应用主题失败。"
+  },
+  "statusBar": {
+    "loadingExtensions": "正在加载扩展…",
+    "connected": "已连接：",
+    "notConnected": "未连接",
+    "production": "生产环境",
+    "markProduction": "标记为生产环境",
+    "markDevelopment": "标记为开发环境",
+    "connectionTitle": "当前连接：{{name}}",
+    "noConnectionTitle": "无活动连接",
+    "disconnect": "断开连接",
+    "disconnecting": "正在断开…",
+    "disconnectTitle": "断开当前活动连接",
+    "newConnection": "新建连接",
+    "newConnectionTitle": "创建新连接",
+    "disconnectedToast": "已断开连接",
+    "disconnectedDescription": "数据库会话已关闭。",
+    "disconnectError": "断开连接时出错",
+    "discord": {
+      "connected": "已连接到 Discord",
+      "paused": "已暂停重新连接 Discord",
+      "reconnecting": "正在重新连接 Discord…",
+      "reconnectingIn": "{{seconds}} 秒后重新连接 Discord"
+    },
+    "updateReady": "重启以更新 ({{version}})",
+    "updateReadyTitle": "更新 v{{version}} 已准备好应用",
+    "switchConnection": "切换连接…",
+    "connectionSelectorAria": "当前连接：{{name}}。点击进行管理",
+    "connectionMenuLabel": "连接菜单",
+    "reconnectingLabel": "正在重连：",
+    "lostLabel": "连接已断开："
+  },
+  "boot": {
+    "restoringConnection": "正在恢复连接…"
+  },
+  "filtersDrawer": {
+    "title": "筛选器",
+    "description": "调整条件以细化表格内容。",
+    "clear": "清除筛选器",
+    "noActive": "无活动筛选器",
+    "oneActive": "1 个活动筛选器",
+    "manyActive": "{{count}} 个活动筛选器",
+    "close": "关闭筛选器",
+    "contentLabel": "筛选内容",
+    "handleLabel": "拖动或点击以关闭筛选器"
+  },
+  "donation": {
+    "eyebrow": "支持项目",
+    "title": "一杯咖啡让 Rift 持续前进",
+    "description": "Rift 是免费的，由一名开发者利用业余时间构建。如果它已经为您节省了在服务器数据库中翻找的大量时间，请一杯咖啡是表达感谢的简单方式——也能支持后续功能的持续开发。",
+    "note": "在 Buy Me a Coffee 页面上，您可以自由选择金额——一杯或多杯。",
+    "donateButton": "前往 Buy Me a Coffee 赞助",
+    "notNow": "以后再说",
+    "githubAriaLabel": "打开项目 GitHub",
+    "followUs": "关注我们",
+    "discordAriaLabel": "打开 Rift Discord 服务器",
+    "joinCommunity": "加入社区",
+    "errorToast": "无法打开赞助页面"
+  },
+  "settings": {
+    "title": "设置",
+    "subtitle": "调整 Rift 的外观和行为。更改会立即生效并保存至 `config.toml`。",
+    "contentLabel": "设置",
+    "navLabel": "设置分类",
+    "navGroups": {
+      "general": "常规",
+      "workspace": "工作区",
+      "system": "系统"
+    },
+    "navSearchEmpty": "未找到设置项",
+    "sections": {
+      "language": {
+        "title": "语言",
+        "description": "选择界面语言。更改将立即生效。",
+        "rowTitle": "界面语言",
+        "rowDescription": "菜单、界面、消息和提示文本。",
+        "portuguese": "Português",
+        "english": "English",
+        "picker": {
+          "searchPlaceholder": "搜索语言…",
+          "searchLabel": "搜索语言",
+          "empty": "未找到语言"
+        }
+      },
+      "theme": {
+        "title": "颜色主题",
+        "description": "选择界面颜色主题并提供资源管理器预览。",
+        "legend": "颜色主题"
+      },
+      "typography": {
+        "title": "字体排版",
+        "description": "选择界面和代码的文本大小。界面缩放会影响整个窗口；等宽缩放会影响 SQL 编辑器和代码块。",
+        "uiFontScale": {
+          "title": "界面字号",
+          "description": "菜单、表格、面板和表单。",
+          "legend": "界面字号"
+        },
+        "monoFontScale": {
+          "title": "等宽字号",
+          "description": "SQL 编辑器（QueryEditor）、UPDATE 预览和代码块。",
+          "legend": "等宽字号"
+        },
+        "showColumnNames": {
+          "title": "显示列名",
+          "description": "在编辑器中每个友好字段标签旁以等宽字体显示数据库列名。"
+        },
+        "uiPreview": "敏捷的棕色狐狸跳过了懒狗 — 0123456789"
+      },
+      "connections": {
+        "title": "连接",
+        "description": "与服务器数据库的连接行为。"
+      },
+      "resources": {
+        "title": "资源",
+        "description": "管理本地生成的资源包和图标缓存。",
+        "stateMissing": "未安装",
+        "installedBadge": "已安装",
+        "versionBuild": "版本 {{version}} · 客户端 {{build}}",
+        "iconsAndMappings": "{{icons}} 个图标 · {{mappings}} 个 DBC 映射 · {{size}}",
+        "previousVersion": "回退版本：{{path}}",
+        "lastChecked": "上次检查：{{date}}",
+        "availableUpdate": "有可用更新：{{version}} ({{build}} · {{size}})",
+        "upToDate": "资源已是最新。",
+        "repoLabel": "GitHub 仓库 (owner/repo)",
+        "repoPlaceholder": "owner/rift-resources",
+        "channelLabel": "发布频道",
+        "channelStable": "稳定版",
+        "channelBeta": "测试版 / 预发布",
+        "autoUpdateLabel": "启动时检查更新",
+        "autoUpdateHint": "在后台运行，不会阻塞界面。",
+        "saveConfig": "保存配置",
+        "configSaved": "资源配置已保存。",
+        "tokenLabel": "GitHub 令牌（私有仓库可选）",
+        "tokenPlaceholder": "ghp_... 安全存储在系统密钥环中",
+        "tokenConfigured": "令牌已保存到密钥环",
+        "saveToken": "保存令牌",
+        "clearToken": "移除令牌",
+        "checkUpdates": "检查更新",
+        "downloadResources": "下载资源",
+        "updateNow": "更新 ({{version}})",
+        "verifyIntegrity": "验证完整性",
+        "verifyPassed": "完整性验证通过：{{icons}} 个图标和 {{mappings}} 个映射完好无损。",
+        "verifyFailed": "完整性验证失败",
+        "clearAndRedownload": "清除并重新下载",
+        "clearAll": "清除资源",
+        "cancel": "取消",
+        "delete": "移除",
+        "confirmAction": "确认",
+        "confirmRedownloadTitle": "清除并重新下载资源？",
+        "confirmRedownloadDescription": "这将下载 {{version}} ({{size}}) 并在替换本地文件前验证校验和。之前的回退缓存将被移除。",
+        "confirmClearAllTitle": "清除所有已安装的资源？",
+        "confirmClearAllDescription": "本地资源文件夹中所有已下载的图标和 ItemDisplayInfo 映射将被移除。在重新下载之前，物品提示将回退显示问号图标。",
+        "offlineRedownloadBlocked": "无法连接到 GitHub Releases。已安全保留现有资源，因为清除并重新下载需要有效的网络连接。",
+        "orphansTitle": "孤立的资源目录",
+        "orphansDescription": "这些文件夹位于磁盘上，但在 resources.toml 中没有活动索引项。",
+        "removeOrphan": "移除",
+        "progressChecking": "正在检查 GitHub Release 清单…",
+        "progressDownloading": "正在下载资源文件…",
+        "progressExtracting": "正在验证并解压图标…",
+        "progressVerifying": "正在验证校验和与文件…",
+        "progressCompleted": "资源已就绪。",
+        "progressError": "操作失败。",
+        "warningsTitle": "核对提示",
+        "packsTitle": "本地资源包",
+        "packsDescription": "从客户端文件提取的资源，包括图标和本地化提示信息。",
+        "sourceLabel": "图片来源",
+        "packStateMissing": "未导入 DBC",
+        "packStateImported": "已导入 DBC",
+        "packStateDownloading": "正在下载…",
+        "packStateReady": "就绪",
+        "packStats": "{{mappings}} 个映射 · {{downloaded}} / {{distinct}} 个图标 · {{size}}",
+        "packProgress": "{{done}} / {{total}} 个图标 ({{percent}}%)",
+        "packProgressFailed": "{{failed}} 个失败",
+        "importDbc": "导入 ItemDisplayInfo.dbc",
+        "reimportDbc": "重新导入 DBC",
+        "downloadIcons": "下载图标",
+        "retryMissingIcons": "下载缺失项",
+        "cancelDownload": "取消下载",
+        "deletePack": "删除资源包",
+        "importSuccess": "DBC 导入成功：{{mapped}} 个映射和 {{distinct}} 个唯一图标。",
+        "downloadSuccess": "下载完成：已下载 {{downloaded}} 个，跳过 {{skipped}} 个，失败 {{failed}} 个。",
+        "downloadCancelled": "已取消下载（已下载 {{downloaded}} 个，跳过 {{skipped}} 个）。",
+        "packDeleted": "已移除图标包。",
+        "clearCache": "清除缓存",
+        "clearAllCacheLabel": "清除全部缓存",
+        "cacheCleared": "图标缓存已清除。您可以随时重新下载。",
+        "confirmClearCacheTitle": "清除图标缓存？",
+        "confirmClearCacheDescription": "{{label}} 的缓存图标图片将从磁盘删除，但会保留已导入的 DBC 映射以便重新下载。",
+        "confirmDeletePackTitle": "删除图标包？",
+        "confirmDeletePackDescription": "{{label}} 的已导入 DBC 映射和所有已下载图标将从磁盘移除。",
+        "dbcLabel": "ItemDisplayInfo.dbc 文件",
+        "dbcDropzoneHint": "将 ItemDisplayInfo.dbc 拖到此处或点击浏览",
+        "dbcDropzoneReplace": "点击或拖入另一个 .dbc 以更新映射",
+        "dbcDropzoneDescription": "位于 WoW 客户端内的 DBFilesClient/ItemDisplayInfo.dbc",
+        "metricMappings": "DBC 映射",
+        "metricCachedIcons": "已缓存图标",
+        "metricCacheSize": "磁盘占用",
+        "tooltipDbcTitle": "提示信息 DBC（法术 / 插槽奖励 / 套装）",
+        "tooltipDbcReady": "{{spells}} 个法术 · {{enchantments}} 个奖励 · {{sets}} 个套装",
+        "tooltipDbcMissing": "导入 Spell.dbc、SpellItemEnchantment.dbc 和 ItemSet.dbc（或您的 DBFilesClient 文件夹）",
+        "tooltipDbcImport": "导入提示信息 DBC",
+        "tooltipDbcSuccess": "提示信息 DBC 导入成功：{{spells}} 个法术，{{enchantments}} 个奖励，{{sets}} 个套装。",
+        "importDbcFile": "导入 {{file}}",
+        "dbcFileDropzoneHint": "将 {{file}} 拖到此处或点击浏览",
+        "dbcFileDropzoneDescription": "位于 WoW 客户端内的 DBFilesClient/{{file}}",
+        "dbcFileRecords": "已加载 {{count}} 条记录 ({{file}})",
+        "dbcFileImportSuccess": "{{file}} 已导入（{{count}} 条记录）。",
+        "dbcFileCleared": "已从缓存中清除 {{file}}。",
+        "dbcLocalesDetected": "DBC 语言区域：{{locales}}",
+        "dbcLocaleMismatchWarning": "生成的资源仅包含 {{locales}}。法术文本将按原样显示；请使用界面语言（enUS、ptBR、esES/esMX 或 ruRU）重新生成资源以查看该语言的描述。",
+        "downloadTitle": "下载资源",
+        "downloadDescription": "选择要下载的 WoW 客户端版本。法术、套装和物品附魔将一并包含。",
+        "selectedCount": "已选 {{selected}} / {{total}}",
+        "selectAll": "全选",
+        "clearSelection": "清除",
+        "buildInstalled": "已安装",
+        "buildNotDownloaded": "未下载",
+        "toggleBuildAria": "选择版本 {{build}} 进行下载",
+        "includedResources": "包含的资源",
+        "requiredForNow": "当前必需",
+        "downloadFooterReady": "已选版本：{{builds}}",
+        "downloadFooterEmpty": "请至少选择一个版本以下载资源。",
+        "downloadSelected": "下载所选",
+        "downloadSelectionSummary": "已选择下载的版本：{{builds}}",
+        "packActionsAria": "{{label}} 的操作",
+        "confirmClearAllCacheDescription": "所有已安装资源包的缓存图标图片都将从磁盘删除，同时保留已导入的 DBC 映射。",
+        "builds": {
+          "tbc": "燃烧的远征",
+          "wotlk": "巫妖王之怒",
+          "mop": "熊猫人之谜"
+        },
+        "resourceItems": {
+          "icons": "图标",
+          "iconsSubtitle": "物品、法术与界面",
+          "spells": "法术",
+          "itemSets": "套装",
+          "itemEnchantments": "物品附魔"
+        },
+        "activeBuildBadge": "使用中",
+        "installedSummary": "已安装 {{installed}} / {{total}}",
+        "installedSummaryWithSize": "已安装 {{installed}} / {{total}} · {{size}}",
+        "noneInstalled": "未安装任何资源包",
+        "buildStatusPartial": "不完整",
+        "buildStatusUpdateAvailable": "有可用更新",
+        "buildStatusDownloading": "下载中",
+        "buildStatusError": "错误",
+        "iconsProgress": "{{done}} / {{total}} ({{percent}}%)",
+        "iconsExtraBadge": "+{{count}} 额外",
+        "iconsExtraTooltip": "缓存中发现的额外图标（例如法术图标或物品映射之外的文件）。",
+        "compatibleEngines": "兼容：{{engines}}",
+        "contentSectionTitle": "资源包内容",
+        "storageSectionTitle": "存储与元数据",
+        "resourcesStatusTitle": "包内资源",
+        "resourceDbcData": "DBC 数据（提示信息）",
+        "resourceDbcReady": "{{count}} 条记录",
+        "resourceDbcMissing": "未安装",
+        "updatedAtLabel": "更新于 {{date}}",
+        "packageBuildVersion": "资源包构建 {{build}}",
+        "diskUsageBreakdown": "图标缓存：{{icons}} · DBC 数据：{{dbc}}",
+        "clearCacheWithSize": "清除缓存（释放 {{size}}）",
+        "clearCacheTooltip": "仅从磁盘删除缓存的图标图片。保留 DBC 映射，图标可随时重新下载。",
+        "deletePackTooltip": "从磁盘彻底移除此版本资源包（缓存的图标和 DBC 数据）。",
+        "confirmClearCacheDescriptionWithSize": "{{label}} 的缓存图标图片将从磁盘删除（释放 {{size}}）。保留 DBC 映射，您可以随时重新下载。",
+        "confirmClearAllCacheDescriptionWithSize": "所有已安装资源包的缓存图标图片都将从磁盘删除（释放 {{size}}），同时保留已导入的 DBC 映射。",
+        "confirmDeletePackDescriptionWithSize": "整个 {{label}} 资源包（DBC 映射和所有已下载图标）将从磁盘移除，释放 {{size}}。",
+        "downloadAgain": "重新下载",
+        "retryDownload": "重试",
+        "updateResources": "更新",
+        "checkingUpdates": "正在检查…",
+        "downloadSpeedEta": "{{speed}}/s · 约剩余 {{eta}}",
+        "downloadSpeedOnly": "{{speed}}/s",
+        "emptyVersionHint": "此版本尚无已下载的资源。下载资源包以启用离线图标和提示信息。",
+        "confirmClearCacheAction": "清除缓存"
+      },
+      "updates": {
+        "title": "更新",
+        "description": "配置应用程序更新的检查、下载和应用方式。",
+        "modeLabel": "更新模式",
+        "modeHint": "选择 Rift 自动检查新版本的时机。",
+        "modeLegend": "更新模式",
+        "modes": {
+          "default": "默认",
+          "start": "启动时",
+          "manual": "手动",
+          "none": "关闭"
+        },
+        "showReleaseNotesLabel": "显示发行说明",
+        "showReleaseNotesHint": "在更新对话框中显示新版本的更新日志。",
+        "autoDownloadLabel": "自动下载更新",
+        "autoDownloadHint": "勾选：在后台下载更新并在重启时应用。未勾选：仅通知您，由您选择何时下载。",
+        "channelLabel": "更新频道",
+        "channelStable": "稳定版",
+        "channelBeta": "测试版",
+        "currentVersion": "当前版本：v{{version}}",
+        "lastChecked": "上次检查：{{date}}",
+        "neverChecked": "从未检查",
+        "checkUpdates": "检查更新",
+        "restartToUpdate": "重启以更新",
+        "openDialog": "查看更新",
+        "stateUpToDate": "已是最新版本",
+        "stateChecking": "正在检查…",
+        "stateAvailable": "版本 {{version}} 可用",
+        "stateDownloading": "正在下载 {{percent}}%",
+        "stateDownloadingIndeterminate": "正在下载…",
+        "stateReady": "已就绪 — 重启以应用",
+        "stateApplying": "正在应用更新…",
+        "stateError": "错误：{{message}}",
+        "toastUpToDate": "您当前已是最新版本",
+        "toastReadyTitle": "更新 v{{version}} 已就绪",
+        "toastReadyDescription": "重启应用以应用更新。",
+        "toastLater": "稍后",
+        "advanced": "高级",
+        "autoDownloadShort": "自动下载",
+        "stateNotChecked": "未检查"
+      },
+      "history": {
+        "title": "查询历史",
+        "subtitle": "配置 SQLite 查询记录、保留策略和导出选项。",
+        "description": "管理存储在 history.db 中的本地 SQL 执行历史。",
+        "retentionTitle": "保留策略",
+        "dataTitle": "本地数据",
+        "enabledLabel": "记录查询历史",
+        "enabledHint": "勾选：对服务器数据库执行的每条 SQL 查询都会在本地保存（不包含凭据）。",
+        "recordReadQueriesLabel": "记录界面搜索和读取 SELECT",
+        "recordReadQueriesHint": "取消勾选时，跳过自动搜索和加载实体的 SELECT 语句；错误、写入和手动执行仍会被保存。",
+        "maskSensitiveLabel": "脱敏敏感账户值",
+        "maskSensitiveHint": "在保存 SQL 之前，对 password、sha_pass_hash、salt 和 verifier 字面值进行脱敏处理。",
+        "maxRecordsLabel": "最大记录数",
+        "maxAgeDaysLabel": "最长保留天数",
+        "maxSqlKbLabel": "最大 SQL 大小 (KB)",
+        "invalidMaxRecords": "最大记录数必须介于 100 和 1,000,000 之间。",
+        "invalidMaxAgeDays": "最长保留天数必须介于 1 和 3,650 天之间。",
+        "invalidMaxSqlKb": "最大 SQL 大小必须介于 1 KB 和 1,024 KB 之间。",
+        "maxRecordsHint": "介于 100 到 1,000,000 之间",
+        "maxAgeDaysHint": "介于 1 到 3,650 天之间",
+        "maxSqlKbHint": "介于 1 到 1,024 KB 之间",
+        "saveRetention": "保存保留策略",
+        "unsavedChanges": "有未保存的更改",
+        "saved": "查询历史设置已保存。",
+        "statsSummary": "{{total}} 条记录（{{favorites}} 条收藏）· {{size}}",
+        "statsTotalLabel": "记录数",
+        "statsFavoritesLabel": "收藏数",
+        "statsSizeLabel": "大小",
+        "exportJson": "导出 JSON",
+        "exportCsv": "导出 CSV",
+        "exportSuccess": "已导出 {{count}} 条历史记录。",
+        "clearButton": "清除历史",
+        "copyPathLabel": "复制数据库路径",
+        "copyPathSuccess": "路径已复制",
+        "confirmClearTitle": "清除查询历史？",
+        "confirmClearDescription": "从 history.db 中移除已记录的 SQL 执行记录。此操作无法撤销。",
+        "keepFavoritesLabel": "保留已加星标的收藏",
+        "confirmClearAction": "清除",
+        "clearedSuccess": "查询历史已清除。"
+      },
+      "scrollbar": {
+        "title": "滚动条",
+        "description": "选择滚动条在可滚动区域的显示时机。",
+        "rowTitle": "滚动条可见性",
+        "rowDescription": "“自动”在滚动或悬停时显示；“滚动时”仅在滚动时显示；“始终”保持常驻显示。",
+        "legend": "滚动条可见性模式",
+        "options": {
+          "auto": "自动",
+          "scroll": "滚动时",
+          "always": "始终"
+        }
+      },
+      "discord": {
+        "title": "Discord 状态显示",
+        "description": "控制 Rift 在您的 Discord 活动状态中显示的详细程度。",
+        "rowTitle": "活动详情级别",
+        "rowDescription": "“基础”显示当前编辑器和核心；“详细”还会包含实体名称和 ID；“精简”仅显示正在使用 Rift。",
+        "legend": "Discord 活动详情级别",
+        "options": {
+          "basic": "基础",
+          "detailed": "详细",
+          "minimal": "精简"
+        }
+      },
+      "ai": {
+        "title": "AI Models",
+        "description": "Connect local AI CLIs (Codex, Claude, Gemini, Antigravity) or HTTP APIs to edit and generate items."
+      }
+    },
+    "backToLauncher": "返回连接",
+    "offlineAvailabilityNote": "本地偏好设置、语言、扩展、资源和更新均可离线使用。在连接前，服务器相关操作将保持禁用。",
+    "ai": {
+      "enable": {
+        "title": "Enable AI assistance",
+        "description": "Enable AI model integration in editors."
+      },
+      "timeout": {
+        "title": "Request timeout",
+        "description": "Maximum wait time for local CLI or HTTP API responses."
+      },
+      "detectedClis": {
+        "title": "Detected local CLIs",
+        "description": "Automatically found on your machine. Uses your existing CLI login with no API key required.",
+        "found": "Found",
+        "notFound": "Not found",
+        "configured": "Activate"
+      },
+      "providers": {
+        "title": "Configured providers",
+        "description": "Manage CLI and HTTP API profiles. API keys are stored securely in your OS keychain.",
+        "add": "Add provider",
+        "empty": "No AI providers configured yet. Add a detected CLI above or click Add provider to connect an API.",
+        "setActive": "Set active",
+        "remove": "Remove provider",
+        "apiKeyStored": "API key stored in keychain",
+        "noApiKey": "No API key",
+        "defaultConfig": "Default configuration",
+        "testFailed": "Test failed"
+      },
+      "dialog": {
+        "addTitle": "Add AI Provider",
+        "editTitle": "Edit AI Provider",
+        "description": "Configure a local CLI agent or HTTP API endpoint.",
+        "kind": "Provider type",
+        "name": "Display name",
+        "model": "Model (optional for CLIs)",
+        "binaryPath": "Binary path (optional)",
+        "extraArgs": "Extra CLI arguments",
+        "baseUrl": "Base URL (optional)",
+        "apiKey": "API Key (stored in OS keychain)",
+        "autoDetectedPath": "Auto-detected from PATH",
+        "apiKeyKeepPlaceholder": "•••••••• (saved in keychain — leave blank to keep)"
+      },
+      "validation": {
+        "nameRequired": "Provider display name is required.",
+        "binaryRequired": "Custom CLI requires a binary path.",
+        "modelRequired": "Model name is required for OpenAI-compatible providers."
+      },
+      "addedProvider": "Added AI provider \"{{name}}\".",
+      "activatedProvider": "Activated AI provider \"{{name}}\".",
+      "savedProvider": "Saved AI provider \"{{name}}\".",
+      "removedProvider": "Removed AI provider \"{{name}}\".",
+      "testFailedToast": "Failed to test {{name}}"
+    }
+  },
+  "discordPresence": {
+    "usingRift": "正在使用 Rift",
+    "noDatabase": "未连接数据库",
+    "theme": "主题：{{theme}}",
+    "creatingEntity": "正在新建{{entity}}",
+    "editingEntityNamed": "正在编辑{{entity}}：{{name}} (#{{id}})",
+    "editingEntityById": "正在编辑{{entity}} #{{id}}",
+    "states": {
+      "idle": "空闲",
+      "databaseConnected": "已连接数据库"
+    },
+    "sections": {
+      "creatures": "正在编辑生物",
+      "items": "正在编辑物品",
+      "quests": "正在编辑任务",
+      "gameobjects": "正在编辑游戏对象",
+      "smartai": "正在编辑 SmartAI",
+      "gossip": "正在编辑对话",
+      "waypoints": "正在编辑路径点",
+      "conditions": "正在编辑条件",
+      "explorer": "正在浏览资源管理器",
+      "history": "正在查看历史记录",
+      "extensions": "正在管理扩展",
+      "settings": "正在配置设置",
+      "default": "正在编辑数据库和游戏数据"
+    },
+    "entities": {
+      "creature": "生物",
+      "item": "物品",
+      "quest": "任务",
+      "gameobject": "游戏对象",
+      "smartai": "SmartAI",
+      "gossip": "对话",
+      "waypoint": "路径点",
+      "condition": "条件",
+      "default": "实体"
+    }
+  },
+  "history": {
+    "sources": {
+      "editor": "编辑器",
+      "items": "物品",
+      "creatures": "生物",
+      "quests": "任务",
+      "gameobjects": "游戏对象",
+      "smartai": "SmartAI",
+      "gossip": "对话",
+      "waypoints": "路径点",
+      "conditions": "条件",
+      "search": "搜索",
+      "tooltip": "提示信息",
+      "history": "历史"
+    },
+    "stats": {
+      "queries": "查询",
+      "writes": "写入",
+      "errors": "错误"
+    },
+    "title": "查询历史",
+    "subtitle": "查看、筛选、复制、收藏或重新运行在各个连接上执行过的 SQL 查询。",
+    "listLabel": "已记录的 SQL 查询",
+    "refresh": "刷新历史",
+    "loading": "正在加载查询历史…",
+    "loadingMore": "正在加载更多…",
+    "loadMore": "加载更多",
+    "empty": "没有匹配当前筛选条件的查询。",
+    "emptyDescription": "运行一条查询或调整筛选条件以在此处查看记录。",
+    "rowsCount": "{{count}} 行",
+    "batchSelected": "已选 {{count}} 项",
+    "selectAll": "全选",
+    "clearSelection": "清除选择",
+    "deleteSelected": "删除所选",
+    "clearAll": "全部清除",
+    "clearAllSuccess": "已删除所有查询历史。",
+    "selectItem": "选择查询 #{{id}}",
+    "favoriteAction": "添加到收藏",
+    "unfavoriteAction": "从收藏中移除",
+    "filters": {
+      "title": "筛选器",
+      "clear": "清除",
+      "searchPlaceholder": "搜索 SQL 或错误文本…",
+      "connectionLabel": "按连接筛选",
+      "allConnections": "所有连接",
+      "statusLabel": "按状态筛选",
+      "allStatuses": "所有状态",
+      "statusOk": "成功 (ok)",
+      "statusError": "错误",
+      "periodLabel": "按时间范围筛选",
+      "periodAll": "全部时间",
+      "period24h": "最近 24 小时",
+      "period7d": "最近 7 天",
+      "period30d": "最近 30 天",
+      "sourceLabel": "按来源筛选",
+      "allSources": "所有来源",
+      "favoritesOnly": "仅收藏",
+      "writesOnly": "仅写入"
+    },
+    "actions": {
+      "whereTimeline": "查看此 WHERE 条件的时间线",
+      "rerun": "重新运行查询",
+      "openEditor": "在 SQL 编辑器中打开",
+      "openEditorShort": "编辑器",
+      "copy": "复制 SQL",
+      "delete": "删除条目",
+      "toggleDetails": "切换 SQL 详情"
+    },
+    "timeline": {
+      "today": "今天",
+      "yesterday": "昨天",
+      "eventsCount": "{{count}} 个事件",
+      "scopedTitle": "相同 WHERE 的时间线",
+      "clearScope": "返回完整时间线",
+      "changesLabel": "变更字段",
+      "whereClause": "WHERE {{clause}}"
+    },
+    "details": {
+      "executedAt": "执行时间",
+      "host": "主机",
+      "truncatedNotice": "由于超出最大大小限制，SQL 已被截断"
+    },
+    "writeConfirm": {
+      "title": "确认执行写入查询",
+      "description": "此 SQL 将修改连接“{{connection}}”上的数据。运行前请仔细检查语句：",
+      "confirm": "执行 SQL"
+    },
+    "deleteConfirm": {
+      "title": "删除历史条目？",
+      "description": "此查询将从本地历史记录中永久移除。",
+      "confirm": "删除条目"
+    },
+    "clearAllConfirm": {
+      "title": "删除所有查询历史？",
+      "description": "历史记录中所有已记录的查询（包括收藏）将被永久删除。此操作无法撤销。",
+      "confirm": "全部删除"
+    },
+    "connectionPrompt": {
+      "title": "选择目标连接",
+      "missingDescription": "原始连接“{{original}}”已不存在。请选择另一个连接来运行此查询：",
+      "differentDescription": "此查询最初在“{{original}}”上运行，而当前活动连接为“{{active}}”。请选择一个连接：",
+      "selectTarget": "目标连接",
+      "continue": "继续"
+    },
+    "sqlEditorModal": {
+      "title": "SQL 查询编辑器",
+      "description": "在复制或执行之前检查或调整 SQL 语句。",
+      "sqlLabel": "SQL 语句"
+    },
+    "resultModal": {
+      "title": "查询结果"
+    },
+    "corruptRecoveredTitle": "查询历史数据库已恢复"
+  },
+  "updaterDialog": {
+    "title": "发现新更新",
+    "versionComparison": "版本 v{{newVersion}} 已可用（当前：v{{currentVersion}}）。",
+    "releaseNotes": "发行说明",
+    "noReleaseNotes": "此版本未提供发行说明。",
+    "downloadNow": "立即下载",
+    "remindLater": "稍后提醒",
+    "closeKeepDownloading": "在后台继续下载",
+    "restartNow": "立即重启",
+    "restartLater": "稍后重启",
+    "readyMessage": "更新 v{{version}} 已下载并验证。重启以应用。",
+    "retry": "重试",
+    "close": "关闭"
+  },
+  "sql": {
+    "copy": {
+      "title": "SQL 已复制",
+      "description": "语句已复制到剪贴板。",
+      "errorTitle": "无法复制",
+      "errorDescription": "剪贴板不可用。"
+    },
+    "execute": {
+      "successTitle": "执行成功",
+      "noConnectionTitle": "无数据库连接",
+      "noConnectionDescription": "请在执行前前往“新建连接”进行连接。",
+      "errorTitle": "执行失败"
+    }
+  },
+  "extensions": {
+    "title": "扩展",
+    "found_one": "找到 {{count}} 个",
+    "found_other": "找到 {{count}} 个",
+    "tabs": {
+      "all": "全部",
+      "installed": "已安装",
+      "builtin": "内置",
+      "themes": "主题",
+      "features": "功能",
+      "marketplace": "市场",
+      "engines": "核心"
+    },
+    "searchPlaceholder": "搜索扩展…",
+    "searchLabel": "搜索扩展",
+    "filterLabel": "筛选扩展",
+    "verified": "已验证扩展",
+    "verifiedPublisher": "已验证发布者",
+    "selectExtension": "选择扩展 {{name}}",
+    "selectHint": "选择一个扩展",
+    "selectHintDescription": "在左侧列表中选择一个扩展以阅读其 README 并查看详情。",
+    "installedBadge": "已安装",
+    "installing": "正在安装…",
+    "install": "安装",
+    "reinstall": "重新安装",
+    "enable": "启用",
+    "disable": "禁用",
+    "loadingMarketplace": "正在加载市场…",
+    "loadingReadme": "正在加载 README.md…",
+    "empty": {
+      "marketplaceTitle": "市场为空",
+      "marketplaceDescription": "远程目录中没有可用的扩展。",
+      "noResultsTitle": "未找到扩展",
+      "noResultsDescription": "请尝试其他关键词或筛选条件。"
+    },
+    "marketplace": {
+      "eyebrow": "市场",
+      "subtitle": "远程扩展目录",
+      "infoTitle": "安装社区扩展",
+      "cta": "主题扩展是单个 <code>*.theme.toml</code> 文件。功能扩展包含一个 <code>extension.js</code>，通过 <code>activate(rift)</code> API 在应用内执行。安装前会验证索引中提供的 SHA-256 校验和。",
+      "installedDescription": "已从市场安装 {{name}}。",
+      "installFailedDescription": "无法安装 {{name}}。"
+    },
+    "docs": {
+      "eyebrow": "文档",
+      "document": "{{name}} · README.md"
+    },
+    "readme": {
+      "notFound": "未找到 README.md",
+      "notFoundDescription": "此扩展未提供 README.md 文件。"
+    },
+    "info": {
+      "eyebrow": "信息",
+      "noneSelected": "未选择扩展",
+      "emptyTitle": "扩展信息",
+      "emptyDescription": "在列表中选择一项以查看元数据、操作和主题。"
+    },
+    "details": {
+      "capabilities": "能力",
+      "title": "详情",
+      "identifier": "标识符",
+      "version": "版本",
+      "category": "分类",
+      "type": "类型",
+      "builtin": "内置",
+      "community": "社区"
+    },
+    "themes": {
+      "contributed": "提供的主题 ({{count}})",
+      "extensionDisabled": "扩展已禁用",
+      "extensionDisabledNotice": "此扩展已禁用。请启用它以应用其主题。",
+      "apply": "应用主题"
+    },
+    "toasts": {
+      "installed": "扩展已安装",
+      "installFailed": "安装失败",
+      "enabled": "扩展已启用",
+      "disabled": "扩展已禁用",
+      "enabledDescription": "已启用 {{name}}。",
+      "disabledDescription": "已禁用 {{name}}。",
+      "actionFailed": "操作失败",
+      "actionFailedDescription": "无法更改 {{name}} 的状态。",
+      "themeReverted": "主题已还原",
+      "themeRevertedDescription": "由于“{{name}}”已禁用，主题已切换回“Minimal”。",
+      "applyThemeFailed": "无法应用主题",
+      "themeApplied": "主题已应用",
+      "themeAppliedDescription": "已成功应用主题“{{name}}”。",
+      "applyThemeError": "应用主题失败",
+      "applyThemeErrorDescription": "无法应用主题 {{name}}。",
+      "disabledThemeDescription": "无法应用主题“{{label}}”，因为扩展“{{name}}”已禁用。"
+    },
+    "kind": {
+      "theme": "主题",
+      "feature": "功能",
+      "engine": "核心"
+    },
+    "engineError": "激活失败",
+    "engineConflict": "与同 ID 的内置核心冲突。",
+    "engineDescription": "核心提供：{{engines}}",
+    "engineInvalid": "核心规范无效。",
+    "sortLabel": "排序：",
+    "copyId": "复制 ID",
+    "sort": {
+      "name": "名称",
+      "publisher": "发布者",
+      "version": "版本"
+    },
+    "enabled": "已启用",
+    "disabled": "已禁用",
+    "uninstall": "卸载",
+    "uninstalling": "正在卸载…",
+    "uninstalled": "扩展已卸载",
+    "uninstallFailed": "卸载扩展失败",
+    "copied": "ID 已复制",
+    "refresh": "刷新",
+    "viewList": "列表视图",
+    "viewGrid": "网格视图",
+    "sortDirection": "切换排序方向",
+    "uninstallMenuLabel": "{{name}} 的卸载选项",
+    "installSpecificVersion": {
+      "action": "安装特定版本…",
+      "title": "安装特定版本 — {{name}}",
+      "description": "选择要安装的 {{name}} 版本。",
+      "noVersions": "{{name}} 没有其他可用版本。仅安装了当前版本 ({{version}})。",
+      "current": "已安装",
+      "currentTag": "（当前）",
+      "install": "安装",
+      "installing": "正在安装…",
+      "successTitle": "版本已安装",
+      "successDescription": "已安装 {{name}} {{version}}。",
+      "failedTitle": "安装版本失败",
+      "failedDescription": "无法安装 {{name}}。",
+      "preRelease": "预发布",
+      "searchPlaceholder": "选择要安装的版本",
+      "listLabel": "可用版本",
+      "loading": "正在加载版本…",
+      "loadError": "无法加载版本。",
+      "retry": "重试",
+      "empty": "未找到版本"
+    },
+    "sidebar": {
+      "searchPlaceholder": "在市场中搜索扩展",
+      "clearSearch": "清除结果",
+      "filter": "筛选",
+      "installed": "已安装",
+      "update": "更新",
+      "filterMenu": {
+        "featured": "精选",
+        "mcpServers": "MCP 服务器",
+        "agentPlugins": "代理插件",
+        "mostPopular": "最受欢迎",
+        "recentlyPublished": "最新发布",
+        "recommended": "推荐",
+        "category": "分类",
+        "installed": "已安装",
+        "updates": "更新",
+        "builtIn": "内置",
+        "enabled": "已启用",
+        "disabled": "已禁用",
+        "workspaceUnsupported": "工作区不支持",
+        "sortBy": "排序方式"
+      },
+      "moreActions": "视图和更多操作…",
+      "empty": "未找到扩展"
+    },
+    "detail": {
+      "rating": "评分 {{rating}}",
+      "disable": "禁用",
+      "enable": "启用",
+      "moreOptions": "更多选项",
+      "autoUpdate": "自动更新",
+      "gearMenu": "扩展设置",
+      "autoUpdateAllFromPublisher": "全部自动更新（来自该发布者）",
+      "copy": "复制",
+      "copyExtensionId": "复制扩展 ID",
+      "copyLink": "复制链接",
+      "settings": "设置",
+      "tabDetails": "详情",
+      "tabFeatures": "功能",
+      "tabChangelog": "更新日志",
+      "noReadme": "无 README。",
+      "noFeatures": "未声明任何功能。",
+      "noChangelog": "无更新日志。",
+      "backToTop": "返回顶部",
+      "installation": "安装信息",
+      "identifier": "标识符",
+      "version": "版本",
+      "lastUpdated": "最后更新",
+      "size": "大小",
+      "marketplace": "市场",
+      "published": "发布时间",
+      "lastReleased": "最新发布",
+      "categories": "分类",
+      "resources": "资源",
+      "repository": "代码仓库",
+      "issues": "问题反馈",
+      "license": "许可证",
+      "update": "更新"
+    },
+    "uninstallDescription": "确定要卸载 {{name}} 吗？这将移除该扩展的文件。",
+    "uninstalledDescription": "已移除扩展 {{name}}。"
+  },
+  "connections": {
+    "title": "连接",
+    "newConnection": "新建连接",
+    "searchPlaceholder": "按名称、主机或用户名搜索…",
+    "searchLabel": "搜索连接",
+    "filtersButton": "筛选器",
+    "filtersDrawerDescription": "筛选列表中显示的连接。",
+    "connectionTypeLabel": "连接类型",
+    "sortByLabel": "排序方式",
+    "filterTypeLabel": "连接类型筛选",
+    "filters": {
+      "all": "全部",
+      "ssh": "SSH",
+      "ssl": "SSL / TLS",
+      "direct": "直连"
+    },
+    "showing": "显示 {{shown}} / {{total}}",
+    "clearFilters": "清除筛选器",
+    "loading": "正在加载连接…",
+    "loadErrorTitle": "加载连接失败。",
+    "loadErrorHint": "请检查本地存储后重试。",
+    "retry": "重试",
+    "empty": {
+      "noneTitle": "没有已保存的连接。",
+      "noneHint": "创建您的第一个连接以开始使用 Rift。",
+      "filteredTitle": "未找到连接。",
+      "filteredHint": "请调整搜索或筛选条件。"
+    },
+    "createConnection": "创建连接",
+    "sortLabel": "排序：",
+    "sort": {
+      "name": "名称",
+      "host": "主机",
+      "engine": "核心"
+    },
+    "exportTooltip": "导出连接 (TOML)",
+    "importTooltip": "导入连接 (TOML)",
+    "moreActions": "更多操作",
+    "importAction": "导入连接",
+    "exportAction": "导出连接",
+    "connected": "已连接",
+    "saved": {
+      "connect": "连接",
+      "connectAria": "连接到 {{name}}",
+      "duplicate": "复制",
+      "delete": "删除",
+      "sshConfigured": "已配置 SSH 隧道",
+      "sslEnabled": "已启用 SSL/TLS"
+    },
+    "header": {
+      "newConnection": "新建连接",
+      "editingHint": "正在编辑现有配置",
+      "newHint": "配置 MySQL 数据库、SSH 隧道和 SSL/TLS",
+      "nova": "新建",
+      "editing": "编辑中",
+      "unsaved": "未保存",
+      "newButton": "新建"
+    },
+    "stepConnection": {
+      "title": "连接",
+      "description": "服务器标识和 MySQL 凭据。"
+    },
+    "validation": {
+      "invalidPort": "端口无效",
+      "portInteger": "端口必须是整数",
+      "portRange": "端口必须介于 1 到 65535 之间",
+      "nameRequired": "请输入名称",
+      "hostRequired": "请输入主机",
+      "usernameRequired": "请输入用户名",
+      "invalidColor": "颜色无效",
+      "engineRequired": "请选择核心",
+      "sshHostRequired": "请输入 SSH 主机",
+      "sshUsernameRequired": "请输入 SSH 用户名",
+      "sshPrivateKeyRequired": "请输入私钥路径"
+    },
+    "colors": {
+      "emerald": "翡翠绿",
+      "skyBlue": "天蓝",
+      "indigo": "靛蓝",
+      "purple": "紫色",
+      "rose": "粉红",
+      "orange": "橙色",
+      "amber": "琥珀黄",
+      "slate": "板岩灰"
+    },
+    "connection": {
+      "title": "连接",
+      "description": "MySQL 服务器标识和凭据。",
+      "nameLabel": "连接名称 *",
+      "namePlaceholder": "例如 AzerothCore Dev (Local)",
+      "colorLabel": "颜色标签",
+      "colorButton": "标签",
+      "hostLabel": "主机 / 地址 *",
+      "hostPlaceholder": "127.0.0.1 或 localhost",
+      "portLabel": "端口 *",
+      "userLabel": "用户名 *",
+      "userPlaceholder": "root",
+      "passwordLabel": "密码",
+      "passwordPlaceholder": "数据库密码",
+      "passwordPlaceholderEdit": "（未更改 — 输入以替换）",
+      "databaseLabel": "默认数据库（可选）",
+      "databasePlaceholder": "例如 acore_world",
+      "engineLabel": "核心 *",
+      "engineInfoAria": "关于核心",
+      "engineHint": "决定查询的表和列（例如 item_template 在 TC/AC/SF 之间有所差异）。"
+    },
+    "ssh": {
+      "title": "SSH 隧道",
+      "description": "通过安全的 SSH 连接路由 MySQL 流量。",
+      "enableLabel": "启用 SSH 隧道",
+      "hostLabel": "SSH 主机 *",
+      "hostPlaceholder": "ssh.myserver.com 或 192.168.1.50",
+      "portLabel": "SSH 端口",
+      "userLabel": "SSH 用户名 *",
+      "userPlaceholder": "ubuntu 或 root",
+      "authMethodLabel": "认证方式",
+      "authKey": "私钥（文件）",
+      "authPassword": "SSH 密码",
+      "keyLabel": "私钥路径",
+      "keyHint": "拖入密钥文件或点击选择",
+      "keyDescription": "格式：pem、key 或无扩展名文件",
+      "passphraseLabel": "密钥密码 / 口令（可选）",
+      "passphrasePlaceholder": "如果密钥没有密码，请留空",
+      "sshPasswordLabel": "SSH 密码",
+      "sshPasswordPlaceholder": "SSH 用户密码"
+    },
+    "ssl": {
+      "title": "SSL / TLS",
+      "description": "使用 TLS/SSL 证书的端到端加密连接。",
+      "enableLabel": "启用 SSL / TLS 加密",
+      "caLabel": "CA 证书 (PEM)",
+      "caHint": "拖入 ca.pem 或点击选择",
+      "caDescription": "留空 = 使用系统证书",
+      "clientCertLabel": "客户端证书 (client-cert.pem)",
+      "clientCertHint": "拖入 client-cert.pem 或点击选择",
+      "clientCertDescription": "用于双向 mTLS",
+      "clientKeyLabel": "客户端私钥 (client-key.pem)",
+      "clientKeyHint": "拖入 client-key.pem 或点击选择",
+      "clientKeyDescription": "用于双向 mTLS",
+      "acceptInvalid": "接受自签名或无效证书（不安全 — 仅限本地开发）"
+    },
+    "test": {
+      "button": "测试连接",
+      "testing": "正在测试…",
+      "successToast": "连接成功！",
+      "successDescription": "已建立并验证到 {{host}}:{{port}} 的连接。",
+      "failedToast": "连接失败",
+      "hostRequiredToast": "需要主机地址",
+      "hostRequiredDescription": "请输入 MySQL 主机地址。",
+      "okStatus": "已连接 · {{ms}} ms · {{version}}",
+      "engineDetected": "检测到的核心：{{engine}}",
+      "engineMismatch": "看起来像是 {{detected}} — 是否切换核心？",
+      "useDetectedEngine": "使用检测到的核心",
+      "failedStatus": "失败：{{message}}"
+    },
+    "save": {
+      "button": "保存连接",
+      "saving": "正在保存…",
+      "savedToast": "连接已保存",
+      "saveErrorToast": "保存失败",
+      "saveConnect": "保存并连接",
+      "connecting": "正在连接…",
+      "connectedToast": "连接成功！",
+      "connectedDescription": "已与“{{name}}”建立活动会话。",
+      "connectErrorToast": "连接失败",
+      "savedDescription": "连接“{{name}}”已成功保存。"
+    },
+    "delete": {
+      "title": "删除连接",
+      "description": "删除连接“{{name}}”？保存在系统密钥环中的凭据也将被永久移除。",
+      "button": "删除",
+      "cancel": "取消",
+      "deletedToast": "连接已删除",
+      "deletedDescription": "连接“{{name}}”已被移除。",
+      "errorToast": "删除失败"
+    },
+    "duplicate": {
+      "toast": "连接已复制",
+      "description": "设置已复制到“{{name}}”。请输入密码并保存。",
+      "copySuffix": "副本"
+    },
+    "dirty": {
+      "title": "未保存的更改",
+      "description": "表单中有未保存的更改。放弃更改并继续？",
+      "discard": "放弃",
+      "cancel": "取消"
+    },
+    "overwrite": {
+      "title": "覆盖连接",
+      "description": "已存在名为“{{name}}”的连接。是否覆盖已保存的配置？",
+      "button": "覆盖",
+      "cancel": "取消"
+    },
+    "preview": {
+      "title": "预览",
+      "aria": "连接预览",
+      "untitled": "新建连接",
+      "dirty": "未保存的更改",
+      "clean": "全部已保存",
+      "urlLabel": "连接字符串",
+      "copy": "复制 URL",
+      "copied": "已复制！",
+      "credentialsLabel": "凭据存储",
+      "keychainNote": "密码存储在操作系统的密钥环中，绝不会明文显示或包含在导出文件中。",
+      "shortcutsLabel": "快捷键",
+      "shortcutSaveConnect": "保存并连接",
+      "shortcutSave": "保存",
+      "editingNote": "您正在编辑一个已保存的连接。保存将保留原有名称。",
+      "shortcutConnectSelected": "连接所选项",
+      "shortcutNew": "新建连接",
+      "shortcutSwitchWorkspace": "切换连接（工作区）"
+    },
+    "errorSummary": {
+      "title": "请修正 {{count}} 个高亮字段",
+      "subtitle": "请更正上方标记的字段以继续。"
+    },
+    "import": {
+      "tooltip": "导入连接 (TOML)",
+      "title": "导入连接",
+      "successToast": "已导入 {{imported}} 个连接",
+      "partialDescription": "{{skipped}} 个已存在并跳过；{{invalid}} 个无效文件。",
+      "errorToast": "导入失败",
+      "invalidFile": "无效文件。预期格式：包含 [[connections]] 表的 TOML 文件。"
+    },
+    "export": {
+      "tooltip": "导出连接 (TOML)",
+      "title": "导出连接",
+      "successToast": "已导出 {{count}} 个连接",
+      "description": "不包含密码（保留在系统密钥环中）。",
+      "errorToast": "导出失败"
+    },
+    "lastUsedBadge": "上次使用",
+    "connectingTo": "正在连接到 {{name}}…",
+    "errorCategory": {
+      "timeout": "连接超时",
+      "credentials": "认证 / 凭据失败",
+      "ssh": "SSH 隧道 / 主机密钥错误",
+      "ssl": "SSL/TLS 连接错误",
+      "network": "网络错误 / 主机不可达",
+      "cancelled": "连接已取消",
+      "unknown": "连接失败"
+    },
+    "switch": {
+      "toastTitle": "会话已关闭",
+      "toastDescription": "请选择或编辑另一个连接以继续。"
+    },
+    "reconnect": {
+      "errorToast": "重新连接失败"
+    },
+    "lostBanner": {
+      "title": "连接已断开",
+      "description": "正在尝试恢复连接。您的编辑和草稿已保留。",
+      "reconnectingTitle": "连接已断开 — 正在重连 ({{attempt}}/{{max}})…",
+      "exhaustedHint": "自动重连失败。请重试重连或断开连接。",
+      "reconnect": "重新连接",
+      "disconnect": "断开连接"
+    },
+    "pendingQueries": {
+      "title": "有正在进行的查询",
+      "description": "此连接上有 {{count}} 个正在运行的查询。是否取消并断开连接？",
+      "confirm": "取消查询并断开"
+    },
+    "engineSelect": {
+      "title": "核心",
+      "missingWarningTitle": "扩展已禁用或未安装",
+      "missingWarningDesc": "此连接使用的核心“{{engine}}”已禁用或未安装。",
+      "emptyTitle": "无活动核心",
+      "emptyAction": "管理扩展",
+      "manage": "管理扩展…",
+      "extension": "扩展",
+      "default": "默认"
+    },
+    "settings": {
+      "title": "连接偏好",
+      "description": "选择 Rift 是否在启动时自动重新连接。",
+      "autoConnectTitle": "启动时自动连接",
+      "autoConnectDescription": "应用打开后立即连接到选定的已保存连接。",
+      "autoConnectTarget": "自动连接的目标",
+      "autoConnectTargetDescription": "Rift 启动时自动打开的连接。",
+      "selectConnection": "选择连接",
+      "noSavedConnections": "没有已保存的连接"
+    }
+  },
+  "spellTooltip": {
+    "loading": "正在加载法术…",
+    "notFound": "在 DBC/数据库中未找到法术 #{{id}}",
+    "lookupError": "无法查询法术",
+    "meleeRange": "近战范围",
+    "rangeMinMax": "{{min}}–{{max}} 码射程",
+    "rangeMax": "{{max}} 码射程",
+    "instant": "瞬发",
+    "castTime": "{{seconds}} 秒施法",
+    "cooldown": "{{duration}} 冷却",
+    "duration": "持续时间",
+    "radius": "半径",
+    "radiusValue": "{{value}} 码",
+    "units": {
+      "sec": "{{value}} 秒",
+      "min": "{{value}} 分钟",
+      "hr": "{{value}} 小时"
+    },
+    "power": {
+      "mana": "法力值",
+      "rage": "怒气",
+      "focus": "集中值",
+      "energy": "能量",
+      "runicPower": "符文能量"
+    }
+  },
+  "itemTooltip": {
+    "loading": "正在加载物品…",
+    "notFound": "在 item_template 中未找到物品 #{{id}}",
+    "lookupError": "无法在数据库中查询物品",
+    "heroic": "英雄",
+    "heroicWarforged": "英雄战火",
+    "itemLevel": "物品等级 {{level}}",
+    "bonding": {
+      "1": "拾取后绑定",
+      "2": "装备后绑定",
+      "3": "使用后绑定",
+      "4": "任务物品",
+      "5": "任务物品",
+      "account": "战网通行证绑定"
+    },
+    "unique": {
+      "unique": "唯一",
+      "uniqueEquipped": "装备唯一"
+    },
+    "containerSlots": "{{count}} 格背包",
+    "slots": {
+      "1": "头部",
+      "2": "颈部",
+      "3": "肩部",
+      "4": "衬衣",
+      "5": "胸部",
+      "6": "腰部",
+      "7": "腿部",
+      "8": "脚",
+      "9": "手腕",
+      "10": "手",
+      "11": "手指",
+      "12": "饰品",
+      "13": "单手",
+      "14": "盾牌",
+      "15": "远程",
+      "16": "背部",
+      "17": "双手",
+      "18": "背包",
+      "19": "战袍",
+      "20": "胸部",
+      "21": "主手",
+      "22": "副手",
+      "23": "副手物品",
+      "24": "弹药",
+      "25": "投掷",
+      "26": "远程",
+      "27": "箭袋",
+      "28": "圣物"
+    },
+    "subclasses": {
+      "0": {
+        "0": "消耗品",
+        "1": "药水",
+        "2": "药剂",
+        "3": "合剂",
+        "4": "卷轴",
+        "5": "食物与饮料",
+        "6": "物品强化",
+        "7": "绷带",
+        "8": "其他"
+      },
+      "1": {
+        "0": "背包",
+        "1": "灵魂袋",
+        "2": "草药袋",
+        "3": "附魔袋",
+        "4": "工程学袋",
+        "5": "宝石袋",
+        "6": "矿石袋",
+        "7": "制皮袋",
+        "8": "铭文袋"
+      },
+      "2": {
+        "0": "单手斧",
+        "1": "双手斧",
+        "2": "弓",
+        "3": "枪械",
+        "4": "单手锤",
+        "5": "双手锤",
+        "6": "长柄武器",
+        "7": "单手剑",
+        "8": "双手剑",
+        "10": "法杖",
+        "11": "异种武器（单手）",
+        "12": "异种武器（双手）",
+        "13": "拳套",
+        "14": "杂项",
+        "15": "匕首",
+        "16": "投掷武器",
+        "17": "长矛",
+        "18": "弩",
+        "19": "魔杖",
+        "20": "鱼竿"
+      },
+      "3": {
+        "0": "红色",
+        "1": "蓝色",
+        "2": "黄色",
+        "3": "紫色",
+        "4": "绿色",
+        "5": "橙色",
+        "6": "多彩",
+        "7": "简易",
+        "8": "棱彩"
+      },
+      "4": {
+        "0": "杂项",
+        "1": "布甲",
+        "2": "皮甲",
+        "3": "锁甲",
+        "4": "板甲",
+        "6": "盾牌",
+        "7": "圣契",
+        "8": "神像",
+        "9": "图腾",
+        "10": "魔印"
+      },
+      "5": {
+        "0": "材料"
+      },
+      "6": {
+        "2": "箭矢",
+        "3": "子弹"
+      },
+      "7": {
+        "0": "商品",
+        "1": "零件",
+        "2": "爆炸物",
+        "3": "装置",
+        "4": "珠宝加工",
+        "5": "布料",
+        "6": "皮革",
+        "7": "金属与矿石",
+        "8": "肉类",
+        "9": "草药",
+        "10": "元素",
+        "11": "其他",
+        "12": "附魔",
+        "13": "材料",
+        "14": "护甲附魔",
+        "15": "武器附魔"
+      },
+      "9": {
+        "0": "书籍",
+        "1": "制皮",
+        "2": "裁缝",
+        "3": "工程学",
+        "4": "锻造",
+        "5": "烹饪",
+        "6": "炼金术",
+        "7": "急救",
+        "8": "附魔",
+        "9": "钓鱼",
+        "10": "珠宝加工",
+        "11": "铭文"
+      },
+      "11": {
+        "2": "箭袋",
+        "3": "弹药袋"
+      },
+      "12": {
+        "0": "任务"
+      },
+      "13": {
+        "0": "钥匙",
+        "1": "开锁工具"
+      },
+      "14": {
+        "0": "永久"
+      },
+      "15": {
+        "0": "垃圾",
+        "1": "材料",
+        "2": "宠物",
+        "3": "节日",
+        "4": "其他",
+        "5": "坐骑"
+      },
+      "17": {
+        "0": "战斗宠物"
+      }
+    },
+    "schools": {
+      "0": "物理",
+      "1": "神圣",
+      "2": "火焰",
+      "3": "自然",
+      "4": "冰霜",
+      "5": "暗影",
+      "6": "奥术"
+    },
+    "weapon": {
+      "damage": "{{min}} - {{max}} 伤害",
+      "damageSchool": "{{min}} - {{max}} {{school}}伤害",
+      "secondaryDamage": "+{{min}} - {{max}} {{school}}伤害",
+      "speed": "速度 {{speed}}",
+      "dps": "（每秒伤害 {{dps}}）"
+    },
+    "armor": "{{value}} 点护甲",
+    "block": "{{value}} 格挡",
+    "primaryStatFormat": "{{signed}} {{stat}}",
+    "primaryStats": {
+      "0": "法力值",
+      "1": "生命值",
+      "3": "敏捷",
+      "4": "力量",
+      "5": "智力",
+      "6": "精神",
+      "7": "耐力"
+    },
+    "resistanceFormat": "+{{value}} {{school}}抗性",
+    "resistanceSchools": {
+      "holy_res": "神圣",
+      "fire_res": "火焰",
+      "nature_res": "自然",
+      "frost_res": "冰霜",
+      "shadow_res": "暗影",
+      "arcane_res": "奥术"
+    },
+    "ratings": {
+      "12": "装备：防御等级提高{{value}}。",
+      "13": "装备：使你的躲闪等级提高{{value}}。",
+      "14": "装备：使你的招架等级提高{{value}}。",
+      "15": "装备：使你的盾牌格挡等级提高{{value}}。",
+      "31": "装备：命中等级提高{{value}}。",
+      "32": "装备：使你的爆击等级提高{{value}}。",
+      "35": "装备：使你的韧性等级提高{{value}}。",
+      "36": "装备：使你的急速等级提高{{value}}。",
+      "37": "装备：使你的精准等级提高{{value}}。",
+      "38": "装备：攻击强度提高{{value}}点。",
+      "40": "装备：仅在猎豹、熊、巨熊和枭兽形态下，攻击强度提高{{value}}点。",
+      "43": "装备：每5秒恢复{{value}}点法力值。",
+      "44": "装备：使你的护甲穿透等级提高{{value}}。",
+      "45": "装备：法术强度提高{{value}}点。",
+      "46": "装备：每5秒恢复{{value}}点生命值。",
+      "47": "装备：使你的法术穿透提高{{value}}点。",
+      "48": "装备：使你的盾牌格挡值提高{{value}}点。",
+      "49": "装备：使你的精通等级提高{{value}}。"
+    },
+    "sockets": {
+      "meta": "多彩插槽",
+      "red": "红色插槽",
+      "yellow": "黄色插槽",
+      "blue": "蓝色插槽",
+      "prismatic": "棱彩插槽"
+    },
+    "socketBonus": "插槽奖励：{{bonus}}",
+    "socketBonusId": "（奖励 #{{id}}）",
+    "durability": "耐久度 {{current}} / {{max}}",
+    "allowableClasses": "职业：{{list}}",
+    "classes": {
+      "1": "战士",
+      "2": "圣骑士",
+      "4": "猎人",
+      "8": "潜行者",
+      "16": "牧师",
+      "32": "死亡骑士",
+      "64": "萨满祭司",
+      "128": "法师",
+      "256": "术士",
+      "512": "武僧",
+      "1024": "德鲁伊"
+    },
+    "allowableRaces": "种族：{{list}}",
+    "races": {
+      "1": "人类",
+      "2": "兽人",
+      "4": "矮人",
+      "8": "暗夜精灵",
+      "16": "亡灵",
+      "32": "牛头人",
+      "64": "侏儒",
+      "128": "巨魔",
+      "256": "地精",
+      "512": "血精灵",
+      "1024": "德莱尼",
+      "2097152": "狼人",
+      "8388608": "熊猫人",
+      "16777216": "熊猫人（联盟）",
+      "33554432": "熊猫人（部落）"
+    },
+    "requiresSkill": "需要{{skill}}",
+    "requiresSkillRank": "需要{{skill}} ({{rank}})",
+    "skills": {
+      "43": "剑",
+      "44": "斧",
+      "45": "弓",
+      "46": "枪械",
+      "54": "锤",
+      "55": "双手剑",
+      "95": "防御",
+      "129": "急救",
+      "136": "法杖",
+      "160": "双手锤",
+      "162": "徒手",
+      "164": "锻造",
+      "165": "制皮",
+      "171": "炼金术",
+      "172": "双手斧",
+      "173": "匕首",
+      "176": "投掷",
+      "182": "草药学",
+      "185": "烹饪",
+      "186": "采矿",
+      "197": "裁缝",
+      "202": "工程学",
+      "226": "弩",
+      "228": "魔杖",
+      "229": "长柄武器",
+      "293": "板甲",
+      "333": "附魔",
+      "356": "钓鱼",
+      "393": "剥皮",
+      "413": "锁甲",
+      "414": "皮甲",
+      "415": "布甲",
+      "433": "盾牌",
+      "473": "拳套",
+      "755": "珠宝加工",
+      "762": "骑术",
+      "773": "铭文"
+    },
+    "requiresLevel": "需要等级 {{level}}",
+    "triggers": {
+      "use": "使用：",
+      "equip": "装备：",
+      "chanceOnHit": "击中时可能：",
+      "soulstone": "灵魂石：",
+      "cast": "施放：",
+      "learn": "学习："
+    },
+    "spellCharges": "（{{count}} 次充能）",
+    "spellCooldown": "（{{seconds}} 秒冷却）",
+    "spell": "法术 #{{id}}",
+    "itemSet": "套装：套装 #{{id}}",
+    "itemSetNamed": "套装：{{name}}",
+    "sellPrice": "售价：",
+    "noSellPrice": "无售价",
+    "money": {
+      "gold": "金",
+      "silver": "银",
+      "copper": "铜"
+    }
+  },
+  "templateSearch": {
+    "fields": {
+      "entry": "编号",
+      "entryPlaceholder": "例如 {{example}}",
+      "name": "名称",
+      "description": "描述",
+      "subname": "副名称",
+      "subnamePlaceholder": "生物副名称",
+      "title": "标题",
+      "scriptName": "ScriptName",
+      "scriptNamePlaceholder": "例如 {{example}}"
+    },
+    "actions": {
+      "search": "搜索",
+      "searching": "正在搜索…",
+      "filters": "筛选器",
+      "goToConnections": "前往连接 →",
+      "retry": "重试"
+    },
+    "states": {
+      "searchError": "搜索出错",
+      "noConnectionTitle": "无活动连接",
+      "rangeResults": "第 {{from}}–{{to}} 条，共 {{total}} 条结果",
+      "zeroResults": "0 / {{total}} 条结果",
+      "searchToSeeResults": "搜索以查看结果"
+    },
+    "pagination": {
+      "rowsPerPage": "每页行数",
+      "firstPage": "第一页",
+      "previousPage": "上一页",
+      "nextPage": "下一页",
+      "lastPage": "最后一页",
+      "page": "第 {{page}} 页"
+    },
+    "filters": {
+      "all": "全部",
+      "allSubclasses": "全部子类",
+      "type": "类型",
+      "quality": "品质",
+      "class": "大类",
+      "subclass": "子类",
+      "subclassSelectClassHint": "请先在上方选择一个大类以按子类筛选。",
+      "subclassSelectedHint": "所选大类的子类（例如 4 — 护甲）。",
+      "inventoryType": "装备部位",
+      "itemLevel": "ItemLevel",
+      "itemLevelHint": "留空表示不限制物品等级。",
+      "minRequiredLevel": "最低 RequiredLevel",
+      "minRequiredLevelHint": "物品所需的最低等级（RequiredLevel）。留空以禁用。",
+      "min": "最小",
+      "max": "最大",
+      "rank": "品级",
+      "level": "等级",
+      "creatureLevelHint": "当生物的等级范围与输入值存在重叠时匹配。",
+      "questLevelHint": "留空表示不限制等级。",
+      "faction": "阵营",
+      "factionHint": "`creature_template.faction` 中的精确阵营 ID（留空以禁用）。",
+      "presence": "包含内容",
+      "scriptOnly": "仅含 ScriptName",
+      "aiOnly": "仅含 AIName",
+      "scriptOrAiHint": "仅显示定义了脚本或 AI 的记录。",
+      "scriptOnlyDesc": "仅显示定义了 ScriptName 的记录。",
+      "hasDescription": "仅含描述",
+      "scriptOrDescHint": "仅显示定义了脚本或描述的记录。",
+      "displayId": "DisplayId",
+      "displayIdHint": "按显示 ID 部分匹配。留空以禁用。",
+      "aiName": "AIName",
+      "aiNameHint": "按 AIName 部分匹配，或仅筛选定义了 AI 的记录。留空以禁用。",
+      "size": "大小",
+      "sizeHint": "按 gameobject_template 中的 `size` 筛选。留空以禁用。",
+      "questChain": "任务链",
+      "hasNextQuest": "属于任务链",
+      "hasPreQuest": "有前置任务",
+      "questChainHint": "nextQuestId > 0（后续衔接其他任务）和/或 preQuestId > 0（需要前置任务）。",
+      "minReward": "最低奖励",
+      "minRewardHint": "最低铜币奖励（rewardMoney）。留空以禁用。",
+      "aria": {
+        "minItemLevel": "最低物品等级",
+        "maxItemLevel": "最高物品等级",
+        "minRequiredLevel": "最低需求等级",
+        "displayId": "显示 ID",
+        "minCreatureLevel": "最低生物等级",
+        "maxCreatureLevel": "最高生物等级",
+        "factionId": "阵营 ID",
+        "minQuestLevel": "最低任务等级",
+        "maxQuestLevel": "最高任务等级",
+        "minRewardMoney": "最低奖励金额（铜币）",
+        "aiName": "AI 名称",
+        "minSize": "最小大小",
+        "maxSize": "最大大小"
+      }
+    },
+    "entities": {
+      "items": {
+        "namePlaceholder": "物品名称",
+        "descriptionPlaceholder": "物品描述",
+        "drawerDescription": "筛选表格中显示的物品。",
+        "tableLabel": "物品模板结果",
+        "emptyTitle": "在服务器上搜索物品",
+        "emptyCriteria": "输入至少一个条件 — entry、%name%、%description% 或 %scriptname% — 然后点击<bold>搜索</bold>。",
+        "searching": "正在搜索物品…",
+        "noResults": "未找到物品。请调整筛选条件后重试。",
+        "noConnectionDescription": "请在“连接”界面连接到服务器以搜索物品。"
+      },
+      "creatures": {
+        "namePlaceholder": "名称",
+        "drawerDescription": "筛选表格中显示的生物。",
+        "tableLabel": "生物模板结果",
+        "emptyTitle": "在服务器上搜索生物",
+        "emptyCriteria": "输入至少一个条件 — entry、%name%、%subname% 或 %scriptname% — 然后点击<bold>搜索</bold>。",
+        "searching": "正在搜索生物…",
+        "noResults": "未找到生物。请调整筛选条件后重试。",
+        "noConnectionDescription": "请在“连接”界面连接到服务器以搜索生物。"
+      },
+      "quests": {
+        "titlePlaceholder": "任务标题",
+        "drawerDescription": "筛选表格中显示的任务。",
+        "tableLabel": "任务模板结果",
+        "emptyTitle": "在服务器上搜索任务",
+        "emptyCriteria": "输入至少一个条件 — entry、%title%、%sortid% — 然后点击<bold>搜索</bold>。",
+        "searching": "正在搜索任务…",
+        "noResults": "未找到任务。请调整筛选条件后重试。",
+        "noConnectionDescription": "请在“连接”界面连接到服务器以搜索任务。"
+      },
+      "gameobjects": {
+        "namePlaceholder": "游戏对象名称",
+        "drawerDescription": "筛选表格中显示的游戏对象。",
+        "tableLabel": "游戏对象模板结果",
+        "emptyTitle": "在服务器上搜索游戏对象",
+        "emptyCriteria": "输入至少一个条件 — entry、%name% 或 %scriptname% — 然后点击<bold>搜索</bold>。",
+        "searching": "正在搜索游戏对象…",
+        "noResults": "未找到游戏对象。请调整筛选条件后重试。",
+        "noConnectionDescription": "请在“连接”界面连接到服务器以搜索游戏对象。"
+      }
+    }
+  },
+  "explorer": {
+    "title": "资源管理器",
+    "subtitle": "快速创建、最近打开和草稿",
+    "search": {
+      "typeLabel": "类型",
+      "placeholder": "按 ID 或名称搜索…",
+      "clear": "清除搜索",
+      "idOrNameHint": "按 ID 或名称搜索 · 按 Enter 搜索",
+      "allTypes": "全部（可编辑）",
+      "searching": "正在搜索…",
+      "error": "搜索失败",
+      "noResults": "未找到结果",
+      "hint": "输入 ID 或名称以搜索",
+      "noConnection": "请先连接到服务器以搜索",
+      "noEditor": "此应用中没有适用于 {{type}} 的专用编辑器",
+      "resultsCount": "{{count}} 条结果",
+      "sectionLabel": "资源管理器"
+    },
+    "types": {
+      "item": "物品",
+      "creature": "生物",
+      "quest": "任务",
+      "gameobject": "游戏对象",
+      "spell": "法术",
+      "loot": "掉落",
+      "gossip": "对话",
+      "smartai": "SmartAI"
+    },
+    "createNew": {
+      "title": "新建",
+      "shortcut": "新建{{type}}",
+      "nextFreeId": "建议的下一个可用 ID",
+      "noConnection": "请先连接到服务器以获取建议的可用 ID",
+      "errorTitle": "无法创建"
+    },
+    "recents": {
+      "title": "最近打开",
+      "empty": "最近没有打开任何内容",
+      "emptyDescription": "您打开过的条目会显示在这里，方便快速访问。",
+      "remove": "从最近打开中移除",
+      "clearAll": "全部清除",
+      "clearConfirmTitle": "清除最近打开记录？",
+      "clearConfirmDescription": "将移除此连接的所有最近打开历史记录。您的草稿不会受到影响。",
+      "clearConfirmAction": "全部清除"
+    },
+    "drafts": {
+      "title": "待处理草稿",
+      "loading": "正在加载草稿…",
+      "empty": "没有待处理草稿",
+      "emptyDescription": "未保存编辑的草稿将列在这里。",
+      "restore": "恢复",
+      "discard": "放弃草稿",
+      "newEntry": "新建",
+      "refresh": "刷新"
+    },
+    "table": {
+      "name": "名称",
+      "type": "类型",
+      "entry": "编号",
+      "opened": "打开时间",
+      "saved": "保存时间",
+      "actions": "操作"
+    },
+    "cards": {
+      "title": "编辑器",
+      "item": {
+        "description": "模板行、掉落、附魔、来源和本地化文本。"
+      },
+      "creature": {
+        "description": "模板、模型、装备、掉落、商人和训练师。"
+      },
+      "quest": {
+        "description": "模板、目标、奖励、对话和地图标记点（POI）。"
+      },
+      "gameobject": {
+        "description": "模板、数据字段、掉落和任务关联。"
+      },
+      "spell": {
+        "description": "按 ID 或名称搜索法术（基于 DBC 范围）。"
+      },
+      "loot": {
+        "description": "在掉落模板中搜索引用掉落条目。"
+      },
+      "gossip": {
+        "description": "菜单、选项、NPC 文本和广播文本。"
+      },
+      "smartai": {
+        "description": "按生物、游戏对象或列表管理的事件/动作脚本。"
+      },
+      "waypoints": {
+        "description": "地图上的刷新点和 SmartAI 路径点路线。"
+      },
+      "conditions": {
+        "description": "用于任务、掉落等的可复用条件组。"
+      },
+      "history": {
+        "description": "针对此连接执行过的每一条语句。"
+      }
+    },
+    "connection": {
+      "title": "连接",
+      "name": "名称",
+      "host": "主机",
+      "database": "数据库",
+      "engine": "核心",
+      "environment": "环境",
+      "development": "开发环境",
+      "status": "状态"
+    },
+    "shortcuts": {
+      "title": "键盘快捷键",
+      "closeTab": "关闭文档标签页",
+      "searchFocus": "聚焦搜索框",
+      "toggleSearch": "切换搜索面板"
+    },
+    "pagination": {
+      "firstPage": "第一页",
+      "previousPage": "上一页",
+      "nextPage": "下一页",
+      "lastPage": "最后一页",
+      "page": "第 {{page}} 页",
+      "pageOf": "第 {{page}} / {{total}} 页"
+    }
+  },
+  "keyboardShortcuts": {
+    "title": "键盘快捷键",
+    "subtitle": "注册并管理键盘快捷键。",
+    "searchPlaceholder": "搜索快捷键…",
+    "searchLabel": "搜索快捷键",
+    "noResults": "未找到快捷键。",
+    "addKeybinding": "添加按键绑定",
+    "remove": "移除按键绑定",
+    "removeShort": "移除",
+    "reset": "重置为默认值",
+    "resetShort": "重置",
+    "resetAll": "全部重置",
+    "recording": "请按键…",
+    "recordingHint": "请按下所需按键。按 Esc 取消；按 Backspace 清除。",
+    "unassigned": "未分配",
+    "defaultValue": "默认：{{value}}",
+    "conflict": "冲突项：{{names}}",
+    "groups": {
+      "app": "应用程序",
+      "navigation": "导航",
+      "connection": "连接",
+      "edit": "编辑",
+      "other": "其他"
+    },
+    "commands": {
+      "appReload": "重新加载应用",
+      "appQuit": "退出",
+      "appFullscreen": "切换全屏",
+      "appThemes": "颜色主题",
+      "navSettings": "设置",
+      "navExplorer": "资源管理器",
+      "navExtensions": "扩展",
+      "navHistory": "查询历史",
+      "navKeyboardShortcuts": "键盘快捷键",
+      "connectionSwitch": "切换连接",
+      "commandPalette": "命令面板",
+      "editUndo": "撤销",
+      "editRedo": "重做"
+    },
+    "columns": {
+      "command": "命令",
+      "keybinding": "快捷键"
+    }
+  },
+  "fieldHelp": {
+    "creature_template": {
+      "entry": {
+        "title": "entry",
+        "description": "标识此生物模板的唯一主键。"
+      },
+      "difficulty_entry": {
+        "title": "difficulty_entry",
+        "description": "用于更高地下城/团队难度（英雄 / 25 人）的生物模板编号。"
+      },
+      "killcredit": {
+        "title": "KillCredit",
+        "description": "此生物死亡时同步获得任务击杀计数的生物模板编号。"
+      },
+      "name": {
+        "title": "name",
+        "description": "显示在生物头顶和提示框中的基础名称。"
+      },
+      "subname": {
+        "title": "subname",
+        "description": "显示在生物名称下方尖括号内的可选头衔或公会标签。"
+      },
+      "iconname": {
+        "title": "IconName",
+        "description": "鼠标悬停在该生物上时显示的光标图标（例如 Directions、Gunner、VehichleCursor、Attack）。"
+      },
+      "gossip_menu_id": {
+        "title": "gossip_menu_id",
+        "description": "玩家与该 NPC 对话时显示的 gossip_menu.MenuID 引用（需要启用 Gossip npcflag）。"
+      },
+      "minlevel": {
+        "title": "minlevel",
+        "description": "生物刷新时的最低等级。"
+      },
+      "maxlevel": {
+        "title": "maxlevel",
+        "description": "生物刷新时的最高等级（在 minlevel 和 maxlevel 之间随机）。"
+      },
+      "exp": {
+        "title": "exp",
+        "description": "用于基础生命值/法力值/伤害属性的资料片数值表（0 = 经典旧世，1 = 燃烧的远征，2 = 巫妖王之怒）。"
+      },
+      "faction": {
+        "title": "faction",
+        "description": "控制敌对、友好及 PvP 行为的 FactionTemplate.dbc ID。"
+      },
+      "npcflag": {
+        "title": "npcflag",
+        "description": "定义 NPC 交互角色的位掩码（对话、任务发布者、商人、训练师、银行职员等）。"
+      },
+      "speed_walk": {
+        "title": "speed_walk",
+        "description": "行走移动速度倍率（1.0 = 正常 2.5 码/秒）。"
+      },
+      "speed_run": {
+        "title": "speed_run",
+        "description": "奔跑移动速度倍率（1.14286 = 正常 8.0 码/秒）。"
+      },
+      "speed_swim": {
+        "title": "speed_swim",
+        "description": "游泳移动速度倍率（1.0 = 默认）。"
+      },
+      "speed_flight": {
+        "title": "speed_flight",
+        "description": "飞行移动速度倍率（1.0 = 默认）。"
+      },
+      "detection_range": {
+        "title": "detection_range",
+        "description": "警戒/仇恨探测半径（码，默认 20）。"
+      },
+      "scale": {
+        "title": "scale",
+        "description": "视觉模型缩放倍率（0 表示使用 creature_model_info 中的默认模型缩放）。"
+      },
+      "rank": {
+        "title": "rank",
+        "description": "生物品级分类（0 = 普通，1 = 精英，2 = 稀有精英，3 = 首领，4 = 稀有）。"
+      },
+      "dmgschool": {
+        "title": "dmgschool",
+        "description": "近战自动攻击的伤害系别（0 = 物理，1 = 神圣，2 = 火焰，3 = 自然，4 = 冰霜，5 = 暗影，6 = 奥术）。"
+      },
+      "damagemodifier": {
+        "title": "DamageModifier",
+        "description": "应用于 creature_classlevelstats 基础伤害的倍率。"
+      },
+      "baseattacktime": {
+        "title": "BaseAttackTime",
+        "description": "近战攻击间隔时间（毫秒，通常为 2000 ms）。"
+      },
+      "rangeattacktime": {
+        "title": "RangeAttackTime",
+        "description": "远程攻击间隔时间（毫秒，通常为 2000 ms）。"
+      },
+      "basevariance": {
+        "title": "BaseVariance",
+        "description": "近战攻击的伤害浮动系数（默认 1.0）。"
+      },
+      "rangevariance": {
+        "title": "RangeVariance",
+        "description": "远程攻击的伤害浮动系数（默认 1.0）。"
+      },
+      "unit_class": {
+        "title": "unit_class",
+        "description": "与 creature_classlevelstats 配合使用的基础属性职业模板（1 = 战士，2 = 圣骑士，4 = 潜行者，8 = 法师）。"
+      },
+      "unit_flags": {
+        "title": "unit_flags",
+        "description": "控制可战斗状态、免疫、不可选中、PvP 标志等的 UNIT_FLAG 位掩码。"
+      },
+      "unit_flags2": {
+        "title": "unit_flags2",
+        "description": "第二组 UNIT_FLAG2 位掩码（假死、镜像、强制移动等）。"
+      },
+      "dynamicflags": {
+        "title": "dynamicflags",
+        "description": "动态视觉标志（可拾取、追踪单位、已归属、死亡外观等）。"
+      },
+      "family": {
+        "title": "family",
+        "description": "野兽/宠物的 CreatureFamily.dbc ID（狼、猎豹、熊等），决定饮食和宠物技能。"
+      },
+      "trainer_type": {
+        "title": "trainer_type",
+        "description": "旧版训练师类型（0 = 职业，1 = 坐骑，2 = 专业，3 = 宠物）。"
+      },
+      "trainer_race": {
+        "title": "trainer_race",
+        "description": "旧版坐骑训练师的种族 ID 限制（ChrRaces.dbc）。"
+      },
+      "trainer_class": {
+        "title": "trainer_class",
+        "description": "旧版职业训练师的职业 ID 限制（ChrClasses.dbc）。"
+      },
+      "type": {
+        "title": "type",
+        "description": "CreatureType.dbc ID（1 = 野兽，2 = 龙类，3 = 恶魔，6 = 亡灵，7 = 人型生物等）。"
+      },
+      "type_flags": {
+        "title": "type_flags",
+        "description": "控制类型行为的位掩码（可驯服、灵魂可见、首领怪、草药/采矿/工程拾取等）。"
+      },
+      "lootid": {
+        "title": "lootid",
+        "description": "生物被击杀时掉落的 creature_loot_template.Entry 引用。"
+      },
+      "pickpocketloot": {
+        "title": "pickpocketloot",
+        "description": "潜行者通过“搜索”获得的 pickpocketing_loot_template.Entry 引用。"
+      },
+      "skinloot": {
+        "title": "skinloot",
+        "description": "通过剥皮、草药学、采矿或工程学获得的 skinning_loot_template.Entry 引用。"
+      },
+      "resistance1": {
+        "title": "resistance1（神圣）",
+        "description": "生物的神圣法术抗性。"
+      },
+      "resistance2": {
+        "title": "resistance2（火焰）",
+        "description": "生物的火焰法术抗性。"
+      },
+      "resistance3": {
+        "title": "resistance3（自然）",
+        "description": "生物的自然法术抗性。"
+      },
+      "resistance4": {
+        "title": "resistance4（冰霜）",
+        "description": "生物的冰霜法术抗性。"
+      },
+      "resistance5": {
+        "title": "resistance5（暗影）",
+        "description": "生物的暗影法术抗性。"
+      },
+      "resistance6": {
+        "title": "resistance6（奥术）",
+        "description": "生物的奥术法术抗性。"
+      },
+      "spell": {
+        "title": "spell",
+        "description": "此生物被控制为宠物、魅惑目标或载具时可用的法术 ID。"
+      },
+      "petspelldataid": {
+        "title": "PetSpellDataId",
+        "description": "列出猎人/术士宠物默认法术的 CreatureSpellData.dbc ID。"
+      },
+      "vehicleid": {
+        "title": "VehicleId",
+        "description": "将此生物变为可骑乘/可控制载具的 Vehicle.dbc ID。"
+      },
+      "mingold": {
+        "title": "mingold",
+        "description": "击杀时掉落的最低铜币数量（0 = 无最低铜币限制）。"
+      },
+      "maxgold": {
+        "title": "maxgold",
+        "description": "击杀时掉落的最高铜币数量（0 = 不掉落金钱）。"
+      },
+      "ainame": {
+        "title": "AIName",
+        "description": "此生物使用的核心 AI 处理器（例如 SmartAI、NullAI、AggressorAI、PassiveAI）。"
+      },
+      "movementtype": {
+        "title": "MovementType",
+        "description": "默认移动生成器（0 = 原地，1 = 随机移动，2 = 路径点移动）。"
+      },
+      "inhabit_type": {
+        "title": "InhabitType",
+        "description": "允许的移动介质位掩码（1 = 地面，2 = 水中，4 = 空中，8 = 任意）。"
+      },
+      "hoverheight": {
+        "title": "HoverHeight",
+        "description": "生物悬停时距离地面的高度（码）。"
+      },
+      "healthmodifier": {
+        "title": "HealthModifier",
+        "description": "应用于 creature_classlevelstats 基础生命值的倍率。"
+      },
+      "manamodifier": {
+        "title": "ManaModifier",
+        "description": "应用于 creature_classlevelstats 基础法力值的倍率。"
+      },
+      "armormodifier": {
+        "title": "ArmorModifier",
+        "description": "应用于 creature_classlevelstats 基础护甲值的倍率。"
+      },
+      "experiencemodifier": {
+        "title": "ExperienceModifier",
+        "description": "应用于击杀时基础经验值的倍率（0 = 不给予经验）。"
+      },
+      "racialleader": {
+        "title": "RacialLeader",
+        "description": "将该生物标记为阵营种族领袖（1 = 是，0 = 否）。"
+      },
+      "movementid": {
+        "title": "movementId",
+        "description": "用于自定义移动动画的 CreatureMovementInfo.dbc ID。"
+      },
+      "regenhealth": {
+        "title": "RegenHealth",
+        "description": "生物在脱战后是否恢复生命值（1 = 是，0 = 否）。"
+      },
+      "mechanic_immune_mask": {
+        "title": "mechanic_immune_mask",
+        "description": "生物免疫的法术机制位掩码（魅惑、恐惧、昏迷、定身、沉默等）。"
+      },
+      "creatureimmunitiesid": {
+        "title": "CreatureImmunitiesId",
+        "description": "引用生物免疫数据的可选免疫配置 ID。"
+      },
+      "flags_extra": {
+        "title": "flags_extra",
+        "description": "控制特殊行为的服务端位掩码（触发器、平民、卫兵、免疫嘲讽、地下城首领等）。"
+      },
+      "scriptname": {
+        "title": "ScriptName",
+        "description": "在核心中绑定到此生物的 C++ 脚本名称（优先级高于 AIName）。"
+      },
+      "verifiedbuild": {
+        "title": "VerifiedBuild",
+        "description": "抓包/验证此行数据的客户端构建号（0 = 未验证，-1 = 自定义/占位）。"
+      },
+      "modelid": {
+        "title": "modelid",
+        "description": "用于渲染生物视觉模型的 CreatureDisplayInfo.dbc 显示 ID。"
+      },
+      "questitem": {
+        "title": "questItem",
+        "description": "旧版数据库中显示在生物提示框/掉落信息中的任务物品编号。"
+      }
+    },
+    "item_template": {
+      "entry": {
+        "title": "entry",
+        "description": "标识此物品模板的唯一主键。"
+      },
+      "class": {
+        "title": "class",
+        "description": "物品主分类（0 = 消耗品，1 = 容器，2 = 武器，4 = 护甲，12 = 任务等）。"
+      },
+      "subclass": {
+        "title": "subclass",
+        "description": "取决于大类的子分类（例如剑、斧、布甲、板甲、药水）。"
+      },
+      "soundoverridesubclass": {
+        "title": "SoundOverrideSubclass",
+        "description": "覆盖武器击中音效的子类（-1 = 使用默认子类音效）。"
+      },
+      "name": {
+        "title": "name",
+        "description": "显示在背包、提示框和聊天链接中的物品名称。"
+      },
+      "displayid": {
+        "title": "displayid",
+        "description": "定义物品图标和 3D 模型的 ItemDisplayInfo.dbc ID。"
+      },
+      "quality": {
+        "title": "Quality",
+        "description": "物品稀有度颜色（0 = 粗糙，1 = 普通，2 = 优秀，3 = 精良，4 = 史诗，5 = 传说，6 = 神器，7 = 传家宝）。"
+      },
+      "flags": {
+        "title": "Flags",
+        "description": "控制物品属性的位掩码（魔法制造、可打开、英雄、装备唯一、小队掉落等）。"
+      },
+      "flagsextra": {
+        "title": "FlagsExtra",
+        "description": "额外位掩码（仅限部落/联盟、禁用需求掷骰、战网通行证绑定等）。"
+      },
+      "flagscustom": {
+        "title": "flagsCustom",
+        "description": "服务端自定义标志（例如实时倒计时、忽略任务状态、遵循分配规则）。"
+      },
+      "buycount": {
+        "title": "BuyCount",
+        "description": "从商人处每次点击购买时的堆叠数量。"
+      },
+      "buyprice": {
+        "title": "BuyPrice",
+        "description": "从商人处购买的价格，单位为铜币（100 = 1 银，10000 = 1 金）。"
+      },
+      "sellprice": {
+        "title": "SellPrice",
+        "description": "出售给商人时获得的铜币数量（0 = 无法出售）。"
+      },
+      "inventorytype": {
+        "title": "InventoryType",
+        "description": "物品可穿戴的装备部位（0 = 不可装备，1 = 头部，13 = 单手，17 = 双手等）。"
+      },
+      "allowableclass": {
+        "title": "AllowableClass",
+        "description": "允许使用/装备该物品的职业位掩码（-1 = 所有职业）。"
+      },
+      "allowablerace": {
+        "title": "AllowableRace",
+        "description": "允许使用/装备该物品的种族位掩码（-1 = 所有种族）。"
+      },
+      "itemlevel": {
+        "title": "ItemLevel",
+        "description": "用于属性预算和需求计算的基础物品等级（iLvl）。"
+      },
+      "requiredlevel": {
+        "title": "RequiredLevel",
+        "description": "装备或使用该物品所需的最低角色等级。"
+      },
+      "requiredskill": {
+        "title": "RequiredSkill",
+        "description": "使用/装备该物品所需的 SkillLine.dbc ID（例如工程学、骑术）。"
+      },
+      "requiredskillrank": {
+        "title": "RequiredSkillRank",
+        "description": "在 RequiredSkill 中所需的最低技能等级。"
+      },
+      "requiredspell": {
+        "title": "requiredspell",
+        "description": "玩家使用此物品必须学会的法术 ID。"
+      },
+      "requiredhonorrank": {
+        "title": "requiredhonorrank",
+        "description": "使用此物品所需的旧版 PvP 军衔等级。"
+      },
+      "requiredcityrank": {
+        "title": "RequiredCityRank",
+        "description": "未使用/旧版的城市军衔需求。"
+      },
+      "requiredreputationfaction": {
+        "title": "RequiredReputationFaction",
+        "description": "玩家必须达到 RequiredReputationRank 声望的 Faction.dbc ID。"
+      },
+      "requiredreputationrank": {
+        "title": "RequiredReputationRank",
+        "description": "与 RequiredReputationFaction 所需的最低声望等级（4 = 友善，5 = 尊敬，6 = 崇敬，7 = 崇拜）。"
+      },
+      "maxcount": {
+        "title": "maxcount",
+        "description": "玩家最多可同时拥有的数量（0 = 不限，1 = 唯一）。"
+      },
+      "stackable": {
+        "title": "stackable",
+        "description": "单个背包格子内可堆叠的最大数量。"
+      },
+      "containerslots": {
+        "title": "ContainerSlots",
+        "description": "如果此物品是背包/容器，其提供的背包格数。"
+      },
+      "statscount": {
+        "title": "StatsCount",
+        "description": "有效的 stat_type/stat_value 属性对数量（TrinityCore 使用；AzerothCore 自动计算）。"
+      },
+      "stat_type": {
+        "title": "stat_type",
+        "description": "装备时提供的属性加成类型（力量、敏捷、耐力、智力、爆击、急速等）。"
+      },
+      "stat_value": {
+        "title": "stat_value",
+        "description": "对应 stat_type 加成的数值。"
+      },
+      "scalingstatdistribution": {
+        "title": "ScalingStatDistribution",
+        "description": "用于传家宝/动态缩放物品的 ScalingStatDistribution.dbc ID。"
+      },
+      "scalingstatvalue": {
+        "title": "ScalingStatValue",
+        "description": "选择 ScalingStatValues.dbc 中哪些列应用于此物品的位掩码。"
+      },
+      "dmg_min": {
+        "title": "dmg_min",
+        "description": "该伤害分量每次命中的最低武器伤害。"
+      },
+      "dmg_max": {
+        "title": "dmg_max",
+        "description": "该伤害分量每次命中的最高武器伤害。"
+      },
+      "dmg_type": {
+        "title": "dmg_type",
+        "description": "该武器伤害分量的法术/物理伤害系别。"
+      },
+      "armor": {
+        "title": "armor",
+        "description": "装备此物品时提供的护甲值。"
+      },
+      "holy_res": {
+        "title": "holy_res",
+        "description": "装备时提供的神圣法术抗性加成。"
+      },
+      "fire_res": {
+        "title": "fire_res",
+        "description": "装备时提供的火焰法术抗性加成。"
+      },
+      "nature_res": {
+        "title": "nature_res",
+        "description": "装备时提供的自然法术抗性加成。"
+      },
+      "frost_res": {
+        "title": "frost_res",
+        "description": "装备时提供的冰霜法术抗性加成。"
+      },
+      "shadow_res": {
+        "title": "shadow_res",
+        "description": "装备时提供的暗影法术抗性加成。"
+      },
+      "arcane_res": {
+        "title": "arcane_res",
+        "description": "装备时提供的奥术法术抗性加成。"
+      },
+      "delay": {
+        "title": "delay",
+        "description": "武器攻击速度，单位为毫秒（例如 2600 = 2.60 秒）。"
+      },
+      "ammo_type": {
+        "title": "ammo_type",
+        "description": "远程武器消耗的弹药类型（0 = 无，2 = 箭矢，3 = 子弹）。"
+      },
+      "rangedmodrange": {
+        "title": "RangedModRange",
+        "description": "远程武器射程修正值（弓/枪/弩通常为 100）。"
+      },
+      "spellid": {
+        "title": "spellid",
+        "description": "此物品施放或触发的 Spell.dbc ID。"
+      },
+      "spelltrigger": {
+        "title": "spelltrigger",
+        "description": "法术激活时机（0 = 使用，1 = 装备时，2 = 击中时可能，4 = 灵魂石，5 = 无延迟使用，6 = 学习）。"
+      },
+      "spellcharges": {
+        "title": "spellcharges",
+        "description": "消耗前的充能次数（0 = 无限，负数 = 次数耗尽时摧毁物品）。"
+      },
+      "spellppmrate": {
+        "title": "spellppmRate",
+        "description": "“击中时可能”法术的每分钟触发次数（0 = 使用法术默认触发几率）。"
+      },
+      "spellcooldown": {
+        "title": "spellcooldown",
+        "description": "此法术的冷却时间，单位为毫秒（-1 = 使用法术默认冷却时间）。"
+      },
+      "spellcategory": {
+        "title": "spellcategory",
+        "description": "用于共享类别冷却时间的 SpellCategory.dbc ID。"
+      },
+      "spellcategorycooldown": {
+        "title": "spellcategorycooldown",
+        "description": "共享类别冷却时间，单位为毫秒（-1 = 使用默认值）。"
+      },
+      "bonding": {
+        "title": "bonding",
+        "description": "灵魂绑定方式（0 = 无，1 = 拾取后绑定，2 = 装备后绑定，3 = 使用后绑定，4 = 任务物品）。"
+      },
+      "description": {
+        "title": "description",
+        "description": "显示在物品提示框底部的黄色说明文字。"
+      },
+      "pagetext": {
+        "title": "PageText",
+        "description": "可读的书籍、信件或卷轴对应的 page_text.ID 引用。"
+      },
+      "languageid": {
+        "title": "LanguageID",
+        "description": "书写 PageText 所用的 Languages.dbc ID（0 = 通用）。"
+      },
+      "pagematerial": {
+        "title": "PageMaterial",
+        "description": "定义阅读物品时背景纹理的 PageTextMaterial.dbc ID（羊皮纸、石材、大理石等）。"
+      },
+      "startquest": {
+        "title": "startquest",
+        "description": "玩家右键点击该物品时接取的任务 ID（quest_template.ID）。"
+      },
+      "material": {
+        "title": "Material",
+        "description": "控制在背包中移动该物品时所播放音效的 Material.dbc ID。"
+      },
+      "sheath": {
+        "title": "sheath",
+        "description": "武器在角色身上的收起位置（1 = 双手背负，3 = 腰侧，4 = 盾牌等）。"
+      },
+      "randomproperty": {
+        "title": "RandomProperty",
+        "description": "随机属性/后缀附魔的 item_enchantment_template.entry 引用（与 RandomSuffix 互斥）。"
+      },
+      "randomsuffix": {
+        "title": "RandomSuffix",
+        "description": "缩放型随机后缀的 item_enchantment_template.entry 引用（与 RandomProperty 互斥）。"
+      },
+      "block": {
+        "title": "block",
+        "description": "装备时提供的盾牌格挡值。"
+      },
+      "itemset": {
+        "title": "itemset",
+        "description": "将此物品关联至含套装效果的护甲/武器套装的 ItemSet.dbc ID。"
+      },
+      "maxdurability": {
+        "title": "MaxDurability",
+        "description": "物品的最大耐久度（0 = 无法摧毁/无耐久损耗）。"
+      },
+      "area": {
+        "title": "area",
+        "description": "限制此物品可使用区域的 AreaTable.dbc ID（0 = 任意区域）。"
+      },
+      "map": {
+        "title": "Map",
+        "description": "限制此物品可使用地图/副本的 Map.dbc ID（0 = 任意地图）。"
+      },
+      "bagfamily": {
+        "title": "BagFamily",
+        "description": "定义哪些专业背包可以存放此物品的位掩码（草药、灵魂碎片、采矿、宝石等）。"
+      },
+      "totemcategory": {
+        "title": "TotemCategory",
+        "description": "将此物品标记为专业工具或萨满图腾的 TotemCategory.dbc ID。"
+      },
+      "socketcolor": {
+        "title": "socketColor",
+        "description": "宝石插槽颜色（1 = 多彩，2 = 红色，4 = 黄色，8 = 蓝色）。"
+      },
+      "socketcontent": {
+        "title": "socketContent",
+        "description": "内部插槽内容字段（通常为 0）。"
+      },
+      "socketbonus": {
+        "title": "socketBonus",
+        "description": "当所有宝石插槽颜色匹配时授予的 SpellItemEnchantment.dbc ID。"
+      },
+      "gemproperties": {
+        "title": "GemProperties",
+        "description": "当此物品本身是可镶嵌宝石时使用的 GemProperties.dbc ID。"
+      },
+      "requireddisenchantskill": {
+        "title": "RequiredDisenchantSkill",
+        "description": "分解此物品所需的最低附魔技能（-1 = 无法分解）。"
+      },
+      "armordamagemodifier": {
+        "title": "ArmorDamageModifier",
+        "description": "已弃用/未使用的护甲伤害修正字段。"
+      },
+      "duration": {
+        "title": "duration",
+        "description": "临时物品的存活时间，单位为秒（0 = 永久）。"
+      },
+      "itemlimitcategory": {
+        "title": "ItemLimitCategory",
+        "description": "限制同一类别物品可装备/携带数量的 ItemLimitCategory.dbc ID。"
+      },
+      "holidayid": {
+        "title": "HolidayId",
+        "description": "将此物品限制于特定季节性世界事件的 Holidays.dbc ID（0 = 始终可用）。"
+      },
+      "scriptname": {
+        "title": "ScriptName",
+        "description": "在核心中绑定到此物品的 C++ 物品脚本名称。"
+      },
+      "disenchantid": {
+        "title": "DisenchantID",
+        "description": "定义分解此物品时产出材料的 disenchant_loot_template.Entry 引用。"
+      },
+      "foodtype": {
+        "title": "FoodType",
+        "description": "猎人宠物食物类别（1 = 肉类，2 = 鱼类，3 = 奶酪，4 = 面包，5 = 蘑菇，6 = 水果）。"
+      },
+      "minmoneyloot": {
+        "title": "minMoneyLoot",
+        "description": "打开此带锁箱子/容器物品时包含的最低铜币数量。"
+      },
+      "maxmoneyloot": {
+        "title": "maxMoneyLoot",
+        "description": "打开此带锁箱子/容器物品时包含的最高铜币数量。"
+      },
+      "verifiedbuild": {
+        "title": "VerifiedBuild",
+        "description": "抓包/验证此物品行数据的客户端构建号。"
+      },
+      "flags3": {
+        "title": "Flags3",
+        "description": "MoP 5.4.8 tertiary item bitmask (upgradable items, FFA loot, heirloom display, dual wield, etc.)."
+      },
+      "statscalingfactor": {
+        "title": "StatScalingFactor",
+        "description": "Float multiplier scaling item stat budget in Cataclysm/MoP."
+      },
+      "currencysubstitutionid": {
+        "title": "CurrencySubstitutionId",
+        "description": "Currency ID granted instead of this item when looted or rewarded (MoP 5.4.8)."
+      },
+      "currencysubstitutioncount": {
+        "title": "CurrencySubstitutionCount",
+        "description": "Amount of the substitution currency granted instead of this item."
+      },
+      "stat_unk1": {
+        "title": "stat_unk1_N (StatPercentEditor)",
+        "description": "Stat allocation weight used in MoP 5.4.8 to scale this stat dynamically by Item Level."
+      },
+      "stat_unk2": {
+        "title": "stat_unk2_N (SocketCostMultiplier)",
+        "description": "Socket budget penalty multiplier for this stat in MoP 5.4.8."
+      },
+      "unk430_1": {
+        "title": "unk430_1",
+        "description": "Float scaling/variance coefficient introduced in Cataclysm 4.3+ / MoP 5.4.8."
+      },
+      "unk430_2": {
+        "title": "unk430_2",
+        "description": "Secondary float scaling coefficient introduced in Cataclysm 4.3+ / MoP 5.4.8."
+      },
+      "lockid": {
+        "title": "lockid",
+        "description": "Lock.dbc entry required to open this item (used by lockboxes and locked containers)."
+      }
+    },
+    "quest_template": {
+      "id": {
+        "title": "ID",
+        "description": "标识此任务模板的唯一主键。"
+      },
+      "questtype": {
+        "title": "QuestType",
+        "description": "任务接取/完成方式（0 = 自动完成，1 = 禁用，2 = 普通）。"
+      },
+      "questlevel": {
+        "title": "QuestLevel",
+        "description": "用于计算经验和难度颜色的任务预期等级（-1 = 随玩家等级缩放）。"
+      },
+      "minlevel": {
+        "title": "MinLevel",
+        "description": "接取此任务所需的最低角色等级。"
+      },
+      "questsortid": {
+        "title": "QuestSortID",
+        "description": "任务日志分类：正值 = AreaTable.dbc 区域 ID，负值 = -QuestSort.dbc ID。"
+      },
+      "zoneorsort": {
+        "title": "ZoneOrSort",
+        "description": "任务日志分类：正值 = AreaTable.dbc 区域 ID，负值 = -QuestSort.dbc ID。"
+      },
+      "questinfoid": {
+        "title": "QuestInfoID",
+        "description": "显示在任务日志中的 QuestInfo.dbc 标签（组队、地下城、团队、英雄、PvP 等）。"
+      },
+      "suggestedgroupnum": {
+        "title": "SuggestedGroupNum",
+        "description": "任务日志中显示的建议组队人数。"
+      },
+      "requiredfactionid": {
+        "title": "RequiredFactionId",
+        "description": "接取此任务所需的 Faction.dbc ID。"
+      },
+      "requiredfactionvalue": {
+        "title": "RequiredFactionValue",
+        "description": "在 RequiredFactionId 中所需的最低声望点数。"
+      },
+      "rewardnextquest": {
+        "title": "RewardNextQuest",
+        "description": "完成此任务后在交付窗口中自动提供的后续任务 ID。"
+      },
+      "rewardxpdifficulty": {
+        "title": "RewardXPDifficulty",
+        "description": "指向 QuestXP.dbc 的索引（0–8），用于确定对应 QuestLevel 的基础经验奖励。"
+      },
+      "rewardmoney": {
+        "title": "RewardMoney",
+        "description": "完成时奖励的铜币数量（负数 = 完成任务需要支付金钱）。"
+      },
+      "rewardmoneydifficulty": {
+        "title": "RewardMoneyDifficulty",
+        "description": "用于满级时额外金币奖励缩放的难度索引。"
+      },
+      "rewardspell": {
+        "title": "RewardSpell",
+        "description": "交付任务时对玩家施放或使其学会的法术 ID。"
+      },
+      "rewardhonor": {
+        "title": "RewardHonor",
+        "description": "完成任务时奖励的固定荣誉点数。"
+      },
+      "rewardkillhonor": {
+        "title": "RewardKillHonor",
+        "description": "完成时奖励的基于等级的荣誉击杀倍率。"
+      },
+      "startitem": {
+        "title": "StartItem",
+        "description": "接取任务时自动放入玩家背包的物品编号。"
+      },
+      "flags": {
+        "title": "Flags",
+        "description": "QUEST_FLAGS 位掩码（保持存活、可共享、日常、周常、自动接取等）。"
+      },
+      "specialflags": {
+        "title": "SpecialFlags",
+        "description": "服务端任务特殊标志（可重复、外部事件、自动接取、探索等）。"
+      },
+      "allowableraces": {
+        "title": "AllowableRaces",
+        "description": "允许接取此任务的种族位掩码（0 = 所有种族）。"
+      },
+      "timeallowed": {
+        "title": "TimeAllowed",
+        "description": "完成任务的时间限制，单位为秒（0 = 无时间限制）。"
+      },
+      "requiredplayerkills": {
+        "title": "RequiredPlayerKills",
+        "description": "完成此 PvP 任务所需的敌方玩家击杀数。"
+      },
+      "prevquestid": {
+        "title": "PrevQuestId",
+        "description": "此任务可用前必须完成的前置任务 ID（若为负数则表示需要当前处于进行中）。"
+      },
+      "nextquestid": {
+        "title": "NextQuestId",
+        "description": "任务链中的下一个任务 ID。"
+      },
+      "exclusivegroup": {
+        "title": "ExclusiveGroup",
+        "description": "将互斥任务分组（正数 = 只能完成其中之一；负数 = 必须全部完成）。"
+      },
+      "logtitle": {
+        "title": "LogTitle",
+        "description": "显示在任务日志和 NPC 对话中的任务标题。"
+      },
+      "logdescription": {
+        "title": "LogDescription",
+        "description": "显示在任务追踪器和任务日志顶部的简短目标摘要。"
+      },
+      "questdescription": {
+        "title": "QuestDescription",
+        "description": "接取任务时及任务日志中显示的完整剧情/背景描述。"
+      },
+      "areadescription": {
+        "title": "AreaDescription",
+        "description": "完成探索/区域触发器目标时显示的文本。"
+      },
+      "questcompletionlog": {
+        "title": "QuestCompletionLog",
+        "description": "所有目标完成后在任务日志中显示的消息（例如“回到……那里去”）。"
+      },
+      "objectivetext": {
+        "title": "ObjectiveText",
+        "description": "在任务追踪器中替代对应 RequiredNpcOrGo 目标显示的自定义文本。"
+      },
+      "requirednpcorgo": {
+        "title": "RequiredNpcOrGo",
+        "description": "需要击杀或交互的目标：正值 = creature_template.entry，负值 = -gameobject_template.entry。"
+      },
+      "requirednpcorgocount": {
+        "title": "RequiredNpcOrGoCount",
+        "description": "对应 RequiredNpcOrGo 所需的击杀或交互次数。"
+      },
+      "requireditemid": {
+        "title": "RequiredItemId",
+        "description": "玩家为完成任务必须收集并交付的物品编号。"
+      },
+      "requireditemcount": {
+        "title": "RequiredItemCount",
+        "description": "对应 RequiredItemId 所需的数量。"
+      },
+      "itemdrop": {
+        "title": "ItemDrop",
+        "description": "进行此任务期间掉落的任务专属物品编号（不直接列为任务目标）。"
+      },
+      "itemdropquantity": {
+        "title": "ItemDropQuantity",
+        "description": "玩家可掉落 ItemDrop 的最大数量。"
+      },
+      "rewarditem": {
+        "title": "RewardItem",
+        "description": "完成任务时必定获得的奖励物品编号。"
+      },
+      "rewardamount": {
+        "title": "RewardAmount",
+        "description": "对应固定奖励物品 RewardItem 的数量。"
+      },
+      "rewardchoiceitemid": {
+        "title": "RewardChoiceItemID",
+        "description": "完成任务时玩家可从中任选其一的可选奖励物品编号。"
+      },
+      "rewardchoiceitemquantity": {
+        "title": "RewardChoiceItemQuantity",
+        "description": "对应可选奖励物品 RewardChoiceItemID 的数量。"
+      },
+      "rewardfactionid": {
+        "title": "RewardFactionID",
+        "description": "完成此任务时增加/减少声望的 Faction.dbc ID。"
+      },
+      "rewardfactionvalue": {
+        "title": "RewardFactionValue",
+        "description": "声望数量对应的 QuestFactionReward.dbc 索引（或取决于核心的直接数值）。"
+      },
+      "rewardfactionoverride": {
+        "title": "RewardFactionOverride",
+        "description": "以百分之一为单位的显式声望覆盖值（例如 25000 = +250 声望），非零时会替换 RewardFactionValue。"
+      },
+      "rewardtitle": {
+        "title": "RewardTitle",
+        "description": "完成任务时授予玩家的 CharTitles.dbc ID 头衔。"
+      },
+      "rewardtalents": {
+        "title": "RewardTalents",
+        "description": "完成任务时授予的额外天赋点数（例如死亡骑士新手任务）。"
+      },
+      "rewardarenapoints": {
+        "title": "RewardArenaPoints",
+        "description": "完成任务时奖励的竞技场点数。"
+      }
+    },
+    "gameobject_template": {
+      "entry": {
+        "title": "entry",
+        "description": "标识此游戏对象模板的唯一主键。"
+      },
+      "type": {
+        "title": "type",
+        "description": "决定行为及 Data0–Data23 含义的游戏对象类型（0 = 门，2 = 任务发布者，3 = 宝箱，10 = Goober 等）。"
+      },
+      "displayid": {
+        "title": "displayId",
+        "description": "定义 3D 模型、碰撞和动画的 GameObjectDisplayInfo.dbc ID。"
+      },
+      "name": {
+        "title": "name",
+        "description": "显示在提示框和交互文本中的游戏对象名称。"
+      },
+      "iconname": {
+        "title": "IconName",
+        "description": "鼠标悬停在该对象上时显示的光标图标（例如 Interact、LootAll、Speak、Taxi、Repair）。"
+      },
+      "castbarcaption": {
+        "title": "castBarCaption",
+        "description": "交互或打开此对象时显示在玩家施法条上的文本。"
+      },
+      "unk1": {
+        "title": "unk1",
+        "description": "发送至客户端的未知/未使用字符串字段。"
+      },
+      "size": {
+        "title": "size",
+        "description": "游戏对象模型的视觉缩放倍率（1.0 = 正常大小）。"
+      },
+      "data": {
+        "title": "Data",
+        "description": "特定于类型的参数，其含义取决于所选的游戏对象类型（例如 Lock ID、Loot ID、Spell ID、Quest ID）。"
+      },
+      "ainame": {
+        "title": "AIName",
+        "description": "此游戏对象使用的核心 AI 处理器（例如 SmartGameObjectAI）。"
+      },
+      "scriptname": {
+        "title": "ScriptName",
+        "description": "在核心中绑定到此游戏对象的 C++ 脚本名称。"
+      },
+      "faction": {
+        "title": "faction",
+        "description": "用于内联附加表核心的 FactionTemplate.dbc ID（控制哪个阵营可交互或会受到陷阱攻击）。"
+      },
+      "flags": {
+        "title": "flags",
+        "description": "GO_FLAG 位掩码（使用中、已锁定、不可选中、不消失、已触发等）。"
+      },
+      "questitem": {
+        "title": "QuestItem",
+        "description": "关联到此游戏对象以在任务提示框中显示的任务物品编号。"
+      },
+      "unkint32": {
+        "title": "unkInt32",
+        "description": "未知/核心特定的 32 位整数字段。"
+      }
+    }
+  },
+  "enums": {
+    "damageSchool": {
+      "0": "物理",
+      "1": "神圣",
+      "2": "火焰",
+      "3": "自然",
+      "4": "冰霜",
+      "5": "暗影",
+      "6": "奥术"
+    },
+    "creatureRank": {
+      "0": "普通",
+      "1": "精英",
+      "2": "稀有精英",
+      "3": "首领",
+      "4": "稀有"
+    },
+    "creatureUnitClass": {
+      "1": "战士",
+      "2": "圣骑士",
+      "4": "潜行者",
+      "8": "法师"
+    },
+    "creatureMovementType": {
+      "0": "原地",
+      "1": "随机",
+      "2": "路径点"
+    },
+    "creatureType": {
+      "0": "无",
+      "1": "野兽",
+      "2": "龙类",
+      "3": "恶魔",
+      "4": "元素生物",
+      "5": "巨人",
+      "6": "亡灵",
+      "7": "人型生物",
+      "8": "小动物",
+      "9": "机械",
+      "10": "未指定",
+      "11": "图腾",
+      "12": "非战斗宠物",
+      "13": "气体云雾"
+    },
+    "itemQuality": {
+      "0": "粗糙",
+      "1": "普通",
+      "2": "优秀",
+      "3": "精良",
+      "4": "史诗",
+      "5": "传说",
+      "6": "神器",
+      "7": "传家宝"
+    },
+    "itemBonding": {
+      "0": "不绑定",
+      "1": "拾取后绑定",
+      "2": "装备后绑定",
+      "3": "使用后绑定",
+      "4": "任务物品",
+      "5": "任务物品 1"
+    },
+    "itemSocketColor": {
+      "0": "无",
+      "1": "多彩",
+      "2": "红色",
+      "4": "黄色",
+      "8": "蓝色"
+    },
+    "itemFoodType": {
+      "0": "无",
+      "1": "肉类",
+      "2": "鱼类",
+      "3": "奶酪",
+      "4": "面包",
+      "5": "蘑菇",
+      "6": "水果",
+      "7": "生肉",
+      "8": "生鱼"
+    },
+    "itemAmmoType": {
+      "0": "无",
+      "2": "箭矢",
+      "3": "子弹"
+    },
+    "itemSpellTrigger": {
+      "0": "使用",
+      "1": "装备时",
+      "2": "击中时可能",
+      "4": "灵魂石",
+      "5": "无延迟使用",
+      "6": "学习法术 ID"
+    },
+    "questType": {
+      "0": "自动完成",
+      "1": "禁用",
+      "2": "普通"
+    },
+    "classes": {
+      "WARRIOR": "战士",
+      "PALADIN": "圣骑士",
+      "HUNTER": "猎人",
+      "ROGUE": "潜行者",
+      "PRIEST": "牧师",
+      "DEATH_KNIGHT": "死亡骑士",
+      "SHAMAN": "萨满祭司",
+      "MAGE": "法师",
+      "WARLOCK": "术士",
+      "DRUID": "德鲁伊",
+      "MONK": "武僧"
+    },
+    "races": {
+      "HUMAN": "人类",
+      "ORC": "兽人",
+      "DWARF": "矮人",
+      "NIGHT_ELF": "暗夜精灵",
+      "UNDEAD": "亡灵",
+      "TAUREN": "牛头人",
+      "GNOME": "侏儒",
+      "TROLL": "巨魔",
+      "GOBLIN": "地精",
+      "BLOOD_ELF": "血精灵",
+      "DRAENEI": "德莱尼",
+      "WORGEN": "狼人",
+      "PANDAREN_NEUTRAL": "熊猫人",
+      "PANDAREN_ALLIANCE": "熊猫人（联盟）",
+      "PANDAREN_HORDE": "熊猫人（部落）"
+    },
+    "allowableClass": {
+      "WARRIOR": "战士",
+      "PALADIN": "圣骑士",
+      "HUNTER": "猎人",
+      "ROGUE": "潜行者",
+      "PRIEST": "牧师",
+      "DEATH_KNIGHT": "死亡骑士",
+      "SHAMAN": "萨满祭司",
+      "MAGE": "法师",
+      "WARLOCK": "术士",
+      "DRUID": "德鲁伊"
+    },
+    "allowableRace": {
+      "HUMAN": "人类",
+      "ORC": "兽人",
+      "DWARF": "矮人",
+      "NIGHT_ELF": "暗夜精灵",
+      "UNDEAD": "亡灵",
+      "TAUREN": "牛头人",
+      "GNOME": "侏儒",
+      "TROLL": "巨魔",
+      "BLOOD_ELF": "血精灵",
+      "DRAENEI": "德莱尼"
+    },
+    "presets": {
+      "allClasses": "所有职业",
+      "alliance": "联盟",
+      "horde": "部落",
+      "allRaces": "所有种族"
+    },
+    "itemClass": {
+      "0": "消耗品",
+      "1": "容器",
+      "2": "武器",
+      "3": "宝石",
+      "4": "护甲",
+      "5": "材料",
+      "6": "弹药",
+      "7": "商品",
+      "8": "通用（已废弃）",
+      "9": "配方",
+      "10": "货币（已废弃）",
+      "11": "箭袋",
+      "12": "任务",
+      "13": "钥匙",
+      "14": "永久（已废弃）",
+      "15": "杂项",
+      "16": "雕文"
+    },
+    "itemInventoryType": {
+      "0": "不可装备",
+      "1": "头部",
+      "2": "颈部",
+      "3": "肩部",
+      "4": "衬衣",
+      "5": "胸部",
+      "6": "腰部",
+      "7": "腿部",
+      "8": "脚",
+      "9": "手腕",
+      "10": "手",
+      "11": "手指",
+      "12": "饰品",
+      "13": "单手",
+      "14": "盾牌",
+      "15": "远程",
+      "16": "背部",
+      "17": "双手",
+      "18": "背包",
+      "19": "战袍",
+      "20": "长袍",
+      "21": "主手",
+      "22": "副手",
+      "23": "副手物品（书籍）",
+      "24": "弹药",
+      "25": "投掷",
+      "26": "远程（右）",
+      "27": "箭袋",
+      "28": "圣物"
+    },
+    "itemMaterial": {
+      "0": "未定义",
+      "1": "金属",
+      "2": "木材",
+      "3": "液体",
+      "4": "珠宝",
+      "5": "锁链",
+      "6": "板甲",
+      "7": "布料",
+      "8": "皮革",
+      "-1": "消耗品"
+    },
+    "itemSheath": {
+      "0": "无",
+      "1": "双手武器",
+      "2": "法杖",
+      "3": "单手武器",
+      "4": "盾牌",
+      "5": "附魔棒",
+      "6": "副手"
+    },
+    "questInfo": {
+      "0": "普通",
+      "1": "组队",
+      "21": "生活",
+      "41": "PvP",
+      "62": "团队",
+      "81": "地下城",
+      "82": "世界事件",
+      "83": "传说",
+      "84": "护送",
+      "85": "英雄",
+      "88": "团队 (10)",
+      "89": "团队 (25)"
+    },
+    "itemSubclass": {
+      "0": {
+        "0": "消耗品",
+        "1": "药水",
+        "2": "药剂",
+        "3": "合剂",
+        "4": "卷轴",
+        "5": "食物与饮料",
+        "6": "物品强化",
+        "7": "绷带",
+        "8": "其他"
+      },
+      "1": {
+        "0": "背包",
+        "1": "灵魂袋",
+        "2": "草药袋",
+        "3": "附魔袋",
+        "4": "工程学袋",
+        "5": "宝石袋",
+        "6": "矿石袋",
+        "7": "制皮袋",
+        "8": "铭文袋"
+      },
+      "2": {
+        "0": "单手斧",
+        "1": "双手斧",
+        "2": "弓",
+        "3": "枪械",
+        "4": "单手锤",
+        "5": "双手锤",
+        "6": "长柄武器",
+        "7": "单手剑",
+        "8": "双手剑",
+        "9": "已废弃",
+        "10": "法杖",
+        "11": "异种武器",
+        "12": "异种武器",
+        "13": "拳套",
+        "14": "杂项",
+        "15": "匕首",
+        "16": "投掷武器",
+        "17": "长矛",
+        "18": "弩",
+        "19": "魔杖",
+        "20": "鱼竿"
+      },
+      "3": {
+        "0": "红色",
+        "1": "蓝色",
+        "2": "黄色",
+        "3": "紫色",
+        "4": "绿色",
+        "5": "橙色",
+        "6": "多彩",
+        "7": "简易",
+        "8": "棱彩"
+      },
+      "4": {
+        "0": "杂项",
+        "1": "布甲",
+        "2": "皮甲",
+        "3": "锁甲",
+        "4": "板甲",
+        "5": "圆盾（已废弃）",
+        "6": "盾牌",
+        "7": "圣契",
+        "8": "神像",
+        "9": "图腾",
+        "10": "魔印"
+      },
+      "5": {
+        "0": "材料"
+      },
+      "6": {
+        "0": "魔杖（已废弃）",
+        "1": "弩箭（已废弃）",
+        "2": "箭矢",
+        "3": "子弹",
+        "4": "投掷（已废弃）"
+      },
+      "7": {
+        "0": "商品",
+        "1": "零件",
+        "2": "爆炸物",
+        "3": "装置",
+        "4": "珠宝加工",
+        "5": "布料",
+        "6": "皮革",
+        "7": "金属与矿石",
+        "8": "肉类",
+        "9": "草药",
+        "10": "元素",
+        "11": "其他",
+        "12": "附魔",
+        "13": "材料",
+        "14": "护甲附魔",
+        "15": "武器附魔"
+      },
+      "8": {
+        "0": "通用（已废弃）"
+      },
+      "9": {
+        "0": "书籍",
+        "1": "制皮",
+        "2": "裁缝",
+        "3": "工程学",
+        "4": "锻造",
+        "5": "烹饪",
+        "6": "炼金术",
+        "7": "急救",
+        "8": "附魔",
+        "9": "钓鱼",
+        "10": "珠宝加工",
+        "11": "铭文"
+      },
+      "10": {
+        "0": "货币（已废弃）"
+      },
+      "11": {
+        "0": "箭袋（已废弃）",
+        "1": "箭袋（已废弃）",
+        "2": "箭袋",
+        "3": "弹药袋"
+      },
+      "12": {
+        "0": "任务"
+      },
+      "13": {
+        "0": "钥匙",
+        "1": "开锁工具"
+      },
+      "14": {
+        "0": "永久"
+      },
+      "15": {
+        "0": "垃圾",
+        "1": "材料",
+        "2": "宠物",
+        "3": "节日",
+        "4": "其他",
+        "5": "坐骑"
+      },
+      "16": {
+        "1": "战士",
+        "2": "圣骑士",
+        "3": "猎人",
+        "4": "潜行者",
+        "5": "牧师",
+        "6": "死亡骑士",
+        "7": "萨满祭司",
+        "8": "法师",
+        "9": "术士",
+        "11": "德鲁伊"
+      }
+    },
+    "itemStatType": {
+      "0": "法力值",
+      "1": "生命值",
+      "3": "敏捷",
+      "4": "力量",
+      "5": "智力",
+      "6": "精神",
+      "7": "耐力",
+      "12": "防御等级",
+      "13": "躲闪等级",
+      "14": "招架等级",
+      "15": "格挡等级",
+      "16": "近战命中等级",
+      "17": "远程命中等级",
+      "18": "法术命中等级",
+      "19": "近战爆击等级",
+      "20": "远程爆击等级",
+      "21": "法术爆击等级",
+      "22": "近战命中躲避",
+      "23": "远程命中躲避",
+      "24": "法术命中躲避",
+      "25": "近战爆击躲避",
+      "26": "远程爆击躲避",
+      "27": "法术爆击躲避",
+      "28": "近战急速等级",
+      "29": "远程急速等级",
+      "30": "法术急速等级",
+      "31": "命中等级",
+      "32": "爆击等级",
+      "33": "命中躲避等级",
+      "34": "爆击躲避等级",
+      "35": "韧性等级",
+      "36": "急速等级",
+      "37": "精准等级",
+      "38": "攻击强度",
+      "39": "远程攻击强度",
+      "40": "野性攻击强度",
+      "41": "法术治疗效果",
+      "42": "法术伤害效果",
+      "43": "法力值恢复",
+      "44": "护甲穿透等级",
+      "45": "法术强度",
+      "46": "生命值恢复",
+      "47": "法术穿透",
+      "48": "格挡值"
+    },
+    "itemLanguage": {
+      "0": "通用",
+      "1": "兽人语",
+      "2": "达纳苏斯语",
+      "3": "牛头人语",
+      "6": "矮人语",
+      "7": "通用语",
+      "8": "恶魔语",
+      "9": "泰坦语",
+      "10": "萨拉斯语",
+      "11": "龙语",
+      "12": "卡利马语",
+      "13": "侏儒语",
+      "14": "巨魔语",
+      "33": "亡灵语",
+      "35": "德莱尼语",
+      "36": "僵尸语",
+      "37": "侏儒二进制语",
+      "38": "地精二进制语",
+      "39": "狼人语",
+      "40": "地精语",
+      "42": "熊猫人语（中立）",
+      "43": "熊猫人语（联盟）",
+      "44": "熊猫人语（部落）",
+      "168": "里基图恩语"
+    },
+    "itemPageMaterial": {
+      "0": "无",
+      "1": "羊皮纸",
+      "2": "石材",
+      "3": "大理石",
+      "4": "银质",
+      "5": "青铜",
+      "6": "情人节",
+      "7": "伊利丹"
+    },
+    "itemLimitCategory": {
+      "0": "无",
+      "3": "治疗石",
+      "10": "法力宝石"
+    },
+    "smartEventFlags": {
+      "NOT_REPEATABLE": "不可重复",
+      "DIFFICULTY_0": "难度 0",
+      "DIFFICULTY_1": "难度 1",
+      "DIFFICULTY_2": "难度 2",
+      "DIFFICULTY_3": "难度 3",
+      "DEBUG_ONLY": "仅限调试",
+      "DONT_RESET": "不重置",
+      "WHILE_CHARMED": "被魅惑时生效"
+    }
+  },
+  "flagDescriptions": {
+    "allowableClass": {
+      "WARRIOR": "战士可使用。",
+      "PALADIN": "圣骑士可使用。",
+      "HUNTER": "猎人可使用。",
+      "ROGUE": "潜行者可使用。",
+      "PRIEST": "牧师可使用。",
+      "DEATH_KNIGHT": "死亡骑士可使用。",
+      "SHAMAN": "萨满祭司可使用。",
+      "MAGE": "法师可使用。",
+      "WARLOCK": "术士可使用。",
+      "MONK": "武僧可使用。",
+      "DRUID": "德鲁伊可使用。"
+    },
+    "allowableRace": {
+      "HUMAN": "人类可用。",
+      "ORC": "兽人可用。",
+      "DWARF": "矮人可用。",
+      "NIGHT_ELF": "暗夜精灵可用。",
+      "UNDEAD": "亡灵可用。",
+      "TAUREN": "牛头人可用。",
+      "GNOME": "侏儒可用。",
+      "TROLL": "巨魔可用。",
+      "GOBLIN": "地精可用。",
+      "BLOOD_ELF": "血精灵可用。",
+      "DRAENEI": "德莱尼可用。",
+      "WORGEN": "狼人可用。",
+      "PANDAREN_NEUTRAL": "中立熊猫人可用。",
+      "PANDAREN_ALLIANCE": "联盟熊猫人可用。",
+      "PANDAREN_HORDE": "部落熊猫人可用。"
+    },
+    "creatureNpcFlags": {
+      "GOSSIP": "交互时打开对话菜单。",
+      "QUESTGIVER": "可提供和完成任务。",
+      "TRAINER": "通用训练师服务。",
+      "TRAINER_CLASS": "教授职业法术。",
+      "TRAINER_PROFESSION": "教授专业配方和等级。",
+      "VENDOR": "从 npc_vendor 出售物品。",
+      "VENDOR_AMMO": "出售弹药。",
+      "VENDOR_FOOD": "出售食物和饮料。",
+      "VENDOR_POISON": "出售潜行者毒药。",
+      "VENDOR_REAGENT": "出售施法材料。",
+      "REPAIR": "可修理玩家装备。",
+      "FLIGHTMASTER": "提供飞行路线。",
+      "SPIRITHEALER": "在墓地复活死亡的玩家。",
+      "SPIRITGUIDE": "战场周期性复活引导员。",
+      "INNKEEPER": "设置玩家的炉石绑定地点。",
+      "BANKER": "打开个人银行仓库。",
+      "PETITIONER": "创建公会或竞技场战队登记表。",
+      "TABARDDESIGNER": "定制公会战袍。",
+      "BATTLEMASTER": "为玩家排队加入战场。",
+      "AUCTIONEER": "打开拍卖行。",
+      "STABLEMASTER": "管理猎人兽栏中的宠物。",
+      "GUILD_BANKER": "打开公会银行。",
+      "SPELLCLICK": "点击时触发 npc_spellclick_spells。",
+      "PLAYER_VEHICLE": "允许玩家作为载具搭乘。",
+      "MAILBOX": "充当便携邮箱。",
+      "REFORGER": "重铸物品副属性。",
+      "TRANSMOGRIFIER": "幻化物品外观。",
+      "VAULTKEEPER": "打开虚空仓库。",
+      "WILD_BATTLE_PET": "可交互的野生战斗宠物。",
+      "BLACK_MARKET": "打开黑市拍卖行。"
+    },
+    "creatureUnitFlags": {
+      "SERVER_CONTROLLED": "完全由服务器逻辑控制。",
+      "NON_ATTACKABLE": "不能被任何单位攻击。",
+      "DISABLE_MOVE": "禁止生物移动。",
+      "PLAYER_CONTROLLED": "允许类似玩家的控制/PvP 行为。",
+      "RENAME": "允许宠物/单位重命名。",
+      "PREPARATION": "竞技场/战场准备状态（不消耗法力/能量）。",
+      "UNK_6": "未知/内部单位标志 6。",
+      "NOT_ATTACKABLE_1": "不可被攻击（变体 1）。",
+      "IMMUNE_TO_PC": "免疫玩家的攻击和法术。",
+      "IMMUNE_TO_NPC": "免疫 NPC 的攻击和法术。",
+      "LOOTING": "播放拾取动画。",
+      "PET_IN_COMBAT": "标记宠物当前处于战斗状态。",
+      "PVP": "标记为可进行 PvP 战斗。",
+      "SILENCED": "无法施放法术。",
+      "CANNOT_SWIM": "无法进入水中或游泳。",
+      "CAN_SWIM": "在水中显示游泳动画。",
+      "NON_ATTACKABLE_2": "不可被攻击（变体 2）。",
+      "PACIFIED": "无法进行近战或进攻行为。",
+      "STUNNED": "处于昏迷状态，无法行动。",
+      "IN_COMBAT": "初始或显示为战斗姿态。",
+      "TAXI_FLIGHT": "飞行路线期间禁用施法。",
+      "DISARMED": "主手武器被缴械。",
+      "CONFUSED": "如迷惑状态般随机移动。",
+      "FLEEING": "因恐惧而逃跑。",
+      "POSSESSED": "处于直接精神控制/载具控制下。",
+      "NOT_SELECTABLE": "不能被玩家选中或点击。",
+      "SKINNABLE": "死亡后可被剥皮。",
+      "MOUNT": "显示为骑乘状态。",
+      "UNK_28": "未知/内部单位标志 28。",
+      "PREVENT_EMOTES": "阻止表情和假死视觉效果。",
+      "SHEATHE": "保持武器收起状态。",
+      "IMMUNE": "免疫所有伤害和效果。",
+      "SWIMMING": "在水中显示游泳动画。",
+      "PVP_ATTACKABLE": "对可攻击状态应用 PvP 规则。",
+      "DISABLE_POWERS": "禁用能量恢复和使用（例如假死）。"
+    },
+    "creatureUnitFlags2": {
+      "FEIGN_DEATH": "外观显示为死亡（假死）。",
+      "HIDE_BODY": "隐藏单位视觉模型。",
+      "IGNORE_REPUTATION": "忽略阵营声望检查。",
+      "COMPREHEND_LANG": "能够理解所有口语。",
+      "MIRROR_IMAGE": "复制召唤者的外观。",
+      "DO_NOT_FADE_IN": "立即刷新，不播放淡入动画。",
+      "FORCE_MOVEMENT": "强制持续向前移动。",
+      "DISARM_OFFHAND": "副手武器被缴械。",
+      "DISABLE_PRED_STATS": "禁用客户端属性预测。",
+      "DISARM_RANGED": "远程武器被缴械。",
+      "REGENERATE_POWER": "正常恢复法力/能量等资源。",
+      "RESTRICT_PARTY_INTERACTION": "仅小队成员可交互。",
+      "PREVENT_SPELL_CLICK": "阻止 spellclick 交互。",
+      "ALLOW_ENEMY_INTERACT": "敌对玩家仍可交互。",
+      "CANNOT_TURN": "锁定生物朝向。",
+      "UNK2": "未知/内部 unit_flags2 位。",
+      "PLAY_DEATH_ANIM": "刷新时播放死亡动画。",
+      "ALLOW_CHEAT_SPELLS": "允许施放作弊/GM 法术。"
+    },
+    "creatureDynamicFlags": {
+      "LOOTABLE": "在尸体上显示可拾取的闪光。",
+      "TRACK_UNIT": "在小地图追踪中可见。",
+      "TAPPED": "显示为灰色/已被其他玩家归属。",
+      "TAPPED_BY_PLAYER": "归属于当前查看的玩家。",
+      "SPECIALINFO": "显示特殊信息提示（如猎人印记等）。",
+      "DEAD": "显示为倒地死亡状态。",
+      "REFER_A_FRIEND": "符合战友招募加成条件。",
+      "TAPPED_BY_ALL_THREAT_LIST": "向仇恨列表中的所有玩家授予拾取/击杀归属。"
+    },
+    "creatureTypeFlags": {
+      "TAMEABLE": "猎人可以驯服该野兽。",
+      "GHOST_VISIBLE": "仅对死亡玩家（灵魂）可见。",
+      "BOSS_MOB": "显示骷髅等级图标（首领）。",
+      "DO_NOT_PLAY_WOUND_PARRY_ANIMATION": "跳过受伤/招架动画。",
+      "HIDE_FACTION_TOOLTIP": "在提示框中隐藏阵营行。",
+      "SPELL_ATTACKABLE": "可被法术设为目标。",
+      "CAN_INTERACT_WHILE_DEAD": "死亡玩家可与该 NPC 交互。",
+      "HERB_LOOT": "skinloot 使用草药学技能。",
+      "MINING_LOOT": "skinloot 使用采矿技能。",
+      "DONT_LOG_DEATH": "不在战斗记录中打印死亡信息。",
+      "MOUNTED_COMBAT": "可以在骑乘状态下战斗。",
+      "CAN_ASSIST": "可以在战斗中协助玩家。",
+      "IS_PET_BAR_USED": "被控制时使用宠物动作条。",
+      "MASK_UID": "在客户端屏蔽生物 UID。",
+      "ENGINEERING_LOOT": "skinloot 使用工程学技能。",
+      "EXOTIC_PET": "需要兽王“奇异野兽”天赋。",
+      "USE_DEFAULT_COLLISION_BOX": "使用默认碰撞包围盒。",
+      "IS_SIEGE_WEAPON": "视为攻城武器。",
+      "CAN_COLLIDE_WITH_MISSILES": "弹道会与该生物发生碰撞。",
+      "HIDE_NAME_PLATE": "隐藏头顶姓名板。",
+      "DO_NOT_PLAY_MOUNTED_ANIMATIONS": "禁用骑乘动画。",
+      "IS_LINK_ALL": "与附近单位联动仇恨。",
+      "INTERACT_ONLY_WITH_CREATOR": "仅其召唤者可交互。",
+      "DO_NOT_PLAY_UNIT_EVENT_SOUNDS": "静音单位事件音效。",
+      "HAS_NO_SHADOW_BLOB": "禁用地面阴影圆盘。",
+      "TREAT_AS_RAID_UNIT": "在法术判定中视为团队单位。",
+      "FORCE_GOSSIP": "即使只有 1 个选项也强制显示对话菜单。",
+      "DO_NOT_SHEATHE": "永不收起武器。",
+      "DO_NOT_TARGET_ON_INTERACTION": "交互时不会切换玩家目标。",
+      "DO_NOT_RENDER_OBJECT_NAME": "隐藏浮动名称文本。",
+      "UNIT_IS_QUEST_BOSS": "将单位标记为任务首领。",
+      "MORE_AUDIBLE": "以更大音量/更远距离播放生物音效。",
+      "NO_PET_BAR": "禁用宠物动作条。",
+      "ALLOW_INTERACTION_WHILE_IN_COMBAT": "允许玩家在战斗中与该生物交互。"
+    },
+    "creatureFlagsExtra": {
+      "INSTANCE_BIND": "击杀后使玩家绑定副本进度。",
+      "CIVILIAN": "不会主动引怪；触发不荣誉行为。",
+      "NO_PARRY": "无法招架近战攻击。",
+      "NO_PARRY_HASTEN": "招架不会加速下次攻击。",
+      "NO_BLOCK": "无法格挡攻击。",
+      "NO_CRUSHING_BLOWS": "无法造成碾压攻击。",
+      "NO_XP": "击杀后不给予任何经验值。",
+      "TRIGGER": "不可见的服务器触发器 NPC。",
+      "NO_TAUNT": "免疫嘲讽效果。",
+      "NO_MOVE_FLAGS_UPDATE": "阻止移动标志更新。",
+      "GHOST_VISIBILITY": "仅对灵魂可见。",
+      "USE_OFFHAND_ATTACK": "近战时使用副手武器。",
+      "NO_SELL_VENDOR": "玩家无法向此商人出售物品。",
+      "CANNOT_ENTER_COMBAT": "无法进入战斗状态。",
+      "WORLDEVENT": "世界事件自定义标志。",
+      "GUARD": "作为城镇/主城卫兵。",
+      "IGNORE_FEIGN_DEATH": "识破猎人的假死。",
+      "NO_CRIT": "无法造成爆击。",
+      "NO_SKILL_GAINS": "攻击该生物不会提升武器/防御技能。",
+      "OBEYS_TAUNT_DIMINISHING_RETURNS": "嘲讽受到递减效应影响。",
+      "ALL_DIMINISH": "所有群体控制技能受到递减效应影响。",
+      "NO_PLAYER_DAMAGE_REQ": "即使被 NPC 击杀也会掉落物品。",
+      "AVOID_AOE": "规避范围伤害 (AoE)。",
+      "NO_DODGE": "无法躲闪攻击。",
+      "MODULE": "为 AzerothCore 模块保留。",
+      "DONT_CALL_ASSISTANCE": "不会呼叫附近盟友支援。",
+      "IGNORE_ALL_ASSISTANCE_CALLS": "忽略盟友的求援呼叫。",
+      "DONT_OVERRIDE_ENTRY_SAI": "即使存在 GUID 脚本也保留 entry 的 SmartAI。",
+      "DUNGEON_BOSS": "将生物标记为地下城/团队首领。",
+      "IGNORE_PATHFINDING": "忽略导航网格，沿直线移动。",
+      "IMMUNITY_KNOCKBACK": "免疫击退效果。",
+      "HARD_RESET": "脱战重置时完全重置战斗。"
+    },
+    "creatureMechanicImmuneMask": {
+      "CHARM": "免疫魅惑/精神控制。",
+      "DISORIENTED": "免疫迷惑效果。",
+      "DISARM": "免疫缴械。",
+      "DISTRACT": "免疫扰乱。",
+      "FEAR": "免疫恐惧效果。",
+      "GRIP": "免疫死亡之握/拉拽。",
+      "ROOT": "免疫定身/缠绕。",
+      "SLOW_ATTACK": "免疫攻击速度降低。",
+      "SILENCE": "免疫沉默。",
+      "SLEEP": "免疫睡眠效果。",
+      "SNARE": "免疫移动速度降低。",
+      "STUN": "免疫昏迷效果。",
+      "FREEZE": "免疫冰冻效果。",
+      "KNOCKOUT": "免疫瘫痪/凿击。",
+      "BLEED": "免疫流血持续伤害。",
+      "BANDAGE": "免疫绷带治疗。",
+      "POLYMORPH": "免疫变形术/妖术。",
+      "BANISH": "免疫放逐术。",
+      "SHIELD": "免疫护盾机制。",
+      "SHACKLE": "免疫束缚亡灵。",
+      "MOUNT": "免疫坐骑机制。",
+      "INFECTED": "免疫感染/瘟疫机制。",
+      "TURN": "免疫超度邪恶。",
+      "HORROR": "免疫惊骇（死亡缠绕）。",
+      "INVULNERABILITY": "免疫无敌机制。",
+      "INTERRUPT": "施法无法被打断。",
+      "DAZE": "从背后攻击时不会被眩晕。",
+      "DISCOVERY": "免疫发现机制。",
+      "IMMUNE_SHIELD": "免疫圣盾术/寒冰屏障。",
+      "SAPPED": "免疫闷棍。",
+      "ENRAGED": "免疫激怒效果。",
+      "WOUNDED": "免疫致伤机制效果。"
+    },
+    "creatureInhabitType": {
+      "GROUND": "可在陆地上行走。",
+      "WATER": "可在水中游泳。",
+      "AIR": "可在空中飞行。",
+      "ANYWHERE": "可在地面、水中和空中自由移动。"
+    },
+    "itemFlags": {
+      "NO_PICKUP": "物品无法被拾取。",
+      "CONJURED": "登出 15 分钟后消失（魔法制造）。",
+      "HAS_LOOT": "右键点击打开 item_loot_template。",
+      "HEROIC_TOOLTIP": "在提示框中显示绿色的“英雄”标签。",
+      "DEPRECATED": "已弃用/旧版物品。",
+      "NO_USER_DESTROY": "玩家无法手动摧毁该物品。",
+      "PLAYERCAST": "法术由玩家施放。",
+      "NO_EQUIP_COOLDOWN": "装备时没有 30 秒冷却时间。",
+      "MULTI_LOOT_QUEST": "队伍中的每个成员都可为任务拾取。",
+      "IS_WRAPPER": "可将其他物品包装为礼物。",
+      "USES_RESOURCES": "消耗特殊资源。",
+      "MULTI_DROP": "小队共享掉落。",
+      "ITEM_PURCHASE_RECORD": "2 小时内可向商人退货。",
+      "PETITION": "公会或竞技场登记表物品。",
+      "HAS_TEXT": "带有 PageText 的可读物品。",
+      "NO_DISENCHANT": "无法被分解。",
+      "REAL_DURATION": "离线时持续时间仍会流逝。",
+      "NO_CREATOR": "隐藏“由 <玩家> 制造”行。",
+      "IS_PROSPECTABLE": "可被珠宝加工选矿。",
+      "UNIQUE_EQUIPPABLE": "同时只能装备一件。",
+      "IGNORE_FOR_AURAS": "光环物品检查时忽略。",
+      "IGNORE_DEFAULT_ARENA_RESTRICTIONS": "尽管有默认规则限制，仍可在竞技场中使用。",
+      "NO_DURABILITY_LOSS": "永不损失耐久度。",
+      "USE_WHEN_SHAPESHIFTED": "德鲁伊变形状态下可使用。",
+      "HAS_QUEST_GLOW": "显示任务闪光/发光效果。",
+      "HIDE_UNUSABLE_RECIPE": "缺少对应专业/技能时隐藏配方。",
+      "NOT_USEABLE_IN_ARENA": "无法在竞技场内使用。",
+      "IS_BOUND_TO_ACCOUNT": "传家宝/战网通行证绑定物品。",
+      "NO_REAGENT_COST": "施法忽略材料需求。",
+      "IS_MILLABLE": "可被铭文研磨。",
+      "REPORT_TO_GUILD_CHAT": "在公会频道通告拾取。",
+      "NO_PROGRESSIVE_LOOT": "禁用渐进式掉落过滤。",
+      "THROWABLE": "投掷武器标志（无耐久度损失）。",
+      "TRIGGERED_CAST": "物品法术以触发方式施放。",
+      "BOP_TRADEABLE": "拾取后绑定但符合团队掉落交易条件的物品。"
+    },
+    "itemFlagsExtra": {
+      "HORDE_ONLY": "仅部落角色可用。",
+      "ALLIANCE_ONLY": "仅联盟角色可用。",
+      "EXT_COST_REQUIRES_GOLD": "商人扩展花费同时收取 BuyPrice。",
+      "NEED_ROLL_DISABLED": "在队伍分配中玩家无法“需求”。",
+      "CASTER_WEAPON": "在需求掷骰中被视为法系武器。",
+      "HAS_NORMAL_PRICE": "使用标准买入/卖出定价。",
+      "BNET_ACCOUNT_BOUND": "绑定至战网通行证。",
+      "CANNOT_BE_TRANSMOG": "外观无法幻化到其他物品上。",
+      "CANNOT_TRANSMOG": "物品无法接受幻化外观。",
+      "CAN_TRANSMOG": "明确允许用于幻化。",
+      "EVERYONE_CAN_ROLL_NEED": "任何玩家均可无视职业/专精进行需求掷骰。",
+      "NO_DURABILITY": "物品无耐久度。",
+      "ROLE_TANK": "推荐给坦克职责。",
+      "ROLE_HEALER": "推荐给治疗职责。",
+      "ROLE_DAMAGE": "推荐给伤害输出职责。"
+    },
+    "itemFlagsCustom": {
+      "DURATION_REAL_TIME": "物品持续时间在离线时仍会倒计时。",
+      "IGNORE_QUEST_STATUS": "无视任务状态直接掉落/给予。",
+      "FOLLOW_LOOT_RULES": "遵循标准队伍分配规则。"
+    },
+    "itemBagFamily": {
+      "ARROWS": "可放入箭袋（箭矢）。",
+      "BULLETS": "可放入弹药袋（子弹）。",
+      "SOUL_SHARDS": "可放入灵魂袋。",
+      "LEATHERWORKING_SUPPLIES": "可放入制皮袋。",
+      "INSCRIPTION_SUPPLIES": "可放入铭文袋。",
+      "HERBS": "可放入草药袋。",
+      "ENCHANTING_SUPPLIES": "可放入附魔袋。",
+      "ENGINEERING_SUPPLIES": "可放入工程学袋。",
+      "KEYS": "存放在钥匙链中。",
+      "GEMS": "可放入宝石袋。",
+      "MINING_SUPPLIES": "可放入矿石袋。",
+      "SOULBOUND_EQUIPMENT": "灵魂绑定装备类别。",
+      "VANITY_PETS": "伙伴/装饰性宠物物品。",
+      "CURRENCY_TOKENS": "货币/代币物品。",
+      "QUEST_ITEMS": "任务物品背包类别。"
+    },
+    "questFlags": {
+      "STAY_ALIVE": "如果玩家死亡则任务失败。",
+      "PARTY_ACCEPT": "接取时提供给所有小队成员。",
+      "EXPLORATION": "需要到达一个区域触发器。",
+      "SHARABLE": "可以共享给小队成员。",
+      "HAS_CONDITION": "使用额外的服务器条件。",
+      "HIDE_REWARD_POI": "在地图上隐藏交付 POI。",
+      "RAID": "可以在团队中完成。",
+      "TBC": "需要《燃烧的远征》资料片。",
+      "NO_MONEY_FROM_XP": "满级时经验不会转换为金币。",
+      "HIDDEN_REWARDS": "在交付前隐藏奖励。",
+      "TRACKING": "隐藏追踪任务（自动完成）。",
+      "DEPRECATE_REPUTATION": "已弃用的声望任务标志。",
+      "DAILY": "每天可重复一次。",
+      "FLAGS_PVP": "激活期间开启 PvP 标志。",
+      "UNAVAILABLE": "无法通过正常途径获取。",
+      "WEEKLY": "每周可重复一次。",
+      "AUTOCOMPLETE": "接取后立即完成。",
+      "DISPLAY_ITEM_IN_TRACKER": "在任务追踪器中显示可用的任务物品按钮。",
+      "OBJ_TEXT": "使用 ObjectiveText 作为完整目标文本。",
+      "AUTO_ACCEPT": "自动接取（新手村任务）。"
+    },
+    "questSpecialFlags": {
+      "REPEATABLE": "任务可无限制重复。",
+      "EXPLORATION_OR_EVENT": "通过区域触发器或脚本事件完成。",
+      "AUTO_ACCEPT": "服务器自动接取任务。",
+      "DF_QUEST": "地下城查找器奖励任务。",
+      "MONTHLY": "每月可重复一次。",
+      "CAST": "需要施放法术以获得任务进度。",
+      "NO_REP_SPILLOVER": "奖励的声望不会共享给同盟阵营。",
+      "CAN_FAIL_IN_ANY_STATE": "任务在任何状态下均可能失败。",
+      "NO_LOREMASTER_COUNT": "不计入博学者成就。"
+    },
+    "gameobjectFlags": {
+      "IN_USE": "当前已激活/打开；阻止重复使用。",
+      "LOCKED": "需要钥匙、开锁技能或法术才能打开。",
+      "INTERACT_COND": "除非满足条件，否则不可交互。",
+      "TRANSPORT": "移动交通工具（船只、飞艇、电梯）。",
+      "NOT_SELECTABLE": "不能被选中或悬停。",
+      "NODESPAWN": "使用后不会消失。",
+      "AI_OBSTACLE": "关闭时阻挡生物寻路。",
+      "FREEZE_ANIMATION": "冻结对象动画状态。",
+      "DAMAGED": "处于受损状态的可破坏建筑。",
+      "DESTROYED": "处于摧毁状态的可破坏建筑。",
+      "TRIGGERED": "由法术或事件召唤/触发。"
+    },
+    "smartEventFlags": {
+      "NOT_REPEATABLE": "在重置前仅触发一次。",
+      "DIFFICULTY_0": "普通地下城 / 10 人普通。",
+      "DIFFICULTY_1": "英雄地下城 / 25 人普通。",
+      "DIFFICULTY_2": "10 人英雄。",
+      "DIFFICULTY_3": "25 人英雄。",
+      "DEBUG_ONLY": "仅在调试构建中运行。",
+      "DONT_RESET": "进入/脱离战斗时不重置。",
+      "WHILE_CHARMED": "被魅惑时允许运行。"
+    },
+    "itemFlags3": {
+      "DONT_DESTROY_ON_QUEST_ACCEPT": "Item is not destroyed when accepting its associated quest.",
+      "ITEM_CAN_BE_UPGRADED": "Item supports item-level upgrades (Valor/Justice/Lesser Charm).",
+      "UPGRADE_FROM_ITEM_OVERRIDES_DROP_UPGRADE": "Item upgrade rule overrides the default drop upgrade.",
+      "ALWAYS_FFA_IN_LOOT": "Always free-for-all when dropped in group loot.",
+      "HIDE_UPGRADE_LEVELS_IF_NOT_UPGRADED": "Hides upgrade level indicator (0/2) until upgraded.",
+      "UPDATE_INTERACTIONS": "Refreshes player interactions when the item state changes.",
+      "UPDATE_DOESNT_LEAVE_PROGRESSIVE_WIN_HISTORY": "Updates do not record progressive win history.",
+      "IGNORE_ITEM_HISTORY_TRACKER": "Excluded from item acquisition history tracking.",
+      "IGNORE_ITEM_LEVEL_CAP_IN_PVP": "Not scaled down by PvP item-level caps.",
+      "DISPLAY_AS_HEIRLOOM": "Displays item tooltip and border styled as an Heirloom.",
+      "SKIP_USE_CHECK_ON_PICKUP": "Skips usability checks when picked up.",
+      "DONT_DISPLAY_IN_GUILD_NEWS": "Does not generate a guild news feed entry when looted.",
+      "PVP_TOURNAMENT_GEAR": "Marked as PvP tournament realm gear.",
+      "REQUIRES_STACK_CHANGE_LOG": "Logs stack count changes for auditing.",
+      "HIDE_NAME_SUFFIX": "Hides random property/suffix text from the item name.",
+      "PUSH_LOOT": "Pushed directly to the player as personal/push loot.",
+      "DONT_REPORT_LOOT_LOG_TO_PARTY": "Does not announce loot in party/raid chat log.",
+      "ALWAYS_ALLOW_DUAL_WIELD": "Can always be dual-wielded regardless of normal restrictions."
+    }
+  },
+  "search": {
+    "button": "搜索",
+    "searching": "正在搜索…",
+    "filters": "筛选器"
+  },
+  "entityTabs": {
+    "common": {
+      "loading": "正在加载…",
+      "retry": "重试",
+      "add": "添加",
+      "adding": "正在添加…",
+      "addRow": "添加行",
+      "duplicateRow": "复制行",
+      "removeRow": "移除行",
+      "unsavedChanges": "未保存的更改",
+      "saveChanges": "保存更改",
+      "saving": "正在保存…",
+      "readonlyManagedByQuests": "只读 — 由任务系统管理。",
+      "errorLoadingQuests": "加载任务失败",
+      "errorLoadingLocales": "加载翻译失败",
+      "errorQuerying": "查询出错",
+      "questCount_one": "{{count}} 个任务",
+      "questCount_other": "{{count}} 个任务",
+      "localeLabel": "语言区域",
+      "existingLocales": "现有语言区域：{{locales}}",
+      "untitled": "（无标题）",
+      "invalidRows": "无效行",
+      "unsavedDuplicatesNoRows": "未保存的复制记录在数据库中尚无对应行。",
+      "tableQuest": "任务",
+      "tableLogTitle": "LogTitle",
+      "tableLevel": "等级",
+      "tableReward": "奖励",
+      "questId": "任务 ID",
+      "questIdPlaceholder": "例如 10212",
+      "invalidQuestId": "任务 ID 无效",
+      "invalidQuestIdDesc": "任务 ID 必须是正整数。",
+      "alreadyInList": "已在列表中",
+      "questAlreadyLinked": "任务 {{id}} 已关联。",
+      "questNotFound": "未找到任务",
+      "questNotFoundDesc": "在 quest_template 中不存在任务 {{id}}。",
+      "removeQuest": "移除任务 {{id}}",
+      "noQuestsLinkedAddHint": "没有关联的任务。在上方输入任务 ID 并点击“添加”。",
+      "recordCount_one": "{{count}} 条记录",
+      "recordCount_other": "{{count}} 条记录",
+      "errorLoading": "加载失败",
+      "noRecords": "无记录。",
+      "refresh": "刷新",
+      "dbQueryError": "无法查询数据库",
+      "lootQuestNo": "0 - 否",
+      "lootQuestYes": "1 - 是",
+      "lootModeDefault": "1 - 默认",
+      "lootModeValue": "{{value}} - 模式 {{value}}",
+      "errorLoadingTitle": "加载 {{title}} 失败",
+      "createRecord": "创建记录",
+      "actions": "操作",
+      "pendingReviewInQuery": "有待处理更改 — 请在“查询”标签页中审查并执行",
+      "rowCount_one": "{{count}} 行",
+      "rowCount_other": "{{count}} 行",
+      "fixInvalidRowsDesc": "请修正以下行的值：{{rows}}。",
+      "load": "加载",
+      "conditions": "条件",
+      "selectCreatureTitle": "请选择一个已保存的生物进行编辑。",
+      "selectCreatureDesc": "未保存的复制记录在数据库中没有关联行。"
+    },
+    "gameobject": {
+      "involved": {
+        "emptyTitle": "设置具有有效编号的游戏对象以查看相关任务。",
+        "emptyDesc": "任务关联将根据表单中输入的编号进行解析。",
+        "noneLinked": "此游戏对象没有关联的任务。",
+        "tableAria": "{{label}} 任务",
+        "tabs": {
+          "starts": "起始",
+          "ends": "结束",
+          "objective": "目标",
+          "loot": "掉落"
+        }
+      },
+      "locales": {
+        "emptyTitle": "请选择一个已保存的游戏对象以编辑翻译。",
+        "emptyDesc": "未保存的复制游戏对象在 gameobject_template_locale 中没有条目。",
+        "description": "此游戏对象的名称和施法条文本翻译。"
+      },
+      "questAttachments": {
+        "emptyTitle": "请选择一个已保存的游戏对象以编辑 {{table}}。",
+        "emptyDesc": "未保存的复制记录在数据库中没有关联项。",
+        "starterDesc": "由此游戏对象提供的任务 · 保存在 gameobject_queststarter。",
+        "enderDesc": "在此游戏对象提交的任务 · 保存在 gameobject_questender。",
+        "loadError": "加载关联任务失败"
+      },
+      "spawn": {
+        "description": "此游戏对象的刷新点 · 保存在 gameobject（事务内 DELETE + INSERT）。",
+        "emptyMessage": "此游戏对象没有刷新点。请使用“添加行”。",
+        "nullTitle": "请选择一个已保存的游戏对象以编辑刷新点。",
+        "nullDesc": "未保存的复制记录在 gameobject 中没有行。",
+        "tableLabel": "gameobject 行",
+        "states": {
+          "active": "0 - 激活",
+          "ready": "1 - 就绪",
+          "activeAlt": "2 - 备用激活"
+        },
+        "fields": {
+          "spawnMask": "SpawnMask",
+          "phaseMask": "PhaseMask",
+          "rotation": "旋转 {{n}}",
+          "animProgress": "动画",
+          "state": "状态"
+        }
+      },
+      "templateAddon": {
+        "description": "阵营、额外标志、金币范围和 artkits · 保存在 gameobject_template_addon（DELETE + INSERT）。",
+        "nullTitle": "请选择一个已保存的游戏对象以编辑 template_addon。",
+        "nullDesc": "未保存的复制记录在 gameobject_template_addon 中没有行。",
+        "tableLabel": "gameobject_template_addon 行"
+      }
+    },
+    "item": {
+      "enchantment": {
+        "invalidEntry": "编号无效",
+        "invalidEntryDesc": "附魔 ID 必须是 >= 0 的整数。",
+        "helper": "RandomProperty/RandomSuffix 使用的 ID。如果物品不随机生成附魔请留空。0 表示无记录。",
+        "description": "此物品可能随机获得的附魔 (item_enchantment_template)。",
+        "emptyMessage": "此 ID 没有附魔。请使用“添加行”。",
+        "tableLabel": "item_enchantment_template 行",
+        "nullTitle": "在上方设置附魔 ID 以加载 item_enchantment_template。",
+        "nullDesc": "该 ID 通常来自物品的 RandomProperty/RandomSuffix（非零）。"
+      },
+      "involved": {
+        "unsupportedEngine": "此核心 (SkyFire 5.4.8) 在 quest_template 中没有此关联的对应列。",
+        "noneLinked": "没有与此物品相关的任务。",
+        "emptyTitle": "设置具有有效编号的物品以查看相关任务。",
+        "emptyDesc": "任务关联将根据物品表单中输入的编号进行解析。",
+        "tableAria": "{{label}} 任务",
+        "tabs": {
+          "starts": "起始",
+          "objective": "目标",
+          "source": "来源",
+          "provided": "提供",
+          "reward": "奖励"
+        }
+      },
+      "loot": {
+        "emptyMessage": "{{table}} 中没有此编号的行。请使用“添加行”。",
+        "tableLabel": "{{table}} 行",
+        "nullTitle": "在上方设置编号以加载 {{table}}。",
+        "nullDesc": "接受 0 或更大值：将掉落行关联至输入的编号。"
+      },
+      "locales": {
+        "emptyTitle": "请选择一个已保存的物品以编辑翻译。",
+        "emptyDesc": "未保存的复制物品在 item_template_locale 中没有条目。",
+        "description": "此物品的名称和描述翻译。"
+      },
+      "lootedFrom": {
+        "title": "掉落来源",
+        "description": "此物品在世界中的获取途径（生物/游戏对象/物品/钓鱼/偷窃/剥皮/分解/选矿/研磨）。",
+        "emptyMessage": "设置具有有效编号（已保存或已复制）的物品以查看掉落来源。"
+      },
+      "soldBy": {
+        "title": "出售商人",
+        "description": "出售此物品的 NPC（npc_vendor JOIN creature_template）。",
+        "emptyMessage": "请选择一个已保存的物品以查看出售它的 NPC。"
+      },
+      "sourcePopover": {
+        "creatureKind": "生物",
+        "gameobjectKind": "游戏对象",
+        "itemKind": "物品",
+        "level": "等级",
+        "rank": "品级",
+        "classLabel": "大类",
+        "itemLevel": "物品等级",
+        "requiredLevel": "需求等级",
+        "sellPrice": "售价",
+        "notFoundTitle": "未找到 {{entry}}",
+        "notFoundDesc": "数据库中不存在此来源。",
+        "viewSource": "查看来源 {{entry}}"
+      }
+    },
+    "quest": {
+      "locales": {
+        "emptyTitle": "请选择一个已保存的任务以编辑本地化文本。",
+        "emptyDesc": "本地化文本属于数据库中已保存的 quest_template。",
+        "columnModeDesc": "按语言存储在 locales_quest 中的翻译文本。",
+        "rowModeDesc": "存储在 quest_template_locale + quest_request_items_locale + quest_offer_reward_locale 中的本地化文本。"
+      },
+      "attachments": {
+        "kinds": {
+          "creature": "生物",
+          "gameobject": "游戏对象",
+          "item": "物品"
+        },
+        "invalidEntry": "编号无效",
+        "invalidEntryDesc": "ID 必须是正整数。",
+        "alreadyAttached": "{{kind}} 编号 {{entry}} 已关联到此任务。",
+        "notFound": "未找到",
+        "notFoundDesc": "数据库中不存在 {{kind}} {{entry}}。",
+        "saved": "已保存",
+        "savedDesc_one": "已影响 {{count}} 行 · {{table}} 已同步。",
+        "savedDesc_other": "已影响 {{count}} 行 · {{table}} 已同步。",
+        "saveError": "保存失败",
+        "startersTitle": "任务发布者",
+        "endersTitle": "任务提交者",
+        "startersDesc": "提供/发起此任务的对象：生物 (creature_queststarter)、游戏对象 (gameobject_queststarter) 以及带有 startquest 的物品。",
+        "endersDesc": "完成/结束此任务的对象：生物 (creature_questender) 和游戏对象 (gameobject_questender)。",
+        "emptyTitle": "请选择一个已保存的任务以编辑{{title}}。",
+        "emptyDesc": "未保存的复制任务在数据库中没有关联项。",
+        "entryPlaceholder": "例如 294",
+        "unsavedBanner": "有未保存的更改 — 请点击“保存更改”以应用。",
+        "emptyKind": "{{kind}} 中没有关联项。请在上方“编号”字段中输入并点击“添加”。",
+        "remove": "移除",
+        "removeAttachment": "移除关联",
+        "kindCount_one": "{{kind}} 中有 {{count}} 条记录",
+        "kindCount_other": "{{kind}} 中有 {{count}} 条记录"
+      },
+      "dialogueAddon": {
+        "emptyTitle": "请选择一个已保存的任务以编辑对话与扩展数据。",
+        "emptyDesc": "未保存的复制任务在 quest_request_items、quest_offer_reward 或 quest_template_addon 中没有行。",
+        "title": "任务对话与扩展数据",
+        "description": "直接编辑所选任务的 quest_request_items、quest_offer_reward 和 quest_template_addon。",
+        "loadError": "加载对话与扩展数据失败",
+        "requestItemsDesc": "玩家与进行中的任务交互时显示的文本和表情。",
+        "offerRewardDesc": "交付任务时显示的最终文本和表情。",
+        "templateAddonDesc": "任务链（前置/后续/互斥）、SpecialFlags、奖励邮件和额外需求。",
+        "templateAddonUnsupported": "此数据库结构中不提供 quest_template_addon 表（例如 Skyfire 5.4.8 将这些列整合在了 quest_template 中）。",
+        "removeRecord": "移除记录",
+        "createRecord": "创建记录",
+        "inlineNote": "On this engine the quest dialogue texts live inline on quest_template (Details, Objectives, OfferRewardText, RequestItemsText, EndText). Edit them on the Template tab."
+      },
+      "objectives": {
+        "description": "5.4.8+ 核心的任务目标（0=击杀怪物, 1=收集物品, 2=交互游戏对象, 3=对话, 4=货币, 5=学习法术, 6=最低声望, 7=最高声望, 8=金币, 9=击杀玩家, 10=区域触发）。",
+        "emptyMessage": "此任务在 quest_objective 中没有目标。请使用“添加行”。",
+        "nullTitle": "请选择一个已保存的任务以编辑目标。",
+        "nullDesc": "quest_objective 表通过 questId 关联任务目标。",
+        "tableLabel": "quest_objective 行"
+      },
+      "smartAiLinks": {
+        "emptyTitle": "请选择一个已保存的任务以查看关联的 SmartAI 脚本。",
+        "emptyDesc": "在 TrinityCore/AzerothCore 中，任务事件（19 ACCEPTED_QUEST / 20 REWARD_QUEST）配置在 smart_scripts 中的生物或游戏对象上。",
+        "heading": "关联到任务 #{{id}} 的 SmartAI",
+        "descBeforeTable": "在 TrinityCore / AzerothCore 中，任务不会直接运行在",
+        "descAfterTable": "中：接受/交付任务脚本位于生物（",
+        "descOrGameObjects": "）或游戏对象（",
+        "descUsing": "）上，使用",
+        "descOr": "或",
+        "entityType": "实体类型",
+        "entryOrGuid": "Entry 或 -GUID",
+        "entryOrGuidAria": "Entry 或 GUID",
+        "entryPlaceholder": "例如 2309",
+        "openInSmartAi": "在 SmartAI 编辑器中打开",
+        "loadingLinks": "正在搜索关联脚本…",
+        "noLinks": "没有生物或游戏对象通过 SmartAI（event_type 19 或 20）引用任务 #{{id}}。",
+        "editInSmartAi": "在 SmartAI 中编辑"
+      },
+      "poiCanvas": {
+        "interactiveHint": "点击平面以添加顶点，或拖动已有坐标点",
+        "previewHint": "区域预览",
+        "starter": "起始点",
+        "ender": "结束点",
+        "objective": "目标点",
+        "zoomOut": "缩小",
+        "zoomIn": "放大",
+        "fit": "重置",
+        "mapAria": "2D 任务 POI 坐标地图",
+        "addSpawnAria": "添加刷新点 {{name}}",
+        "selectVertexAria": "选择顶点 #{{idx}}"
+      },
+      "poi": {
+        "noSpawnsTitle": "未找到刷新点",
+        "noSpawnsDesc": "此任务在世界中尚无已刷新的起始点/结束点/目标点。",
+        "spawnsLoadedTitle_one": "已加载 {{count}} 个刷新点",
+        "spawnsLoadedTitle_other": "已加载 {{count}} 个刷新点",
+        "spawnsLoadedDesc": "点击地图标记以添加顶点，或围绕它们生成多边形区域。",
+        "spawnsError": "获取刷新点失败",
+        "emptyTitle": "请选择一个已保存的任务以编辑任务 POI。",
+        "emptyDesc": "未保存的复制任务在 quest_poi 和 quest_poi_points 中没有行。",
+        "title": "任务兴趣点 (POI)",
+        "description": "任务地图上的区域和多边形（quest_poi + quest_poi_points）。",
+        "loadingSpawns": "正在加载刷新点…",
+        "reloadSpawns": "重新加载刷新点 ({{count}})",
+        "importSpawns": "导入刷新点",
+        "generateArea": "从刷新点生成区域",
+        "enlargedMap": "放大地图",
+        "newPoi": "新建 POI",
+        "noPois": "未配置 POI。请使用“新建 POI”创建第一个标记或区域。",
+        "pointCount_one": "{{count}} 个点",
+        "pointCount_other": "{{count}} 个点",
+        "removePoiAria": "移除 POI #{{id}}",
+        "selectOrCreateTitle": "请在左侧选择或创建一个 POI。",
+        "selectOrCreateDesc": "每条 quest_poi 行定义一个区域/目标，其顶点存储在 quest_poi_points 中。",
+        "duplicatePoi": "复制 POI",
+        "pointsDesc": "顶点顺序 (Idx2) 和地图坐标 (X, Y)。",
+        "reorderIdx2": "重排 Idx2",
+        "addPoint": "+ 坐标点",
+        "noPoints": "此 POI 中没有坐标点。请点击上方地图或“+ 坐标点”。",
+        "pointsTableAria": "quest_poi_points 行",
+        "removePointAria": "移除坐标点 {{idx}}",
+        "modalTitle": "可视化任务 POI 编辑器 #{{id}}（地图 {{mapId}}）",
+        "modalDesc": "点击地图添加顶点，点击刷新点标记复制其坐标，或拖动现有坐标点。",
+        "verticesCount": "顶点 ({{count}})",
+        "removeVertexAria": "移除顶点 {{idx}}"
+      }
+    },
+    "creature": {
+      "defaultNullTitle": "请选择一个已保存的生物以编辑{{title}}。",
+      "linkedWaypoints": "关联的路径点 (waypoint_data)：",
+      "editWaypointPath": "在 /waypoints 中编辑路径 #{{id}}",
+      "addon": {
+        "description": "按 GUID 设置的刷新光环/参数 · 保存在 creature_addon（事务内 DELETE + INSERT）。guid 必须存在于 creature 表中。",
+        "emptyMessage": "此生物在 creature_addon 中没有附加行。请使用“添加行”。",
+        "tableLabel": "creature_addon 行"
+      },
+      "model": {
+        "description": "生物模型 · 保存在 creature_template_model（事务内 DELETE + INSERT）。Idx 0 = 主模型；Probability 为相对权重（1 = 正常）。",
+        "emptyMessage": "此生物在 creature_template_model 中没有模型。请使用“添加行”。",
+        "tableLabel": "creature_template_model 行"
+      },
+      "equip": {
+        "description": "此生物刷新时可能穿戴的装备套装 · 保存在 creature_equip_template（事务内 DELETE + INSERT）。",
+        "emptyMessage": "此生物在 creature_equip_template 中没有装备套装。请使用“添加行”。",
+        "tableLabel": "creature_equip_template 行"
+      },
+      "formations": {
+        "description": "关联到此生物刷新点的队形 · 保存在 creature_formations（事务内 DELETE + INSERT）。",
+        "emptyMessage": "未找到此生物刷新点的队形。请使用“添加行”。",
+        "tableLabel": "creature_formations 行"
+      },
+      "involved": {
+        "noneLinked": "没有与此生物相关的任务。",
+        "tableAria": "{{title}} 任务",
+        "emptyTitle": "请选择一个已保存的生物以查看相关任务。",
+        "emptyDesc": "未保存的复制记录没有关联任务。",
+        "tabs": {
+          "starts": "起始",
+          "ends": "结束",
+          "objective": "目标"
+        }
+      },
+      "locales": {
+        "emptyTitle": "请选择一个已保存的生物以编辑翻译。",
+        "emptyDesc": "未保存的复制生物在 creature_template_locale 中没有条目。",
+        "description": "此生物的名称和头衔（subname）翻译。"
+      },
+      "lootGroup": {
+        "loot": "掉落",
+        "pickpocket": "偷窃",
+        "skin": "剥皮"
+      },
+      "lootStyle": {
+        "loot": {
+          "description": "生物掉落物品 · 保存在 creature_loot_template（事务内 DELETE + INSERT）。",
+          "empty": "此生物在 creature_loot_template 中没有掉落。请使用“添加行”。"
+        },
+        "pickpocket": {
+          "description": "偷窃掉落 · 保存在 pickpocketing_loot_template（事务内 DELETE + INSERT）。",
+          "empty": "此生物在 pickpocketing_loot_template 中没有掉落。请使用“添加行”。"
+        },
+        "skin": {
+          "description": "剥皮掉落 · 保存在 skinning_loot_template（事务内 DELETE + INSERT）。",
+          "empty": "此生物在 skinning_loot_template 中没有掉落。请使用“添加行”。"
+        },
+        "tableLabel": "{{title}} 行",
+        "addDrop": "添加掉落",
+        "removeDrop": "移除掉落 {{n}}",
+        "reorderDrop": "拖动或按 ↑/↓ 重新排序掉落 {{n}}",
+        "duplicateDrop": "复制掉落",
+        "dropLabel": "掉落 #{{n}}",
+        "fields": {
+          "item": "物品",
+          "reference": "引用",
+          "chance": "几率 (%)",
+          "minCount": "最小",
+          "maxCount": "最大",
+          "questRequired": "任务需求",
+          "lootMode": "掉落模式",
+          "groupId": "组 ID",
+          "comment": "备注",
+          "commentPlaceholder": "可选备注…"
+        },
+        "lootModes": {
+          "dialogDescription": "该物品可掉落的战斗模式位掩码（若在多种模式下掉落，可组合多个标志）。",
+          "default": {
+            "label": "默认 (LOOT_MODE_DEFAULT)",
+            "description": "在任何标准战斗中生效的普通掉落。"
+          },
+          "hardMode1": {
+            "label": "困难模式 1 (LOOT_MODE_HARD_MODE_1)",
+            "description": "在困难模式第 1 档生效（例如奥杜尔 1 塔或萨塔里奥 1 龙）。"
+          },
+          "hardMode2": {
+            "label": "困难模式 2 (LOOT_MODE_HARD_MODE_2)",
+            "description": "在困难模式第 2 档生效（例如 2 塔或 2 龙）。"
+          },
+          "hardMode3": {
+            "label": "困难模式 3 (LOOT_MODE_HARD_MODE_3)",
+            "description": "在困难模式第 3 档生效（例如 3 塔或 3 龙）。"
+          },
+          "hardMode4": {
+            "label": "困难模式 4 (LOOT_MODE_HARD_MODE_4)",
+            "description": "在困难模式第 4 档生效（例如奥杜尔 4 塔）。"
+          },
+          "junkFish": {
+            "label": "钓鱼垃圾 (LOOT_MODE_JUNK_FISH)",
+            "description": "用于钓鱼技能过低时钓到的垃圾物品。"
+          }
+        }
+      },
+      "modelInfo": {
+        "invalidTitle": "模型信息无效",
+        "description": "全局模型数据 (BoundingRadius/CombatReach/Gender) · 保存在 creature_model_info。此行会影响所有使用此 DisplayID 的生物。",
+        "displayIdPlaceholder": "例如 3059",
+        "loading": "正在加载 creature_model_info…",
+        "loadError": "加载 creature_model_info 失败",
+        "fields": {
+          "boundingRadius": "Bounding Radius",
+          "combatReach": "Combat Reach",
+          "gender": "Gender",
+          "displayIdOtherGender": "Display ID (Other Gender)"
+        }
+      },
+      "movement": {
+        "description": "移动能力（地面/游泳/飞行/巡逻）· 保存在 creature_template_movement（事务内 DELETE + INSERT）。",
+        "tableLabel": "creature_template_movement 行"
+      },
+      "reputation": {
+        "description": "击杀此生物获得的声望 · 保存在 creature_onkill_reputation（事务内 DELETE + INSERT）。",
+        "tableLabel": "creature_onkill_reputation 行"
+      },
+      "script": {
+        "title": "脚本",
+        "subtitle_one": "根据表单生成的 SQL · {{count}} 项待处理更改",
+        "subtitle_other": "根据表单生成的 SQL · {{count}} 项待处理更改",
+        "copyButton": "复制脚本到剪贴板"
+      },
+      "spawnGroup": {
+        "spawns": "刷新点",
+        "addon": "刷新点附加",
+        "formations": "队形"
+      },
+      "spawn": {
+        "description": "此生物的刷新点 · 保存在 creature（事务内 DELETE + INSERT）。",
+        "emptyMessage": "此生物没有刷新点。请使用“添加行”。",
+        "tableLabel": "creature 行"
+      },
+      "spellclickVehicle": {
+        "emptyTitle": "请选择一个生物以编辑 SpellClick 和载具附件。",
+        "emptyDesc": "npc_spellclick_spells 和 vehicle_template_accessory 表与生物编号关联。",
+        "loading": "正在加载 {{spellclickTable}} 和 {{vehicleTable}}…",
+        "loadError": "加载 spellclick 和载具失败",
+        "spellclickDesc": "右键点击 NPC 时触发的法术（载具乘坐、任务治疗、传送和增益效果）。",
+        "addSpellclick": "添加 spellclick",
+        "refreshAria": "重新加载 SpellClick 和载具",
+        "missingFlagBefore": "“模板”标签页的",
+        "missingFlagMiddle": "标志（第 24 位）未在",
+        "missingFlagAfter": "中启用；请启用它以使 NPC 在游戏内接受绿色点击。",
+        "noSpellclick": "未配置任何法术：",
+        "duplicateSpellclickAria": "复制 spellclick 行",
+        "removeSpellclickAria": "移除 spellclick 行",
+        "invalidSpellclick": "请在以下行输入有效的 {{column}} (> 0)：{{rows}}。",
+        "vehicleDesc": "自动刷新在此载具生物座位 (seat_id) 上的乘客和炮塔。",
+        "addAccessory": "添加附件",
+        "missingVehicleBefore": "在“模板”标签页中为",
+        "missingVehicleAfter": "。请设置有效的载具 ID 以在世界中激活座位。",
+        "noAccessories": "未配置任何附件：",
+        "descriptionPlaceholder": "例如 炮塔射手（座位 0）",
+        "duplicateAccessoryAria": "复制载具附件",
+        "removeAccessoryAria": "移除载具附件",
+        "invalidVehicle": "请在以下行输入有效的 {{column}} (> 0) 和有效的 seat_id：{{rows}}。"
+      },
+      "templateAddon": {
+        "description": "额外模板数据（路径、坐骑、字节标志、光环）· 保存在 creature_template_addon（事务内 DELETE + INSERT）。",
+        "tableLabel": "creature_template_addon 行"
+      },
+      "text": {
+        "description": "生物对话（由 SmartAI 使用）· 保存在 creature_text（事务内 DELETE + INSERT）。",
+        "emptyMessage": "此生物在 creature_text 中没有文本。请使用“添加行”。",
+        "tableLabel": "creature_text 行"
+      },
+      "trainer": {
+        "legacyDesc": "此训练师教授的法术列表 · 保存在 npc_trainer（事务内 DELETE + INSERT）。负数 SpellID 引用训练师模板。",
+        "legacyEmpty": "此生物在 npc_trainer 中未配置法术。请使用“添加行”。",
+        "legacyTableLabel": "npc_trainer 行",
+        "invalidId": "TrainerId 无效",
+        "emptyTitle": "请选择一个已保存的生物以编辑训练师。",
+        "emptyDesc": "未保存的复制记录没有数据库行。",
+        "description": "为生物分配训练师 (trainer.Id) — AC/TC · 保存在 creature_default_trainer（DELETE + INSERT）。",
+        "loading": "正在加载 creature_default_trainer…",
+        "loadError": "加载 creature_default_trainer 失败",
+        "aboutAria": "关于 TrainerId",
+        "aboutHeading": "关于 TrainerId",
+        "knownTitle": "训练师 {{id}} — {{label}}",
+        "noneAssigned": "未分配训练师",
+        "unknownTitle": "TrainerId {{id}} — 非已知的经典训练师",
+        "knownDesc": "这是内置内容中的经典训练师之一 — 该生物将作为{{label}}训练师。",
+        "unknownDesc": "如果您的数据库在 `trainer` / `trainer_spell`（AC/TC）中定义了自定义训练师，也支持下方列表以外的值。没有这些表时，服务器无法解析该训练师的法术列表。",
+        "classicExamples": "经典示例：1 战士 · 3 圣骑士 · 7 猎人 · 9 潜行者 · 11 牧师 · 13 死亡骑士 · 14 萨满祭司 · 16 法师 · 31 术士 · 33 德鲁伊 · 36 骑术与飞行。",
+        "placeholder": "例如 16",
+        "noTrainerStatus": "未分配训练师",
+        "commonValuesHelp": "常用值：1 — 战士 · 3 — 圣骑士 · 7 — 猎人 · 9 — 潜行者 · 11 — 牧师 · 13 — 死亡骑士 · 14 — 萨满祭司 · 16 — 法师 · 31 — 术士 · 33 — 德鲁伊 · 36 — 骑术与飞行。留空以移除分配。完整训练师表位于 `trainer`。",
+        "idLabel": "Trainer ID"
+      },
+      "vendor": {
+        "description": "此生物出售的物品 · 保存在 npc_vendor（事务内 DELETE + INSERT）。",
+        "emptyMessage": "此生物在 npc_vendor 中没有物品。请使用“添加行”。",
+        "tableLabel": "npc_vendor 行",
+        "itemConditionsLabel": "按物品条件 (SourceType 23)：",
+        "itemConditionsButton": "物品 #{{id}} 条件"
+      },
+      "repeatable": {
+        "duplicate": "复制",
+        "removeItem": "移除 #{{n}}",
+        "reorderItem": "拖动或按 ↑/↓ 重新排序 #{{n}}",
+        "text": {
+          "add": "添加文本",
+          "cardLabel": "文本 #{{n}}",
+          "fields": {
+            "groupId": "组",
+            "id": "ID",
+            "type": "类型",
+            "text": "文本",
+            "textPlaceholder": "生物对话…",
+            "language": "语言",
+            "probability": "几率 (%)",
+            "emote": "表情",
+            "duration": "持续时间 (ms)",
+            "sound": "音效 (ID)",
+            "broadcastTextId": "Broadcast Text ID",
+            "textRange": "范围",
+            "comment": "备注",
+            "commentPlaceholder": "可选备注…"
+          }
+        },
+        "spawn": {
+          "add": "添加刷新点",
+          "cardLabel": "刷新点 #{{n}}",
+          "fields": {
+            "guid": "GUID",
+            "map": "地图",
+            "zoneId": "区域 (Zone)",
+            "areaId": "子区域 (Area)",
+            "equipmentId": "装备 ID",
+            "posX": "坐标 X",
+            "posY": "坐标 Y",
+            "posZ": "坐标 Z",
+            "orientation": "朝向",
+            "respawn": "刷新时间 (s)",
+            "waypoint": "路径点",
+            "curHealth": "当前生命值",
+            "curMana": "当前法力值",
+            "movementType": "移动类型",
+            "scriptName": "ScriptName"
+          }
+        },
+        "addon": {
+          "add": "添加附加数据",
+          "addTemplate": "配置模板附加数据",
+          "cardLabel": "附加 #{{n}}",
+          "templateCardLabel": "模板附加数据",
+          "fields": {
+            "guid": "GUID（刷新点）",
+            "pathId": "路径 (path_id)",
+            "mount": "坐骑 (DisplayID)",
+            "mountCreatureId": "Mount Creature ID",
+            "standState": "Stand State",
+            "animTier": "Animation Tier",
+            "visFlags": "Visibility Flags",
+            "sheathState": "Sheath State",
+            "pvpFlags": "PvP Flags",
+            "bytes1": "Bytes1",
+            "bytes2": "Bytes2",
+            "emote": "表情",
+            "visRange": "可见范围",
+            "auras": "光环",
+            "aurasPlaceholder": "以空格分隔的法术 ID（例如 12345 67890）"
+          }
+        },
+        "vendor": {
+          "add": "添加商品",
+          "cardLabel": "物品 #{{n}}",
+          "fields": {
+            "slot": "栏位",
+            "item": "物品",
+            "maxCount": "最大库存",
+            "incrTime": "补货时间 (s)",
+            "extendedCost": "扩展花费",
+            "type": "类型"
+          }
+        },
+        "equip": {
+          "add": "添加装备套装",
+          "cardLabel": "套装 #{{n}}",
+          "fields": {
+            "id": "套装 ID",
+            "mainHand": "主手 (ItemID1)",
+            "offHand": "副手 (ItemID2)",
+            "ranged": "远程 (ItemID3)",
+            "verifiedBuild": "VerifiedBuild"
+          }
+        },
+        "movement": {
+          "add": "配置移动",
+          "cardLabel": "移动",
+          "fields": {
+            "ground": "地面",
+            "swim": "游泳",
+            "flight": "飞行",
+            "rooted": "固定",
+            "chase": "追击",
+            "random": "随机",
+            "pauseTimer": "交互停顿 (ms)"
+          }
+        },
+        "reputation": {
+          "add": "配置声望",
+          "cardLabel": "击杀声望",
+          "fields": {
+            "faction1": "阵营 1",
+            "value1": "数值 1",
+            "maxStanding1": "最高声望等级 1",
+            "isTeamAward1": "队伍共享 1",
+            "faction2": "阵营 2",
+            "value2": "数值 2",
+            "maxStanding2": "最高声望等级 2",
+            "isTeamAward2": "队伍共享 2",
+            "teamDependent": "依赖阵营"
+          }
+        },
+        "model": {
+          "add": "添加模型",
+          "cardLabel": "模型 #{{n}}",
+          "fields": {
+            "idx": "索引 (Idx)",
+            "displayId": "DisplayID",
+            "scale": "缩放",
+            "probability": "概率权重",
+            "verifiedBuild": "VerifiedBuild"
+          }
+        }
+      }
+    }
+  },
+  "extendedCost": {
+    "openPicker": "选择 ExtendedCost (DBC)",
+    "pickerTitle": "ItemExtendedCost · 构建 {{build}}",
+    "searchPlaceholder": "按 ID、物品或货币搜索…",
+    "clear": "清除 (0)",
+    "loading": "正在加载 ItemExtendedCost…",
+    "unavailable": "未找到构建 {{build}} 的 item-extended-cost.dat。请在“设置 → 资源”中导入 DBC 资源包。",
+    "noResults": "没有匹配此搜索的 ExtendedCost。",
+    "honor": "{{count}} 荣誉",
+    "arena": "{{count}} 竞技场点数",
+    "rating": "等级 {{rating}}+",
+    "none": "无",
+    "useCustomId": "使用 ID #{{id}}",
+    "filters": {
+      "all": "全部",
+      "items": "物品",
+      "honor": "荣誉",
+      "arena": "竞技场",
+      "currencies": "货币"
+    }
+  },
+  "questEditor": {
+    "repeatable": {
+      "requiredItems": {
+        "title": "所需物品",
+        "add": "添加所需物品"
+      },
+      "itemDrops": {
+        "title": "物品掉落",
+        "add": "添加物品掉落"
+      },
+      "rewardItems": {
+        "title": "奖励物品",
+        "add": "添加奖励物品"
+      },
+      "rewardChoiceItems": {
+        "title": "可选奖励物品",
+        "add": "添加可选物品"
+      },
+      "requiredNpcOrGo": {
+        "title": "所需生物 / 游戏对象",
+        "add": "添加生物或游戏对象"
+      },
+      "rewardFactions": {
+        "title": "奖励阵营声望",
+        "add": "添加奖励阵营"
+      }
+    },
+    "sections": {
+      "basic": "基础",
+      "flags": "标志与任务链",
+      "texts": "文本",
+      "objectives": "目标",
+      "rewards": "奖励"
+    },
+    "tabs": {
+      "Template": "模板",
+      "Objectives": "目标",
+      "Dialogue & Addon": "对话与附加数据",
+      "Locales Quest": "任务本地化",
+      "Starters & Enders": "起始与结束",
+      "POI": "POI",
+      "SmartAI": "SmartAI",
+      "Query": "查询"
+    },
+    "meta": {
+      "type": "类型",
+      "minLevel": "最低等级",
+      "rewardMoney": "奖励金币"
+    },
+    "conditions": "条件"
+  },
+  "factionField": {
+    "selectLabel": "选择阵营",
+    "none": "无 (0)",
+    "searchPlaceholder": "按名称或 ID 搜索阵营…",
+    "useCustomId": "使用阵营 #{{id}}",
+    "noResults": "未找到阵营。"
+  },
+  "gameObjectEditor": {
+    "data": {
+      "description": "下方显示的数据字段会根据所选的游戏对象类型自动适配（例如：宝箱在 Data0–Data2 中使用 LockID 和 LootID）。",
+      "showUnused": "显示 {{count}} 个未使用的 Data 字段",
+      "hideUnused": "隐藏 {{count}} 个未使用的 Data 字段"
+    }
+  },
+  "creatureEditor": {
+    "repeatable": {
+      "questItems": {
+        "add": "添加任务物品"
+      }
+    },
+    "sections": {
+      "basic": "基础",
+      "classification": "分类",
+      "loot": "掉落",
+      "resistance": "抗性",
+      "questItems": "任务物品",
+      "flags": "标志",
+      "modifiers": "修正系数",
+      "behaviour": "行为与脚本",
+      "trainer": "训练师",
+      "spells": "法术"
+    },
+    "tabs": {
+      "Template": "模板",
+      "Addon": "附加数据",
+      "Model": "模型",
+      "Model Info": "模型信息",
+      "Movement": "移动",
+      "Reputation": "声望",
+      "Equip": "装备",
+      "Vendor": "商人",
+      "Trainer": "训练师",
+      "Loot": "掉落",
+      "Spawn": "刷新点",
+      "Involved in": "关联项",
+      "Locales": "本地化",
+      "Text": "文本",
+      "SpellClick / Vehicle": "法术点击 / 载具",
+      "Query": "查询"
+    },
+    "meta": {
+      "subname": "副标题",
+      "level": "等级",
+      "aiName": "AIName"
+    }
+  },
+  "moneyField": {
+    "gold": "金",
+    "silver": "银",
+    "copper": "铜",
+    "rawCopper": "总计（铜币）",
+    "clear": "清除 (0)",
+    "negative": "负数 (−)",
+    "positive": "正数 (+)"
+  },
+  "aiChat": {
+    "button": "AI Chat",
+    "title": "AI Assistant",
+    "assistantName": "Assistant",
+    "providerLabel": "Provider",
+    "configureProviderHint": "No AI provider configured yet. Add a local CLI or API key in Settings -> AI Models.",
+    "openSettings": "Open AI Settings",
+    "clearChat": "Clear conversation",
+    "emptyTitle": "Ask or request changes to this record",
+    "emptyDescription": "You can ask questions about fields or ask the AI to edit, rebalance, or rewrite values. Proposed changes are shown as a diff before applying.",
+    "inputPlaceholder": "Ask something or describe the changes you want...",
+    "inputHint": "Enter to send · Shift+Enter for new line",
+    "send": "Send",
+    "thinking": "Thinking...",
+    "noProvider": "Select or configure an AI provider first.",
+    "beforePreview": "Before",
+    "afterPreview": "After (Preview)",
+    "fieldChanges": "Proposed changes ({{count}})",
+    "applySelected": "Apply ({{count}})",
+    "appliedBadge": "Applied",
+    "appliedChanges": "Applied {{count}} AI field changes to the form.",
+    "suggestions": {
+      "item": {
+        "0": "Explain the current stats and flags of this item",
+        "1": "Improve the name and flavor description",
+        "2": "Adjust stats and item level cleanly"
+      },
+      "creature": {
+        "0": "Explain this creature flags and combat modifiers",
+        "1": "Turn this NPC into a tougher dungeon boss",
+        "2": "Improve name and subname for lore consistency"
+      },
+      "gameobject": {
+        "0": "Explain this GameObject type and data fields",
+        "1": "Rename and adjust object scale",
+        "2": "Suggest appropriate caption and icon"
+      },
+      "quest": {
+        "0": "Rewrite the quest title and description with richer lore",
+        "1": "Review level, rewards, and flags for consistency",
+        "2": "Make the objective log description clearer"
+      },
+      "gossip": {
+        "0": "Search gossip menus by text or ID",
+        "1": "Create dialogue options (vendor, teleport, submenu) for this menu",
+        "2": "Write more immersive NPC dialogue text"
+      },
+      "waypoints": {
+        "0": "Search a waypoint path by PathID or comment",
+        "1": "Explain move_type, delay, and orientation fields",
+        "2": "Generate SQL for a patrol path with delays"
+      },
+      "conditions": {
+        "0": "Search conditions by SourceType or Entry",
+        "1": "Create a condition requiring a completed quest and minimum level",
+        "2": "Explain how ElseGroup and NegativeCondition work"
+      },
+      "smartai": {
+        "0": "解释此 SmartAI 脚本的事件、动作和目标",
+        "1": "创建一个包含台词和法术的战斗 SmartAI 脚本",
+        "2": "检查注释和参数以避免错误"
+      }
+    },
+    "noRecordSelected": "No record open (ask AI to search)",
+    "searchingDb": "Searching database...",
+    "openedRecord": "Opened record #{{id}} in editor",
+    "noSearchResults": "No matching records found in database.",
+    "searchResultsLabel": "Found ({{count}}) — click to open:",
+    "entityLabels": {
+      "item": "Item",
+      "creature": "Creature",
+      "gameobject": "GameObject",
+      "quest": "Quest",
+      "gossip": "Gossip",
+      "waypoints": "Waypoints",
+      "conditions": "Conditions",
+      "smartai": "SmartAI"
+    },
+    "proposedSql": "Proposed SQL ({{count}})",
+    "executedBadge": "Executed",
+    "copySql": "Copy SQL",
+    "executeSql": "Execute SQL"
+  },
+  "gameobjectEditor": {
+    "sections": {
+      "basic": "基础",
+      "cast": "施法与脚本",
+      "addon": "附加数据与任务物品",
+      "data": "对象数据"
+    },
+    "tabs": {
+      "Template": "模板",
+      "Template Addon": "模板附加数据",
+      "Locales": "本地化",
+      "Quest Starter": "任务起始",
+      "Quest Ender": "任务结束",
+      "Loot": "掉落",
+      "Spawn": "刷新点",
+      "Involved in": "关联项",
+      "SmartAI": "SmartAI",
+      "Query": "查询"
+    },
+    "meta": {
+      "type": "类型",
+      "displayId": "DisplayID",
+      "size": "缩放大小",
+      "iconName": "图标名称"
+    },
+    "loot": {
+      "title": "物体掉落",
+      "description": "宝箱、采集点和渔点掉落（gameobject_loot_template · 宝箱 Data1 或物体 entry）。"
+    }
+  },
+  "smartAiUi": {
+    "refresh": "刷新 SmartAI 列表",
+    "searchPlaceholder": "搜索 entry、-GUID 或注释...",
+    "searchLabel": "搜索 SmartAI 脚本",
+    "eventId": "Event ID",
+    "eventIdFilter": "按 Event ID 筛选",
+    "actionId": "Action ID",
+    "actionIdFilter": "按 Action ID 筛选",
+    "sourceTypeLabel": "SmartAI 来源类型",
+    "entryOrGuid": "Entry 或 -GUID",
+    "entryOrGuidLabel": "脚本 Entry 或 GUID",
+    "title": "SmartAI 浏览器",
+    "openCreateScript": "打开 / 创建脚本",
+    "open": "打开",
+    "connectHint": "连接到数据库以列出 smart_scripts。",
+    "loading": "正在加载脚本…",
+    "empty": "当前筛选条件下未找到脚本。",
+    "stepSingular": "步",
+    "stepPlural": "步",
+    "editorTitle": "SmartAI 编辑器",
+    "backTo": "返回 {{type}} #{{entry}}",
+    "goTo": "前往 {{target}}",
+    "creatures": "生物",
+    "gameobjects": "游戏物体",
+    "emptyTitle": "在左侧选择脚本或输入 Entry / -GUID。",
+    "emptyDesc": "可在此统一编辑生物 (0)、游戏物体 (1)、区域触发器 (2) 和定时动作列表 (9)。"
+  },
+  "conditionsUi": {
+    "refresh": "重新加载条件",
+    "filterSourceType": "按 SourceType 筛选",
+    "searchPlaceholder": "搜索 ID、分组、注释…",
+    "searchLabel": "搜索条件",
+    "conditionTypePlaceholder": "筛选 ConditionType（如：8、9）…",
+    "conditionTypeLabel": "按 ConditionType 筛选",
+    "scopeSourceType": "作用域 SourceType",
+    "title": "条件",
+    "openCreateScope": "打开 / 创建作用域",
+    "openScope": "打开作用域",
+    "connectHint": "连接到数据库以列出 {{table}} 记录。",
+    "loading": "正在加载条件…",
+    "empty": "当前筛选条件下未找到条件。",
+    "ruleSingular": "条规则",
+    "rulePlural": "条规则",
+    "groupLabel": "分组",
+    "entryLabel": "Entry",
+    "idLabel": "ID"
+  },
+  "gossipUi": {
+    "refreshNpcText": "重新加载 npc_text 列表",
+    "searchNpcTextPlaceholder": "搜索 ID 或文本…",
+    "searchNpcTextLabel": "搜索 npc_text",
+    "openIdPlaceholder": "打开 ID…",
+    "openNpcTextLabel": "按 ID 打开 npc_text",
+    "refreshMenus": "重新加载菜单",
+    "searchMenuPlaceholder": "搜索 MenuID、文本或生物…",
+    "searchMenuLabel": "搜索 gossip 菜单",
+    "openMenuIdPlaceholder": "打开 MenuID…",
+    "openMenuLabel": "直接打开 MenuID",
+    "title": "对话与菜单",
+    "menusTab": "菜单与选项",
+    "npcTextTab": "NPC 文本 ({{table}})",
+    "broadcastTab": "广播文本 ({{table}})",
+    "broadcastOff": "广播文本（已关闭）",
+    "new": "新建",
+    "open": "打开",
+    "connectNpcText": "连接到数据库以列出记录。",
+    "loading": "正在加载…",
+    "emptyNpcText": "未找到文本。",
+    "emptyValue": "（空）",
+    "selectNpcTextHint": "在左侧选择 {{table}} 记录或点击“新建”。",
+    "connectMenus": "连接到数据库以列出对话菜单。",
+    "loadingMenus": "正在加载菜单…",
+    "emptyMenus": "未找到菜单。",
+    "backToMenu": "返回菜单 #{{id}}",
+    "menuLabel": "菜单 #{{id}}"
+  },
+  "waypointsUi": {
+    "refresh": "重新加载航点路径",
+    "searchSpawnPlaceholder": "搜索 PathID 或生物…",
+    "searchCommentPlaceholder": "搜索 PathID 或注释…",
+    "searchLabel": "搜索航点路径",
+    "openPathPlaceholder": "打开 PathID…",
+    "openPathLabel": "直接打开 PathID",
+    "title": "航点与路径",
+    "spawnPaths": "刷新路径 ({{table}})",
+    "smartPaths": "SmartAI 路径 ({{table}})",
+    "new": "新建",
+    "open": "打开",
+    "connectHint": "连接到数据库以列出路径。",
+    "loading": "正在加载路径…",
+    "empty": "未找到路径。",
+    "pathLabel": "路径 #{{id}}",
+    "pointsRefs": "{{points}} 点 · {{refs}} 引用"
+  },
+  "trainerTab": {
+    "spellId": "Spell ID",
+    "moneyCost": "Money Cost",
+    "reqLevel": "Required Level",
+    "reqSkillLine": "Required Skill Line",
+    "reqSkillRank": "Required Skill Rank"
+  },
+  "questLocaleTab": {
+    "title": "Title",
+    "details": "Details",
+    "objectives": "Objectives",
+    "endText": "End Text",
+    "completedText": "Completed Text",
+    "rewardText": "Reward Text",
+    "completionText": "Completion Text"
+  },
+  "smartAiEditor": {
+    "unsavedChanges": "Unsaved changes",
+    "ensureAiNameAria": "Ensure {{aiName}}",
+    "setAiName": "Set",
+    "openFullEditor": "Open in SmartAI Editor",
+    "loading": "Loading SmartAI scripts…",
+    "emptyTitle": "No scripts in smart_scripts for {{type}} #{{entry}}.",
+    "emptyDesc": "Add the first SmartAI step to configure events, actions, and targets.",
+    "addFirstStep": "Add SmartAI step",
+    "stepsCount": "Steps ({{count}})",
+    "newStep": "New step",
+    "duplicateStepAria": "Duplicate step #{{id}}",
+    "removeStepAria": "Remove step #{{id}}",
+    "editingStep": "Editing step #{{id}}",
+    "showAllParamsAria": "Show all parameters",
+    "showAllParams": "Show all params (1–6)",
+    "sectionControl": "Identification & Control",
+    "linkLabel": "Link (next ID)",
+    "phaseMask": "Phase Mask",
+    "chance": "Chance (%)",
+    "eventFlags": "Event Flags",
+    "comment": "Comment",
+    "commentPlaceholder": "Ex: Defias Pillager - On Aggro - Cast Fireball",
+    "generateComment": "Generate comment",
+    "sectionEvent": "Event (Trigger)",
+    "eventType": "Event Type",
+    "sectionAction": "Action",
+    "actionType": "Action Type",
+    "editActionList": "Edit ActionList #{{id}}",
+    "editWaypoint": "Edit Waypoint #{{id}}",
+    "conditionsStep": "Conditions (Step #{{id}})",
+    "sectionTarget": "Target",
+    "targetType": "Target Type",
+    "addRow": "Add row",
+    "pendingQueryHint": "Pending changes — open Query to review and execute",
+    "stepSingular": "step",
+    "stepPlural": "steps",
+    "nullTitle": "Select a {{type}} record to edit SmartAI.",
+    "nullDesc": "Unsaved records or entries without an ID have no scripts in smart_scripts.",
+    "sources": {
+      "0": "Creature scripts (entry > 0 for creature_template, or < 0 for spawn GUID).",
+      "1": "GameObject scripts (entry > 0 for gameobject_template, or < 0 for spawn GUID).",
+      "2": "Scripts triggered when entering/leaving AreaTriggers (linked via areatrigger_scripts).",
+      "9": "Reusable timed sequences invoked via CALL_TIMED_ACTIONLIST (80/87)."
+    }
+  }
+}

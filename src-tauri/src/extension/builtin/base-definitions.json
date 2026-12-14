@@ -1,0 +1,3483 @@
+{
+  "enums": {
+    "damageSchool": [
+      {
+        "value": 0,
+        "label": "Physical"
+      },
+      {
+        "value": 1,
+        "label": "Holy"
+      },
+      {
+        "value": 2,
+        "label": "Fire"
+      },
+      {
+        "value": 3,
+        "label": "Nature"
+      },
+      {
+        "value": 4,
+        "label": "Frost"
+      },
+      {
+        "value": 5,
+        "label": "Shadow"
+      },
+      {
+        "value": 6,
+        "label": "Arcane"
+      }
+    ],
+    "creatureRank": [
+      {
+        "value": 0,
+        "label": "Normal"
+      },
+      {
+        "value": 1,
+        "label": "Elite"
+      },
+      {
+        "value": 2,
+        "label": "Rare Elite"
+      },
+      {
+        "value": 3,
+        "label": "Boss"
+      },
+      {
+        "value": 4,
+        "label": "Rare"
+      }
+    ],
+    "creatureUnitClass": [
+      {
+        "value": 1,
+        "label": "Warrior"
+      },
+      {
+        "value": 2,
+        "label": "Paladin"
+      },
+      {
+        "value": 4,
+        "label": "Rogue"
+      },
+      {
+        "value": 8,
+        "label": "Mage"
+      }
+    ],
+    "creatureExpansion": [
+      {
+        "value": 0,
+        "label": "Classic"
+      },
+      {
+        "value": 1,
+        "label": "The Burning Crusade"
+      },
+      {
+        "value": 2,
+        "label": "Wrath of the Lich King"
+      }
+    ],
+    "creatureMovementType": [
+      {
+        "value": 0,
+        "label": "Idle"
+      },
+      {
+        "value": 1,
+        "label": "Random"
+      },
+      {
+        "value": 2,
+        "label": "Waypoint"
+      }
+    ],
+    "creatureType": [
+      {
+        "value": 0,
+        "label": "None"
+      },
+      {
+        "value": 1,
+        "label": "Beast"
+      },
+      {
+        "value": 2,
+        "label": "Dragonkin"
+      },
+      {
+        "value": 3,
+        "label": "Demon"
+      },
+      {
+        "value": 4,
+        "label": "Elemental"
+      },
+      {
+        "value": 5,
+        "label": "Giant"
+      },
+      {
+        "value": 6,
+        "label": "Undead"
+      },
+      {
+        "value": 7,
+        "label": "Humanoid"
+      },
+      {
+        "value": 8,
+        "label": "Critter"
+      },
+      {
+        "value": 9,
+        "label": "Mechanical"
+      },
+      {
+        "value": 10,
+        "label": "Not Specified"
+      },
+      {
+        "value": 11,
+        "label": "Totem"
+      },
+      {
+        "value": 12,
+        "label": "Non-Combat Pet"
+      },
+      {
+        "value": 13,
+        "label": "Gas Cloud"
+      }
+    ],
+    "creatureFamily": [
+      {
+        "value": 0,
+        "label": "None"
+      },
+      {
+        "value": 1,
+        "label": "Wolf"
+      },
+      {
+        "value": 2,
+        "label": "Cat"
+      },
+      {
+        "value": 3,
+        "label": "Spider"
+      },
+      {
+        "value": 4,
+        "label": "Bear"
+      },
+      {
+        "value": 5,
+        "label": "Boar"
+      },
+      {
+        "value": 6,
+        "label": "Crocolisk"
+      },
+      {
+        "value": 7,
+        "label": "Carrion Bird"
+      },
+      {
+        "value": 8,
+        "label": "Crab"
+      },
+      {
+        "value": 9,
+        "label": "Gorilla"
+      },
+      {
+        "value": 11,
+        "label": "Raptor"
+      },
+      {
+        "value": 12,
+        "label": "Tallstrider"
+      },
+      {
+        "value": 15,
+        "label": "Felhunter"
+      },
+      {
+        "value": 16,
+        "label": "Voidwalker"
+      },
+      {
+        "value": 17,
+        "label": "Succubus"
+      },
+      {
+        "value": 19,
+        "label": "Doomguard"
+      },
+      {
+        "value": 20,
+        "label": "Scorpid"
+      },
+      {
+        "value": 21,
+        "label": "Turtle"
+      },
+      {
+        "value": 23,
+        "label": "Imp"
+      },
+      {
+        "value": 24,
+        "label": "Bat"
+      },
+      {
+        "value": 25,
+        "label": "Hyena"
+      },
+      {
+        "value": 26,
+        "label": "Bird of Prey"
+      },
+      {
+        "value": 27,
+        "label": "Wind Serpent"
+      },
+      {
+        "value": 28,
+        "label": "Remote Control"
+      },
+      {
+        "value": 29,
+        "label": "Felguard"
+      },
+      {
+        "value": 30,
+        "label": "Dragonhawk"
+      },
+      {
+        "value": 31,
+        "label": "Ravager"
+      },
+      {
+        "value": 32,
+        "label": "Warp Stalker"
+      },
+      {
+        "value": 33,
+        "label": "Sporebat"
+      },
+      {
+        "value": 34,
+        "label": "Nether Ray"
+      },
+      {
+        "value": 35,
+        "label": "Serpent"
+      },
+      {
+        "value": 37,
+        "label": "Moth"
+      },
+      {
+        "value": 38,
+        "label": "Chimaera"
+      },
+      {
+        "value": 39,
+        "label": "Devilsaur"
+      },
+      {
+        "value": 40,
+        "label": "Ghoul"
+      },
+      {
+        "value": 41,
+        "label": "Silithid"
+      },
+      {
+        "value": 42,
+        "label": "Worm"
+      },
+      {
+        "value": 43,
+        "label": "Rhino"
+      },
+      {
+        "value": 44,
+        "label": "Wasp"
+      },
+      {
+        "value": 45,
+        "label": "Core Hound"
+      },
+      {
+        "value": 46,
+        "label": "Spirit Beast"
+      }
+    ],
+    "itemQuality": [
+      {
+        "value": 0,
+        "label": "Poor"
+      },
+      {
+        "value": 1,
+        "label": "Common"
+      },
+      {
+        "value": 2,
+        "label": "Uncommon"
+      },
+      {
+        "value": 3,
+        "label": "Rare"
+      },
+      {
+        "value": 4,
+        "label": "Epic"
+      },
+      {
+        "value": 5,
+        "label": "Legendary"
+      },
+      {
+        "value": 6,
+        "label": "Artifact"
+      },
+      {
+        "value": 7,
+        "label": "Heirloom"
+      }
+    ],
+    "itemClass": [
+      {
+        "value": 0,
+        "label": "Consumable"
+      },
+      {
+        "value": 1,
+        "label": "Container"
+      },
+      {
+        "value": 2,
+        "label": "Weapon"
+      },
+      {
+        "value": 3,
+        "label": "Gem"
+      },
+      {
+        "value": 4,
+        "label": "Armor"
+      },
+      {
+        "value": 5,
+        "label": "Reagent"
+      },
+      {
+        "value": 6,
+        "label": "Projectile"
+      },
+      {
+        "value": 7,
+        "label": "Trade Goods"
+      },
+      {
+        "value": 8,
+        "label": "Generic (OBSOLETE)"
+      },
+      {
+        "value": 9,
+        "label": "Recipe"
+      },
+      {
+        "value": 10,
+        "label": "Money (OBSOLETE)"
+      },
+      {
+        "value": 11,
+        "label": "Quiver"
+      },
+      {
+        "value": 12,
+        "label": "Quest"
+      },
+      {
+        "value": 13,
+        "label": "Key"
+      },
+      {
+        "value": 14,
+        "label": "Permanent (OBSOLETE)"
+      },
+      {
+        "value": 15,
+        "label": "Miscellaneous"
+      },
+      {
+        "value": 16,
+        "label": "Glyph"
+      }
+    ],
+    "itemInventoryType": [
+      {
+        "value": 0,
+        "label": "Non-equippable"
+      },
+      {
+        "value": 1,
+        "label": "Head"
+      },
+      {
+        "value": 2,
+        "label": "Neck"
+      },
+      {
+        "value": 3,
+        "label": "Shoulder"
+      },
+      {
+        "value": 4,
+        "label": "Shirt"
+      },
+      {
+        "value": 5,
+        "label": "Chest"
+      },
+      {
+        "value": 6,
+        "label": "Waist"
+      },
+      {
+        "value": 7,
+        "label": "Legs"
+      },
+      {
+        "value": 8,
+        "label": "Feet"
+      },
+      {
+        "value": 9,
+        "label": "Wrists"
+      },
+      {
+        "value": 10,
+        "label": "Hands"
+      },
+      {
+        "value": 11,
+        "label": "Finger"
+      },
+      {
+        "value": 12,
+        "label": "Trinket"
+      },
+      {
+        "value": 13,
+        "label": "One-Hand"
+      },
+      {
+        "value": 14,
+        "label": "Shield"
+      },
+      {
+        "value": 15,
+        "label": "Ranged"
+      },
+      {
+        "value": 16,
+        "label": "Back"
+      },
+      {
+        "value": 17,
+        "label": "Two-Hand"
+      },
+      {
+        "value": 18,
+        "label": "Bag"
+      },
+      {
+        "value": 19,
+        "label": "Tabard"
+      },
+      {
+        "value": 20,
+        "label": "Robe"
+      },
+      {
+        "value": 21,
+        "label": "Main Hand"
+      },
+      {
+        "value": 22,
+        "label": "Off Hand"
+      },
+      {
+        "value": 23,
+        "label": "Holdable (Tome)"
+      },
+      {
+        "value": 24,
+        "label": "Ammo"
+      },
+      {
+        "value": 25,
+        "label": "Thrown"
+      },
+      {
+        "value": 26,
+        "label": "Ranged Right"
+      },
+      {
+        "value": 27,
+        "label": "Quiver"
+      },
+      {
+        "value": 28,
+        "label": "Relic"
+      }
+    ],
+    "itemBonding": [
+      {
+        "value": 0,
+        "label": "No bounds"
+      },
+      {
+        "value": 1,
+        "label": "Binds when picked up"
+      },
+      {
+        "value": 2,
+        "label": "Binds when equipped"
+      },
+      {
+        "value": 3,
+        "label": "Binds when used"
+      },
+      {
+        "value": 4,
+        "label": "Quest item"
+      },
+      {
+        "value": 5,
+        "label": "Quest item 1"
+      }
+    ],
+    "itemMaterial": [
+      {
+        "value": -1,
+        "label": "Consumables"
+      },
+      {
+        "value": 0,
+        "label": "Not Defined"
+      },
+      {
+        "value": 1,
+        "label": "Metal"
+      },
+      {
+        "value": 2,
+        "label": "Wood"
+      },
+      {
+        "value": 3,
+        "label": "Liquid"
+      },
+      {
+        "value": 4,
+        "label": "Jewelry"
+      },
+      {
+        "value": 5,
+        "label": "Chain"
+      },
+      {
+        "value": 6,
+        "label": "Plate"
+      },
+      {
+        "value": 7,
+        "label": "Cloth"
+      },
+      {
+        "value": 8,
+        "label": "Leather"
+      }
+    ],
+    "itemSheath": [
+      {
+        "value": 0,
+        "label": "None"
+      },
+      {
+        "value": 1,
+        "label": "Two-Handed Weapon"
+      },
+      {
+        "value": 2,
+        "label": "Staff"
+      },
+      {
+        "value": 3,
+        "label": "One-Handed"
+      },
+      {
+        "value": 4,
+        "label": "Shield"
+      },
+      {
+        "value": 5,
+        "label": "Enchanter Rod"
+      },
+      {
+        "value": 6,
+        "label": "Off Hand"
+      }
+    ],
+    "itemAmmoType": [
+      {
+        "value": 0,
+        "label": "None"
+      },
+      {
+        "value": 2,
+        "label": "Arrows"
+      },
+      {
+        "value": 3,
+        "label": "Bullets"
+      }
+    ],
+    "itemFoodType": [
+      {
+        "value": 0,
+        "label": "None"
+      },
+      {
+        "value": 1,
+        "label": "Meat"
+      },
+      {
+        "value": 2,
+        "label": "Fish"
+      },
+      {
+        "value": 3,
+        "label": "Cheese"
+      },
+      {
+        "value": 4,
+        "label": "Bread"
+      },
+      {
+        "value": 5,
+        "label": "Fungus"
+      },
+      {
+        "value": 6,
+        "label": "Fruit"
+      },
+      {
+        "value": 7,
+        "label": "Raw Meat"
+      },
+      {
+        "value": 8,
+        "label": "Raw Fish"
+      }
+    ],
+    "itemSocketColor": [
+      {
+        "value": 0,
+        "label": "None"
+      },
+      {
+        "value": 1,
+        "label": "Meta"
+      },
+      {
+        "value": 2,
+        "label": "Red"
+      },
+      {
+        "value": 4,
+        "label": "Yellow"
+      },
+      {
+        "value": 8,
+        "label": "Blue"
+      }
+    ],
+    "itemLanguage": [
+      {
+        "value": 0,
+        "label": "Universal"
+      },
+      {
+        "value": 1,
+        "label": "Orcish"
+      },
+      {
+        "value": 2,
+        "label": "Darnassian"
+      },
+      {
+        "value": 3,
+        "label": "Taurahe"
+      },
+      {
+        "value": 6,
+        "label": "Dwarvish"
+      },
+      {
+        "value": 7,
+        "label": "Common"
+      },
+      {
+        "value": 8,
+        "label": "Demonic"
+      },
+      {
+        "value": 9,
+        "label": "Titan"
+      },
+      {
+        "value": 10,
+        "label": "Thalassian"
+      },
+      {
+        "value": 11,
+        "label": "Draconic"
+      },
+      {
+        "value": 12,
+        "label": "Kalimag"
+      },
+      {
+        "value": 13,
+        "label": "Gnomish"
+      },
+      {
+        "value": 14,
+        "label": "Troll"
+      },
+      {
+        "value": 33,
+        "label": "Gutterspeak"
+      },
+      {
+        "value": 35,
+        "label": "Draenei"
+      },
+      {
+        "value": 36,
+        "label": "Zombie"
+      },
+      {
+        "value": 37,
+        "label": "Gnomish Binary"
+      },
+      {
+        "value": 38,
+        "label": "Goblin Binary"
+      }
+    ],
+    "itemPageMaterial": [
+      {
+        "value": 0,
+        "label": "None"
+      },
+      {
+        "value": 1,
+        "label": "Parchment"
+      },
+      {
+        "value": 2,
+        "label": "Stone"
+      },
+      {
+        "value": 3,
+        "label": "Marble"
+      },
+      {
+        "value": 4,
+        "label": "Silver"
+      },
+      {
+        "value": 5,
+        "label": "Bronze"
+      },
+      {
+        "value": 6,
+        "label": "Valentine"
+      },
+      {
+        "value": 7,
+        "label": "Illidan"
+      }
+    ],
+    "itemLimitCategory": [
+      {
+        "value": 0,
+        "label": "None"
+      },
+      {
+        "value": 3,
+        "label": "Healthstone"
+      },
+      {
+        "value": 10,
+        "label": "Mana Gem"
+      }
+    ],
+    "itemSpellTrigger": [
+      {
+        "value": 0,
+        "label": "Use"
+      },
+      {
+        "value": 1,
+        "label": "On Equip"
+      },
+      {
+        "value": 2,
+        "label": "Chance on Hit"
+      },
+      {
+        "value": 4,
+        "label": "Soulstone"
+      },
+      {
+        "value": 5,
+        "label": "Use with no delay"
+      },
+      {
+        "value": 6,
+        "label": "Learn Spell ID"
+      }
+    ],
+    "itemStatType": [
+      {
+        "value": 0,
+        "label": "MANA"
+      },
+      {
+        "value": 1,
+        "label": "HEALTH"
+      },
+      {
+        "value": 3,
+        "label": "AGILITY"
+      },
+      {
+        "value": 4,
+        "label": "STRENGTH"
+      },
+      {
+        "value": 5,
+        "label": "INTELLECT"
+      },
+      {
+        "value": 6,
+        "label": "SPIRIT"
+      },
+      {
+        "value": 7,
+        "label": "STAMINA"
+      },
+      {
+        "value": 12,
+        "label": "DEFENSE_SKILL_RATING"
+      },
+      {
+        "value": 13,
+        "label": "DODGE_RATING"
+      },
+      {
+        "value": 14,
+        "label": "PARRY_RATING"
+      },
+      {
+        "value": 15,
+        "label": "BLOCK_RATING"
+      },
+      {
+        "value": 16,
+        "label": "HIT_MELEE_RATING"
+      },
+      {
+        "value": 17,
+        "label": "HIT_RANGED_RATING"
+      },
+      {
+        "value": 18,
+        "label": "HIT_SPELL_RATING"
+      },
+      {
+        "value": 19,
+        "label": "CRIT_MELEE_RATING"
+      },
+      {
+        "value": 20,
+        "label": "CRIT_RANGED_RATING"
+      },
+      {
+        "value": 21,
+        "label": "CRIT_SPELL_RATING"
+      },
+      {
+        "value": 22,
+        "label": "HIT_TAKEN_MELEE_RATING"
+      },
+      {
+        "value": 23,
+        "label": "HIT_TAKEN_RANGED_RATING"
+      },
+      {
+        "value": 24,
+        "label": "HIT_TAKEN_SPELL_RATING"
+      },
+      {
+        "value": 25,
+        "label": "CRIT_TAKEN_MELEE_RATING"
+      },
+      {
+        "value": 26,
+        "label": "CRIT_TAKEN_RANGED_RATING"
+      },
+      {
+        "value": 27,
+        "label": "CRIT_TAKEN_SPELL_RATING"
+      },
+      {
+        "value": 28,
+        "label": "HASTE_MELEE_RATING"
+      },
+      {
+        "value": 29,
+        "label": "HASTE_RANGED_RATING"
+      },
+      {
+        "value": 30,
+        "label": "HASTE_SPELL_RATING"
+      },
+      {
+        "value": 31,
+        "label": "HIT_RATING"
+      },
+      {
+        "value": 32,
+        "label": "CRIT_RATING"
+      },
+      {
+        "value": 33,
+        "label": "HIT_TAKEN_RATING"
+      },
+      {
+        "value": 34,
+        "label": "CRIT_TAKEN_RATING"
+      },
+      {
+        "value": 35,
+        "label": "RESILIENCE_RATING"
+      },
+      {
+        "value": 36,
+        "label": "HASTE_RATING"
+      },
+      {
+        "value": 37,
+        "label": "EXPERTISE_RATING"
+      },
+      {
+        "value": 38,
+        "label": "ATTACK_POWER"
+      },
+      {
+        "value": 39,
+        "label": "RANGED_ATTACK_POWER"
+      },
+      {
+        "value": 40,
+        "label": "FERAL_ATTACK_POWER"
+      },
+      {
+        "value": 41,
+        "label": "SPELL_HEALING_DONE"
+      },
+      {
+        "value": 42,
+        "label": "SPELL_DAMAGE_DONE"
+      },
+      {
+        "value": 43,
+        "label": "MANA_REGENERATION"
+      },
+      {
+        "value": 44,
+        "label": "ARMOR_PENETRATION_RATING"
+      },
+      {
+        "value": 45,
+        "label": "SPELL_POWER"
+      },
+      {
+        "value": 46,
+        "label": "HEALTH_REGEN"
+      },
+      {
+        "value": 47,
+        "label": "SPELL_PENETRATION"
+      },
+      {
+        "value": 48,
+        "label": "BLOCK_VALUE"
+      }
+    ],
+    "questType": [
+      {
+        "value": 0,
+        "label": "AutoComplete"
+      },
+      {
+        "value": 1,
+        "label": "Disabled"
+      },
+      {
+        "value": 2,
+        "label": "Normal"
+      }
+    ],
+    "questInfo": [
+      {
+        "value": 0,
+        "label": "Normal"
+      },
+      {
+        "value": 1,
+        "label": "Group"
+      },
+      {
+        "value": 21,
+        "label": "Life"
+      },
+      {
+        "value": 41,
+        "label": "PvP"
+      },
+      {
+        "value": 62,
+        "label": "Raid"
+      },
+      {
+        "value": 81,
+        "label": "Dungeon"
+      },
+      {
+        "value": 82,
+        "label": "World Event"
+      },
+      {
+        "value": 83,
+        "label": "Legendary"
+      },
+      {
+        "value": 84,
+        "label": "Escort"
+      },
+      {
+        "value": 85,
+        "label": "Heroic"
+      },
+      {
+        "value": 88,
+        "label": "Raid (10)"
+      },
+      {
+        "value": 89,
+        "label": "Raid (25)"
+      }
+    ],
+    "gameobjectType": [
+      {
+        "value": 0,
+        "label": "DOOR"
+      },
+      {
+        "value": 1,
+        "label": "BUTTON"
+      },
+      {
+        "value": 2,
+        "label": "QUESTGIVER"
+      },
+      {
+        "value": 3,
+        "label": "CHEST"
+      },
+      {
+        "value": 4,
+        "label": "BINDER"
+      },
+      {
+        "value": 5,
+        "label": "GENERIC"
+      },
+      {
+        "value": 6,
+        "label": "TRAP"
+      },
+      {
+        "value": 7,
+        "label": "CHAIR"
+      },
+      {
+        "value": 8,
+        "label": "SPELL_FOCUS"
+      },
+      {
+        "value": 9,
+        "label": "TEXT"
+      },
+      {
+        "value": 10,
+        "label": "GOOBER"
+      },
+      {
+        "value": 11,
+        "label": "TRANSPORT"
+      },
+      {
+        "value": 12,
+        "label": "AREADAMAGE"
+      },
+      {
+        "value": 13,
+        "label": "CAMERA"
+      },
+      {
+        "value": 14,
+        "label": "MAP_OBJECT"
+      },
+      {
+        "value": 15,
+        "label": "MO_TRANSPORT"
+      },
+      {
+        "value": 16,
+        "label": "DUEL_ARBITER"
+      },
+      {
+        "value": 17,
+        "label": "FISHINGNODE"
+      },
+      {
+        "value": 18,
+        "label": "SUMMONING_RITUAL"
+      },
+      {
+        "value": 19,
+        "label": "MAILBOX"
+      },
+      {
+        "value": 20,
+        "label": "DO_NOT_USE"
+      },
+      {
+        "value": 21,
+        "label": "GUARDPOST"
+      },
+      {
+        "value": 22,
+        "label": "SPELLCASTER"
+      },
+      {
+        "value": 23,
+        "label": "MEETINGSTONE"
+      },
+      {
+        "value": 24,
+        "label": "FLAGSTAND"
+      },
+      {
+        "value": 25,
+        "label": "FISHINGHOLE"
+      },
+      {
+        "value": 26,
+        "label": "FLAGDROP"
+      },
+      {
+        "value": 27,
+        "label": "MINI_GAME"
+      },
+      {
+        "value": 28,
+        "label": "DO_NOT_USE_2"
+      },
+      {
+        "value": 29,
+        "label": "CAPTURE_POINT"
+      },
+      {
+        "value": 30,
+        "label": "AURA_GENERATOR"
+      },
+      {
+        "value": 31,
+        "label": "DUNGEON_DIFFICULTY"
+      },
+      {
+        "value": 32,
+        "label": "BARBER_CHAIR"
+      },
+      {
+        "value": 33,
+        "label": "DESTRUCTIBLE_BUILDING"
+      },
+      {
+        "value": 34,
+        "label": "GUILD_BANK"
+      },
+      {
+        "value": 35,
+        "label": "TRAPDOOR"
+      }
+    ]
+  },
+  "hierarchicalEnums": {
+    "itemSubclass": {
+      "parentKey": "itemClass",
+      "options": {
+        "0": [
+          {
+            "value": 0,
+            "label": "Consumable"
+          },
+          {
+            "value": 1,
+            "label": "Potion"
+          },
+          {
+            "value": 2,
+            "label": "Elixir"
+          },
+          {
+            "value": 3,
+            "label": "Flask"
+          },
+          {
+            "value": 4,
+            "label": "Scroll"
+          },
+          {
+            "value": 5,
+            "label": "Food & Drink"
+          },
+          {
+            "value": 6,
+            "label": "Item Enhancement"
+          },
+          {
+            "value": 7,
+            "label": "Bandage"
+          },
+          {
+            "value": 8,
+            "label": "Other"
+          }
+        ],
+        "1": [
+          {
+            "value": 0,
+            "label": "Bag"
+          },
+          {
+            "value": 1,
+            "label": "Soul Bag"
+          },
+          {
+            "value": 2,
+            "label": "Herb Bag"
+          },
+          {
+            "value": 3,
+            "label": "Enchanting Bag"
+          },
+          {
+            "value": 4,
+            "label": "Engineering Bag"
+          },
+          {
+            "value": 5,
+            "label": "Gem Bag"
+          },
+          {
+            "value": 6,
+            "label": "Mining Bag"
+          },
+          {
+            "value": 7,
+            "label": "Leatherworking Bag"
+          },
+          {
+            "value": 8,
+            "label": "Inscription Bag"
+          }
+        ],
+        "2": [
+          {
+            "value": 0,
+            "label": "One-Handed Axes"
+          },
+          {
+            "value": 1,
+            "label": "Two-Handed Axes"
+          },
+          {
+            "value": 2,
+            "label": "Bows"
+          },
+          {
+            "value": 3,
+            "label": "Guns"
+          },
+          {
+            "value": 4,
+            "label": "One-Handed Maces"
+          },
+          {
+            "value": 5,
+            "label": "Two-Handed Maces"
+          },
+          {
+            "value": 6,
+            "label": "Polearms"
+          },
+          {
+            "value": 7,
+            "label": "One-Handed Swords"
+          },
+          {
+            "value": 8,
+            "label": "Two-Handed Swords"
+          },
+          {
+            "value": 9,
+            "label": "Obsolete"
+          },
+          {
+            "value": 10,
+            "label": "Staves"
+          },
+          {
+            "value": 11,
+            "label": "Exotic"
+          },
+          {
+            "value": 12,
+            "label": "Exotic"
+          },
+          {
+            "value": 13,
+            "label": "Fist Weapons"
+          },
+          {
+            "value": 14,
+            "label": "Miscellaneous"
+          },
+          {
+            "value": 15,
+            "label": "Daggers"
+          },
+          {
+            "value": 16,
+            "label": "Thrown"
+          },
+          {
+            "value": 17,
+            "label": "Spears"
+          },
+          {
+            "value": 18,
+            "label": "Crossbows"
+          },
+          {
+            "value": 19,
+            "label": "Wands"
+          },
+          {
+            "value": 20,
+            "label": "Fishing Poles"
+          }
+        ],
+        "3": [
+          {
+            "value": 0,
+            "label": "Red"
+          },
+          {
+            "value": 1,
+            "label": "Blue"
+          },
+          {
+            "value": 2,
+            "label": "Yellow"
+          },
+          {
+            "value": 3,
+            "label": "Purple"
+          },
+          {
+            "value": 4,
+            "label": "Green"
+          },
+          {
+            "value": 5,
+            "label": "Orange"
+          },
+          {
+            "value": 6,
+            "label": "Meta"
+          },
+          {
+            "value": 7,
+            "label": "Simple"
+          },
+          {
+            "value": 8,
+            "label": "Prismatic"
+          }
+        ],
+        "4": [
+          {
+            "value": 0,
+            "label": "Miscellaneous"
+          },
+          {
+            "value": 1,
+            "label": "Cloth"
+          },
+          {
+            "value": 2,
+            "label": "Leather"
+          },
+          {
+            "value": 3,
+            "label": "Mail"
+          },
+          {
+            "value": 4,
+            "label": "Plate"
+          },
+          {
+            "value": 5,
+            "label": "Buckler (OBSOLETE)"
+          },
+          {
+            "value": 6,
+            "label": "Shield"
+          },
+          {
+            "value": 7,
+            "label": "Libram"
+          },
+          {
+            "value": 8,
+            "label": "Idol"
+          },
+          {
+            "value": 9,
+            "label": "Totem"
+          },
+          {
+            "value": 10,
+            "label": "Sigil"
+          }
+        ],
+        "5": [
+          {
+            "value": 0,
+            "label": "Reagent"
+          }
+        ],
+        "6": [
+          {
+            "value": 0,
+            "label": "Wand (OBSOLETE)"
+          },
+          {
+            "value": 1,
+            "label": "Bolt (OBSOLETE)"
+          },
+          {
+            "value": 2,
+            "label": "Arrow"
+          },
+          {
+            "value": 3,
+            "label": "Bullet"
+          },
+          {
+            "value": 4,
+            "label": "Thrown (OBSOLETE)"
+          }
+        ],
+        "7": [
+          {
+            "value": 0,
+            "label": "Trade Goods"
+          },
+          {
+            "value": 1,
+            "label": "Parts"
+          },
+          {
+            "value": 2,
+            "label": "Explosives"
+          },
+          {
+            "value": 3,
+            "label": "Devices"
+          },
+          {
+            "value": 4,
+            "label": "Jewelcrafting"
+          },
+          {
+            "value": 5,
+            "label": "Cloth"
+          },
+          {
+            "value": 6,
+            "label": "Leather"
+          },
+          {
+            "value": 7,
+            "label": "Metal & Stone"
+          },
+          {
+            "value": 8,
+            "label": "Meat"
+          },
+          {
+            "value": 9,
+            "label": "Herb"
+          },
+          {
+            "value": 10,
+            "label": "Elemental"
+          },
+          {
+            "value": 11,
+            "label": "Other"
+          },
+          {
+            "value": 12,
+            "label": "Enchanting"
+          },
+          {
+            "value": 13,
+            "label": "Materials"
+          },
+          {
+            "value": 14,
+            "label": "Armor Enchantment"
+          },
+          {
+            "value": 15,
+            "label": "Weapon Enchantment"
+          }
+        ],
+        "8": [
+          {
+            "value": 0,
+            "label": "Generic (OBSOLETE)"
+          }
+        ],
+        "9": [
+          {
+            "value": 0,
+            "label": "Book"
+          },
+          {
+            "value": 1,
+            "label": "Leatherworking"
+          },
+          {
+            "value": 2,
+            "label": "Tailoring"
+          },
+          {
+            "value": 3,
+            "label": "Engineering"
+          },
+          {
+            "value": 4,
+            "label": "Blacksmithing"
+          },
+          {
+            "value": 5,
+            "label": "Cooking"
+          },
+          {
+            "value": 6,
+            "label": "Alchemy"
+          },
+          {
+            "value": 7,
+            "label": "First Aid"
+          },
+          {
+            "value": 8,
+            "label": "Enchanting"
+          },
+          {
+            "value": 9,
+            "label": "Fishing"
+          },
+          {
+            "value": 10,
+            "label": "Jewelcrafting"
+          },
+          {
+            "value": 11,
+            "label": "Inscription"
+          }
+        ],
+        "10": [
+          {
+            "value": 0,
+            "label": "Money (OBSOLETE)"
+          }
+        ],
+        "11": [
+          {
+            "value": 0,
+            "label": "Quiver (OBSOLETE)"
+          },
+          {
+            "value": 1,
+            "label": "Quiver (OBSOLETE)"
+          },
+          {
+            "value": 2,
+            "label": "Quiver"
+          },
+          {
+            "value": 3,
+            "label": "Ammo Pouch"
+          }
+        ],
+        "12": [
+          {
+            "value": 0,
+            "label": "Quest"
+          }
+        ],
+        "13": [
+          {
+            "value": 0,
+            "label": "Key"
+          },
+          {
+            "value": 1,
+            "label": "Lockpick"
+          }
+        ],
+        "14": [
+          {
+            "value": 0,
+            "label": "Permanent"
+          }
+        ],
+        "15": [
+          {
+            "value": 0,
+            "label": "Junk"
+          },
+          {
+            "value": 1,
+            "label": "Reagent"
+          },
+          {
+            "value": 2,
+            "label": "Pet"
+          },
+          {
+            "value": 3,
+            "label": "Holiday"
+          },
+          {
+            "value": 4,
+            "label": "Other"
+          },
+          {
+            "value": 5,
+            "label": "Mount"
+          }
+        ],
+        "16": [
+          {
+            "value": 1,
+            "label": "Warrior"
+          },
+          {
+            "value": 2,
+            "label": "Paladin"
+          },
+          {
+            "value": 3,
+            "label": "Hunter"
+          },
+          {
+            "value": 4,
+            "label": "Rogue"
+          },
+          {
+            "value": 5,
+            "label": "Priest"
+          },
+          {
+            "value": 6,
+            "label": "Death Knight"
+          },
+          {
+            "value": 7,
+            "label": "Shaman"
+          },
+          {
+            "value": 8,
+            "label": "Mage"
+          },
+          {
+            "value": 9,
+            "label": "Warlock"
+          },
+          {
+            "value": 11,
+            "label": "Druid"
+          }
+        ]
+      }
+    }
+  },
+  "bitmasks": {
+    "allowableClass": {
+      "flags": [
+        {
+          "bit": 0,
+          "name": "WARRIOR",
+          "label": "Warrior"
+        },
+        {
+          "bit": 1,
+          "name": "PALADIN",
+          "label": "Paladin"
+        },
+        {
+          "bit": 2,
+          "name": "HUNTER",
+          "label": "Hunter"
+        },
+        {
+          "bit": 3,
+          "name": "ROGUE",
+          "label": "Rogue"
+        },
+        {
+          "bit": 4,
+          "name": "PRIEST",
+          "label": "Priest"
+        },
+        {
+          "bit": 5,
+          "name": "DEATH_KNIGHT",
+          "label": "Death Knight"
+        },
+        {
+          "bit": 6,
+          "name": "SHAMAN",
+          "label": "Shaman"
+        },
+        {
+          "bit": 7,
+          "name": "MAGE",
+          "label": "Mage"
+        },
+        {
+          "bit": 8,
+          "name": "WARLOCK",
+          "label": "Warlock"
+        },
+        {
+          "bit": 10,
+          "name": "DRUID",
+          "label": "Druid"
+        }
+      ],
+      "presets": [
+        {
+          "id": "all",
+          "label": "All Classes",
+          "mask": 1535
+        }
+      ],
+      "neutralValue": -1
+    },
+    "allowableRace": {
+      "flags": [
+        {
+          "bit": 0,
+          "name": "HUMAN",
+          "label": "Human"
+        },
+        {
+          "bit": 1,
+          "name": "ORC",
+          "label": "Orc"
+        },
+        {
+          "bit": 2,
+          "name": "DWARF",
+          "label": "Dwarf"
+        },
+        {
+          "bit": 3,
+          "name": "NIGHT_ELF",
+          "label": "Night Elf"
+        },
+        {
+          "bit": 4,
+          "name": "UNDEAD",
+          "label": "Undead"
+        },
+        {
+          "bit": 5,
+          "name": "TAUREN",
+          "label": "Tauren"
+        },
+        {
+          "bit": 6,
+          "name": "GNOME",
+          "label": "Gnome"
+        },
+        {
+          "bit": 7,
+          "name": "TROLL",
+          "label": "Troll"
+        },
+        {
+          "bit": 9,
+          "name": "BLOOD_ELF",
+          "label": "Blood Elf"
+        },
+        {
+          "bit": 10,
+          "name": "DRAENEI",
+          "label": "Draenei"
+        }
+      ],
+      "presets": [
+        {
+          "id": "alliance",
+          "label": "Alliance",
+          "mask": 1101
+        },
+        {
+          "id": "horde",
+          "label": "Horde",
+          "mask": 690
+        },
+        {
+          "id": "all",
+          "label": "All Races",
+          "mask": 1791
+        }
+      ],
+      "neutralValue": -1
+    },
+    "creatureNpcFlags": {
+      "flags": [
+        {
+          "bit": 0,
+          "name": "GOSSIP",
+          "label": "Gossip"
+        },
+        {
+          "bit": 1,
+          "name": "QUESTGIVER",
+          "label": "Quest Giver"
+        },
+        {
+          "bit": 4,
+          "name": "TRAINER",
+          "label": "Trainer"
+        },
+        {
+          "bit": 5,
+          "name": "TRAINER_CLASS",
+          "label": "Class Trainer"
+        },
+        {
+          "bit": 6,
+          "name": "TRAINER_PROFESSION",
+          "label": "Profession Trainer"
+        },
+        {
+          "bit": 7,
+          "name": "VENDOR",
+          "label": "Vendor"
+        },
+        {
+          "bit": 8,
+          "name": "VENDOR_AMMO",
+          "label": "Ammo Vendor"
+        },
+        {
+          "bit": 9,
+          "name": "VENDOR_FOOD",
+          "label": "Food Vendor"
+        },
+        {
+          "bit": 10,
+          "name": "VENDOR_POISON",
+          "label": "Poison Vendor"
+        },
+        {
+          "bit": 11,
+          "name": "VENDOR_REAGENT",
+          "label": "Reagent Vendor"
+        },
+        {
+          "bit": 12,
+          "name": "REPAIR",
+          "label": "Repair"
+        },
+        {
+          "bit": 13,
+          "name": "FLIGHTMASTER",
+          "label": "Flight Master"
+        },
+        {
+          "bit": 14,
+          "name": "SPIRITHEALER",
+          "label": "Spirit Healer"
+        },
+        {
+          "bit": 15,
+          "name": "SPIRITGUIDE",
+          "label": "Spirit Guide"
+        },
+        {
+          "bit": 16,
+          "name": "INNKEEPER",
+          "label": "Innkeeper"
+        },
+        {
+          "bit": 17,
+          "name": "BANKER",
+          "label": "Banker"
+        },
+        {
+          "bit": 18,
+          "name": "PETITIONER",
+          "label": "Petitioner"
+        },
+        {
+          "bit": 19,
+          "name": "TABARDDESIGNER",
+          "label": "Tabard Designer"
+        },
+        {
+          "bit": 20,
+          "name": "BATTLEMASTER",
+          "label": "Battlemaster"
+        },
+        {
+          "bit": 21,
+          "name": "AUCTIONEER",
+          "label": "Auctioneer"
+        },
+        {
+          "bit": 22,
+          "name": "STABLEMASTER",
+          "label": "Stable Master"
+        },
+        {
+          "bit": 23,
+          "name": "GUILD_BANKER",
+          "label": "Guild Banker"
+        },
+        {
+          "bit": 24,
+          "name": "SPELLCLICK",
+          "label": "Spellclick"
+        },
+        {
+          "bit": 25,
+          "name": "PLAYER_VEHICLE",
+          "label": "Player Vehicle"
+        },
+        {
+          "bit": 26,
+          "name": "MAILBOX",
+          "label": "Mailbox"
+        }
+      ]
+    },
+    "creatureUnitFlags": {
+      "flags": [
+        {
+          "bit": 0,
+          "name": "SERVER_CONTROLLED",
+          "label": "Server Controlled"
+        },
+        {
+          "bit": 1,
+          "name": "NON_ATTACKABLE",
+          "label": "Non Attackable"
+        },
+        {
+          "bit": 2,
+          "name": "DISABLE_MOVE",
+          "label": "Disable Move"
+        },
+        {
+          "bit": 3,
+          "name": "PLAYER_CONTROLLED",
+          "label": "Player Controlled"
+        },
+        {
+          "bit": 4,
+          "name": "RENAME",
+          "label": "Rename"
+        },
+        {
+          "bit": 5,
+          "name": "PREPARATION",
+          "label": "Preparation"
+        },
+        {
+          "bit": 6,
+          "name": "UNK_6",
+          "label": "Unknown 6"
+        },
+        {
+          "bit": 7,
+          "name": "NOT_ATTACKABLE_1",
+          "label": "Not Attackable 1"
+        },
+        {
+          "bit": 8,
+          "name": "IMMUNE_TO_PC",
+          "label": "Immune to PC"
+        },
+        {
+          "bit": 9,
+          "name": "IMMUNE_TO_NPC",
+          "label": "Immune to NPC"
+        },
+        {
+          "bit": 10,
+          "name": "LOOTING",
+          "label": "Looting"
+        },
+        {
+          "bit": 11,
+          "name": "PET_IN_COMBAT",
+          "label": "Pet in Combat"
+        },
+        {
+          "bit": 12,
+          "name": "PVP",
+          "label": "PvP"
+        },
+        {
+          "bit": 13,
+          "name": "SILENCED",
+          "label": "Silenced"
+        },
+        {
+          "bit": 14,
+          "name": "CANNOT_SWIM",
+          "label": "Cannot Swim"
+        },
+        {
+          "bit": 15,
+          "name": "SWIMMING",
+          "label": "Swimming"
+        },
+        {
+          "bit": 16,
+          "name": "NON_ATTACKABLE_2",
+          "label": "Non Attackable 2"
+        },
+        {
+          "bit": 17,
+          "name": "PACIFIED",
+          "label": "Pacified"
+        },
+        {
+          "bit": 18,
+          "name": "STUNNED",
+          "label": "Stunned"
+        },
+        {
+          "bit": 19,
+          "name": "IN_COMBAT",
+          "label": "In Combat"
+        },
+        {
+          "bit": 20,
+          "name": "TAXI_FLIGHT",
+          "label": "Taxi Flight"
+        },
+        {
+          "bit": 21,
+          "name": "DISARMED",
+          "label": "Disarmed"
+        },
+        {
+          "bit": 22,
+          "name": "CONFUSED",
+          "label": "Confused"
+        },
+        {
+          "bit": 23,
+          "name": "FLEEING",
+          "label": "Fleeing"
+        },
+        {
+          "bit": 24,
+          "name": "POSSESSED",
+          "label": "Possessed"
+        },
+        {
+          "bit": 25,
+          "name": "NOT_SELECTABLE",
+          "label": "Not Selectable"
+        },
+        {
+          "bit": 26,
+          "name": "SKINNABLE",
+          "label": "Skinnable"
+        },
+        {
+          "bit": 27,
+          "name": "MOUNT",
+          "label": "Mount"
+        },
+        {
+          "bit": 28,
+          "name": "UNK_28",
+          "label": "Unknown 28"
+        },
+        {
+          "bit": 29,
+          "name": "PREVENT_EMOTES",
+          "label": "Prevent Emotes"
+        },
+        {
+          "bit": 30,
+          "name": "SHEATHE",
+          "label": "Sheathe"
+        },
+        {
+          "bit": 31,
+          "name": "IMMUNE",
+          "label": "Immune"
+        }
+      ]
+    },
+    "creatureUnitFlags2": {
+      "flags": [
+        {
+          "bit": 0,
+          "name": "FEIGN_DEATH",
+          "label": "Feign Death"
+        },
+        {
+          "bit": 1,
+          "name": "HIDE_BODY",
+          "label": "Hide Body"
+        },
+        {
+          "bit": 2,
+          "name": "IGNORE_REPUTATION",
+          "label": "Ignore Reputation"
+        },
+        {
+          "bit": 3,
+          "name": "COMPREHEND_LANG",
+          "label": "Comprehend Language"
+        },
+        {
+          "bit": 4,
+          "name": "MIRROR_IMAGE",
+          "label": "Mirror Image"
+        },
+        {
+          "bit": 5,
+          "name": "DO_NOT_FADE_IN",
+          "label": "Do Not Fade In"
+        },
+        {
+          "bit": 6,
+          "name": "FORCE_MOVEMENT",
+          "label": "Force Movement"
+        },
+        {
+          "bit": 7,
+          "name": "DISARM_OFFHAND",
+          "label": "Disarm Offhand"
+        },
+        {
+          "bit": 8,
+          "name": "DISABLE_PRED_STATS",
+          "label": "Disable Pred Stats"
+        },
+        {
+          "bit": 10,
+          "name": "DISARM_RANGED",
+          "label": "Disarm Ranged"
+        },
+        {
+          "bit": 11,
+          "name": "REGENERATE_POWER",
+          "label": "Regenerate Power"
+        },
+        {
+          "bit": 12,
+          "name": "RESTRICT_PARTY_INTERACTION",
+          "label": "Restrict Party Interaction"
+        },
+        {
+          "bit": 13,
+          "name": "PREVENT_SPELL_CLICK",
+          "label": "Prevent Spell Click"
+        },
+        {
+          "bit": 14,
+          "name": "ALLOW_ENEMY_INTERACT",
+          "label": "Allow Enemy Interact"
+        },
+        {
+          "bit": 15,
+          "name": "CANNOT_TURN",
+          "label": "Cannot Turn"
+        },
+        {
+          "bit": 16,
+          "name": "UNK2",
+          "label": "Unknown 2"
+        },
+        {
+          "bit": 17,
+          "name": "PLAY_DEATH_ANIM",
+          "label": "Play Death Anim"
+        },
+        {
+          "bit": 18,
+          "name": "ALLOW_CHEAT_SPELLS",
+          "label": "Allow Cheat Spells"
+        }
+      ]
+    },
+    "creatureDynamicFlags": {
+      "flags": [
+        {
+          "bit": 0,
+          "name": "LOOTABLE",
+          "label": "Lootable"
+        },
+        {
+          "bit": 1,
+          "name": "TRACK_UNIT",
+          "label": "Track Unit"
+        },
+        {
+          "bit": 2,
+          "name": "TAPPED",
+          "label": "Tapped"
+        },
+        {
+          "bit": 3,
+          "name": "TAPPED_BY_PLAYER",
+          "label": "Tapped by Player"
+        },
+        {
+          "bit": 4,
+          "name": "SPECIALINFO",
+          "label": "Special Info"
+        },
+        {
+          "bit": 5,
+          "name": "DEAD",
+          "label": "Dead"
+        },
+        {
+          "bit": 6,
+          "name": "REFER_A_FRIEND",
+          "label": "Refer a Friend"
+        },
+        {
+          "bit": 7,
+          "name": "TAPPED_BY_ALL_THREAT_LIST",
+          "label": "Tapped by All Threat List"
+        }
+      ]
+    },
+    "creatureTypeFlags": {
+      "flags": [
+        {
+          "bit": 0,
+          "name": "TAMEABLE",
+          "label": "Tameable"
+        },
+        {
+          "bit": 1,
+          "name": "GHOST_VISIBLE",
+          "label": "Ghost Visible"
+        },
+        {
+          "bit": 2,
+          "name": "BOSS_MOB",
+          "label": "Boss Mob"
+        },
+        {
+          "bit": 3,
+          "name": "DO_NOT_PLAY_WOUND_PARRY_ANIMATION",
+          "label": "No Wound/Parry Anim"
+        },
+        {
+          "bit": 4,
+          "name": "HIDE_FACTION_TOOLTIP",
+          "label": "Hide Faction Tooltip"
+        },
+        {
+          "bit": 5,
+          "name": "MORE_AUDIBLE",
+          "label": "More Audible"
+        },
+        {
+          "bit": 6,
+          "name": "SPELL_ATTACKABLE",
+          "label": "Spell Attackable"
+        },
+        {
+          "bit": 7,
+          "name": "CAN_INTERACT_WHILE_DEAD",
+          "label": "Interact While Dead"
+        },
+        {
+          "bit": 8,
+          "name": "HERB_LOOT",
+          "label": "Herb Loot"
+        },
+        {
+          "bit": 9,
+          "name": "MINING_LOOT",
+          "label": "Mining Loot"
+        },
+        {
+          "bit": 10,
+          "name": "DONT_LOG_DEATH",
+          "label": "Dont Log Death"
+        },
+        {
+          "bit": 11,
+          "name": "MOUNTED_COMBAT",
+          "label": "Mounted Combat"
+        },
+        {
+          "bit": 12,
+          "name": "CAN_ASSIST",
+          "label": "Can Assist"
+        },
+        {
+          "bit": 13,
+          "name": "NO_PET_BAR",
+          "label": "No Pet Bar"
+        },
+        {
+          "bit": 14,
+          "name": "MASK_UID",
+          "label": "Mask UID"
+        },
+        {
+          "bit": 15,
+          "name": "ENGINEERING_LOOT",
+          "label": "Engineering Loot"
+        },
+        {
+          "bit": 16,
+          "name": "EXOTIC_PET",
+          "label": "Exotic Pet"
+        },
+        {
+          "bit": 17,
+          "name": "USE_DEFAULT_COLLISION_BOX",
+          "label": "Use Default Collision Box"
+        },
+        {
+          "bit": 18,
+          "name": "ALLOW_INTERACTION_WHILE_IN_COMBAT",
+          "label": "Interact While in Combat"
+        },
+        {
+          "bit": 19,
+          "name": "CAN_COLLIDE_WITH_MISSILES",
+          "label": "Collide with Missiles"
+        },
+        {
+          "bit": 20,
+          "name": "HIDE_NAME_PLATE",
+          "label": "Hide Name Plate"
+        },
+        {
+          "bit": 21,
+          "name": "DO_NOT_PLAY_MOUNTED_ANIMATIONS",
+          "label": "No Mounted Anims"
+        },
+        {
+          "bit": 22,
+          "name": "IS_LINK_ALL",
+          "label": "Is Link All"
+        },
+        {
+          "bit": 23,
+          "name": "INTERACT_ONLY_WITH_CREATOR",
+          "label": "Interact Only With Creator"
+        },
+        {
+          "bit": 24,
+          "name": "DO_NOT_PLAY_UNIT_EVENT_SOUNDS",
+          "label": "No Unit Event Sounds"
+        },
+        {
+          "bit": 25,
+          "name": "HAS_NO_SHADOW_BLOB",
+          "label": "No Shadow Blob"
+        },
+        {
+          "bit": 26,
+          "name": "TREAT_AS_RAID_UNIT",
+          "label": "Treat as Raid Unit"
+        },
+        {
+          "bit": 27,
+          "name": "FORCE_GOSSIP",
+          "label": "Force Gossip"
+        },
+        {
+          "bit": 28,
+          "name": "DO_NOT_SHEATHE",
+          "label": "Do Not Sheathe"
+        },
+        {
+          "bit": 29,
+          "name": "DO_NOT_TARGET_ON_INTERACTION",
+          "label": "Do Not Target on Interact"
+        },
+        {
+          "bit": 30,
+          "name": "DO_NOT_RENDER_OBJECT_NAME",
+          "label": "Do Not Render Object Name"
+        },
+        {
+          "bit": 31,
+          "name": "UNIT_IS_QUEST_BOSS",
+          "label": "Quest Boss"
+        }
+      ]
+    },
+    "creatureFlagsExtra": {
+      "flags": [
+        {
+          "bit": 0,
+          "name": "INSTANCE_BIND",
+          "label": "Instance Bind"
+        },
+        {
+          "bit": 1,
+          "name": "CIVILIAN",
+          "label": "Civilian"
+        },
+        {
+          "bit": 2,
+          "name": "NO_PARRY",
+          "label": "No Parry"
+        },
+        {
+          "bit": 3,
+          "name": "NO_PARRY_HASTEN",
+          "label": "No Parry Hasten"
+        },
+        {
+          "bit": 4,
+          "name": "NO_BLOCK",
+          "label": "No Block"
+        },
+        {
+          "bit": 5,
+          "name": "NO_CRUSHING_BLOWS",
+          "label": "No Crushing Blows"
+        },
+        {
+          "bit": 6,
+          "name": "NO_XP",
+          "label": "No XP"
+        },
+        {
+          "bit": 7,
+          "name": "TRIGGER",
+          "label": "Trigger"
+        },
+        {
+          "bit": 8,
+          "name": "NO_TAUNT",
+          "label": "No Taunt"
+        },
+        {
+          "bit": 9,
+          "name": "NO_MOVE_FLAGS_UPDATE",
+          "label": "No Move Flags Update"
+        },
+        {
+          "bit": 10,
+          "name": "GHOST_VISIBILITY",
+          "label": "Ghost Visibility"
+        },
+        {
+          "bit": 11,
+          "name": "USE_OFFHAND_ATTACK",
+          "label": "Use Offhand Attack"
+        },
+        {
+          "bit": 12,
+          "name": "NO_SELL_VENDOR",
+          "label": "No Sell Vendor"
+        },
+        {
+          "bit": 13,
+          "name": "CANNOT_ENTER_COMBAT",
+          "label": "Cannot Enter Combat"
+        },
+        {
+          "bit": 14,
+          "name": "WORLDEVENT",
+          "label": "Worldevent"
+        },
+        {
+          "bit": 15,
+          "name": "GUARD",
+          "label": "Guard"
+        },
+        {
+          "bit": 16,
+          "name": "IGNORE_FEIGN_DEATH",
+          "label": "Ignore Feign Death"
+        },
+        {
+          "bit": 17,
+          "name": "NO_CRIT",
+          "label": "No Crit"
+        },
+        {
+          "bit": 18,
+          "name": "NO_SKILL_GAINS",
+          "label": "No Skill Gains"
+        },
+        {
+          "bit": 19,
+          "name": "OBEYS_TAUNT_DIMINISHING_RETURNS",
+          "label": "Obeys Taunt DR"
+        },
+        {
+          "bit": 20,
+          "name": "ALL_DIMINISH",
+          "label": "All Diminish"
+        },
+        {
+          "bit": 21,
+          "name": "NO_PLAYER_DAMAGE_REQ",
+          "label": "No Player Damage Req"
+        },
+        {
+          "bit": 22,
+          "name": "AVOID_AOE",
+          "label": "Avoid AoE"
+        },
+        {
+          "bit": 23,
+          "name": "NO_DODGE",
+          "label": "No Dodge"
+        },
+        {
+          "bit": 28,
+          "name": "DUNGEON_BOSS",
+          "label": "Dungeon Boss"
+        },
+        {
+          "bit": 29,
+          "name": "IGNORE_PATHFINDING",
+          "label": "Ignore Pathfinding"
+        },
+        {
+          "bit": 30,
+          "name": "IMMUNITY_KNOCKBACK",
+          "label": "Immunity Knockback"
+        }
+      ]
+    },
+    "creatureMechanicImmuneMask": {
+      "flags": [
+        {
+          "bit": 0,
+          "name": "CHARM",
+          "label": "Charm"
+        },
+        {
+          "bit": 1,
+          "name": "DISORIENTED",
+          "label": "Disoriented"
+        },
+        {
+          "bit": 2,
+          "name": "DISARM",
+          "label": "Disarm"
+        },
+        {
+          "bit": 3,
+          "name": "DISTRACT",
+          "label": "Distract"
+        },
+        {
+          "bit": 4,
+          "name": "FEAR",
+          "label": "Fear"
+        },
+        {
+          "bit": 5,
+          "name": "GRIP",
+          "label": "Grip"
+        },
+        {
+          "bit": 6,
+          "name": "ROOT",
+          "label": "Root"
+        },
+        {
+          "bit": 7,
+          "name": "SLOW_ATTACK",
+          "label": "Slow Attack"
+        },
+        {
+          "bit": 8,
+          "name": "SILENCE",
+          "label": "Silence"
+        },
+        {
+          "bit": 9,
+          "name": "SLEEP",
+          "label": "Sleep"
+        },
+        {
+          "bit": 10,
+          "name": "SNARE",
+          "label": "Snare"
+        },
+        {
+          "bit": 11,
+          "name": "STUN",
+          "label": "Stun"
+        },
+        {
+          "bit": 12,
+          "name": "FREEZE",
+          "label": "Freeze"
+        },
+        {
+          "bit": 13,
+          "name": "KNOCKOUT",
+          "label": "Knockout"
+        },
+        {
+          "bit": 14,
+          "name": "BLEED",
+          "label": "Bleed"
+        },
+        {
+          "bit": 15,
+          "name": "BANDAGE",
+          "label": "Bandage"
+        },
+        {
+          "bit": 16,
+          "name": "POLYMORPH",
+          "label": "Polymorph"
+        },
+        {
+          "bit": 17,
+          "name": "BANISH",
+          "label": "Banish"
+        },
+        {
+          "bit": 18,
+          "name": "SHIELD",
+          "label": "Shield"
+        },
+        {
+          "bit": 19,
+          "name": "SHACKLE",
+          "label": "Shackle"
+        },
+        {
+          "bit": 20,
+          "name": "MOUNT",
+          "label": "Mount"
+        },
+        {
+          "bit": 21,
+          "name": "INFECTED",
+          "label": "Infected"
+        },
+        {
+          "bit": 22,
+          "name": "TURN",
+          "label": "Turn"
+        },
+        {
+          "bit": 23,
+          "name": "HORROR",
+          "label": "Horror"
+        },
+        {
+          "bit": 24,
+          "name": "INVULNERABILITY",
+          "label": "Invulnerability"
+        },
+        {
+          "bit": 25,
+          "name": "INTERRUPT",
+          "label": "Interrupt"
+        },
+        {
+          "bit": 26,
+          "name": "DAZE",
+          "label": "Daze"
+        },
+        {
+          "bit": 27,
+          "name": "DISCOVERY",
+          "label": "Discovery"
+        },
+        {
+          "bit": 28,
+          "name": "IMMUNE_SHIELD",
+          "label": "Immune Shield"
+        },
+        {
+          "bit": 29,
+          "name": "SAPPED",
+          "label": "Sapped"
+        },
+        {
+          "bit": 30,
+          "name": "ENRAGED",
+          "label": "Enraged"
+        }
+      ]
+    },
+    "creatureInhabitType": {
+      "flags": [
+        {
+          "bit": 0,
+          "name": "GROUND",
+          "label": "Ground"
+        },
+        {
+          "bit": 1,
+          "name": "WATER",
+          "label": "Water"
+        },
+        {
+          "bit": 2,
+          "name": "AIR",
+          "label": "Air"
+        },
+        {
+          "bit": 3,
+          "name": "ANYWHERE",
+          "label": "Rooted / Anywhere"
+        }
+      ]
+    },
+    "itemFlags": {
+      "flags": [
+        {
+          "bit": 0,
+          "name": "NO_PICKUP",
+          "label": "No Pickup"
+        },
+        {
+          "bit": 1,
+          "name": "CONJURED",
+          "label": "Conjured"
+        },
+        {
+          "bit": 2,
+          "name": "HAS_LOOT",
+          "label": "Has Loot (Openable)"
+        },
+        {
+          "bit": 3,
+          "name": "HEROIC_TOOLTIP",
+          "label": "Heroic Tooltip"
+        },
+        {
+          "bit": 4,
+          "name": "DEPRECATED",
+          "label": "Deprecated"
+        },
+        {
+          "bit": 5,
+          "name": "NO_USER_DESTROY",
+          "label": "No User Destroy"
+        },
+        {
+          "bit": 6,
+          "name": "PLAYERCAST",
+          "label": "Player Cast"
+        },
+        {
+          "bit": 7,
+          "name": "NO_EQUIP_COOLDOWN",
+          "label": "No Equip Cooldown"
+        },
+        {
+          "bit": 8,
+          "name": "MULTI_LOOT_QUEST",
+          "label": "Multi Loot Quest"
+        },
+        {
+          "bit": 9,
+          "name": "IS_WRAPPER",
+          "label": "Is Wrapper"
+        },
+        {
+          "bit": 10,
+          "name": "USES_RESOURCES",
+          "label": "Uses Resources"
+        },
+        {
+          "bit": 11,
+          "name": "MULTI_DROP",
+          "label": "Party Loot"
+        },
+        {
+          "bit": 12,
+          "name": "ITEM_PURCHASE_RECORD",
+          "label": "Refundable"
+        },
+        {
+          "bit": 13,
+          "name": "PETITION",
+          "label": "Charter / Petition"
+        },
+        {
+          "bit": 14,
+          "name": "HAS_TEXT",
+          "label": "Has Text"
+        },
+        {
+          "bit": 15,
+          "name": "NO_DISENCHANT",
+          "label": "No Disenchant"
+        },
+        {
+          "bit": 16,
+          "name": "REAL_DURATION",
+          "label": "Real Duration"
+        },
+        {
+          "bit": 17,
+          "name": "NO_CREATOR",
+          "label": "No Creator"
+        },
+        {
+          "bit": 18,
+          "name": "IS_PROSPECTABLE",
+          "label": "Prospectable"
+        },
+        {
+          "bit": 19,
+          "name": "UNIQUE_EQUIPPABLE",
+          "label": "Unique-Equipped"
+        },
+        {
+          "bit": 20,
+          "name": "IGNORE_FOR_AURAS",
+          "label": "Ignore For Auras"
+        },
+        {
+          "bit": 21,
+          "name": "IGNORE_DEFAULT_ARENA_RESTRICTIONS",
+          "label": "Usable in Arena"
+        },
+        {
+          "bit": 22,
+          "name": "NO_DURABILITY_LOSS",
+          "label": "No Durability Loss"
+        },
+        {
+          "bit": 23,
+          "name": "USE_WHEN_SHAPESHIFTED",
+          "label": "Use When Shapeshifted"
+        },
+        {
+          "bit": 24,
+          "name": "HAS_QUEST_GLOW",
+          "label": "Has Quest Glow"
+        },
+        {
+          "bit": 25,
+          "name": "HIDE_UNUSABLE_RECIPE",
+          "label": "Hide Unusable Recipe"
+        },
+        {
+          "bit": 26,
+          "name": "NOT_USEABLE_IN_ARENA",
+          "label": "Not Usable in Arena"
+        },
+        {
+          "bit": 27,
+          "name": "IS_BOUND_TO_ACCOUNT",
+          "label": "Bind to Account"
+        },
+        {
+          "bit": 28,
+          "name": "NO_REAGENT_COST",
+          "label": "No Reagent Cost"
+        },
+        {
+          "bit": 29,
+          "name": "IS_MILLABLE",
+          "label": "Millable"
+        },
+        {
+          "bit": 30,
+          "name": "REPORT_TO_GUILD_CHAT",
+          "label": "Report to Guild Chat"
+        },
+        {
+          "bit": 31,
+          "name": "NO_PROGRESSIVE_LOOT",
+          "label": "No Progressive Loot"
+        }
+      ]
+    },
+    "itemFlagsExtra": {
+      "flags": [
+        {
+          "bit": 0,
+          "name": "HORDE_ONLY",
+          "label": "Horde Only"
+        },
+        {
+          "bit": 1,
+          "name": "ALLIANCE_ONLY",
+          "label": "Alliance Only"
+        },
+        {
+          "bit": 2,
+          "name": "EXT_COST_REQUIRES_GOLD",
+          "label": "Extended Cost Requires Gold"
+        },
+        {
+          "bit": 3,
+          "name": "CLASSIFY_AS_CASTER",
+          "label": "Classify as Caster"
+        },
+        {
+          "bit": 4,
+          "name": "CLASSIFY_AS_PHYSICAL",
+          "label": "Classify as Physical"
+        },
+        {
+          "bit": 5,
+          "name": "EVERYONE_CAN_ROLL_NEED",
+          "label": "Everyone Can Roll Need"
+        },
+        {
+          "bit": 6,
+          "name": "NO_TRADE_BIND_ON_ACQUIRE",
+          "label": "No Trade Bind on Acquire"
+        },
+        {
+          "bit": 7,
+          "name": "CAN_TRADE_BIND_ON_ACQUIRE",
+          "label": "Can Trade Bind on Acquire"
+        },
+        {
+          "bit": 8,
+          "name": "NEED_ROLL_DISABLED",
+          "label": "Need Roll Disabled"
+        },
+        {
+          "bit": 9,
+          "name": "CASTER_WEAPON",
+          "label": "Caster Weapon"
+        },
+        {
+          "bit": 10,
+          "name": "DELETE_ON_LOGIN",
+          "label": "Delete on Login"
+        },
+        {
+          "bit": 11,
+          "name": "INTERNAL_ITEM",
+          "label": "Internal Item"
+        },
+        {
+          "bit": 12,
+          "name": "NO_VENDOR_VALUE",
+          "label": "No Vendor Value"
+        },
+        {
+          "bit": 13,
+          "name": "SHOW_BEFORE_DISCOVERED",
+          "label": "Show Before Discovered"
+        },
+        {
+          "bit": 14,
+          "name": "HAS_NORMAL_PRICE",
+          "label": "Has Normal Price"
+        },
+        {
+          "bit": 15,
+          "name": "IGNORE_DEFAULT_RATED_BG_RESTRICTIONS",
+          "label": "Ignore Rated BG Restrictions"
+        },
+        {
+          "bit": 16,
+          "name": "NOT_USABLE_IN_RATED_BG",
+          "label": "Not Usable in Rated BG"
+        },
+        {
+          "bit": 17,
+          "name": "BNET_ACCOUNT_BOUND",
+          "label": "Battle.net Account Bound"
+        },
+        {
+          "bit": 18,
+          "name": "CONFIRM_BEFORE_USE",
+          "label": "Confirm Before Use"
+        },
+        {
+          "bit": 19,
+          "name": "REEVALUATE_BONDING_ON_TRANSFORM",
+          "label": "Reevaluate Bonding on Transform"
+        },
+        {
+          "bit": 20,
+          "name": "NO_TRANSFORM_ON_CHARGE_DEPLETION",
+          "label": "No Transform on Charge Depletion"
+        },
+        {
+          "bit": 21,
+          "name": "CANNOT_BE_TRANSMOG",
+          "label": "Cannot Be Transmogrified"
+        },
+        {
+          "bit": 22,
+          "name": "CANNOT_TRANSMOG",
+          "label": "Cannot Transmogrify"
+        },
+        {
+          "bit": 23,
+          "name": "CAN_TRANSMOG",
+          "label": "Can Transmogrify"
+        },
+        {
+          "bit": 24,
+          "name": "NO_DURABILITY",
+          "label": "No Durability"
+        },
+        {
+          "bit": 25,
+          "name": "ROLE_TANK",
+          "label": "Role: Tank"
+        },
+        {
+          "bit": 26,
+          "name": "ROLE_HEALER",
+          "label": "Role: Healer"
+        },
+        {
+          "bit": 27,
+          "name": "ROLE_DAMAGE",
+          "label": "Role: Damage"
+        },
+        {
+          "bit": 28,
+          "name": "CAN_DROP_IN_CHALLENGE_MODE",
+          "label": "Can Drop in Challenge Mode"
+        },
+        {
+          "bit": 29,
+          "name": "NEVER_STACK_IN_LOOT_UI",
+          "label": "Never Stack in Loot UI"
+        },
+        {
+          "bit": 30,
+          "name": "DISENCHANT_TO_LOOT_TABLE",
+          "label": "Disenchant to Loot Table"
+        },
+        {
+          "bit": 31,
+          "name": "USED_IN_A_TRADESKILL",
+          "label": "Used in a Tradeskill"
+        }
+      ]
+    },
+    "itemFlagsCustom": {
+      "flags": [
+        {
+          "bit": 0,
+          "name": "DURATION_REAL_TIME",
+          "label": "Duration Real Time"
+        },
+        {
+          "bit": 1,
+          "name": "IGNORE_QUEST_STATUS",
+          "label": "Ignore Quest Status"
+        },
+        {
+          "bit": 2,
+          "name": "FOLLOW_LOOT_RULES",
+          "label": "Follow Loot Rules"
+        }
+      ]
+    },
+    "itemBagFamily": {
+      "flags": [
+        {
+          "bit": 0,
+          "name": "ARROWS",
+          "label": "Arrows"
+        },
+        {
+          "bit": 1,
+          "name": "BULLETS",
+          "label": "Bullets"
+        },
+        {
+          "bit": 2,
+          "name": "SOUL_SHARDS",
+          "label": "Soul Shards"
+        },
+        {
+          "bit": 3,
+          "name": "LEATHERWORKING_SUPPLIES",
+          "label": "Leatherworking Supplies"
+        },
+        {
+          "bit": 4,
+          "name": "INSCRIPTION_SUPPLIES",
+          "label": "Inscription Supplies"
+        },
+        {
+          "bit": 5,
+          "name": "HERBS",
+          "label": "Herbs"
+        },
+        {
+          "bit": 6,
+          "name": "ENCHANTING_SUPPLIES",
+          "label": "Enchanting Supplies"
+        },
+        {
+          "bit": 7,
+          "name": "ENGINEERING_SUPPLIES",
+          "label": "Engineering Supplies"
+        },
+        {
+          "bit": 8,
+          "name": "KEYS",
+          "label": "Keys"
+        },
+        {
+          "bit": 9,
+          "name": "GEMS",
+          "label": "Gems"
+        },
+        {
+          "bit": 10,
+          "name": "MINING_SUPPLIES",
+          "label": "Mining Supplies"
+        },
+        {
+          "bit": 11,
+          "name": "SOULBOUND_EQUIPMENT",
+          "label": "Soulbound Equipment"
+        },
+        {
+          "bit": 12,
+          "name": "VANITY_PETS",
+          "label": "Vanity Pets"
+        },
+        {
+          "bit": 13,
+          "name": "CURRENCY_TOKENS",
+          "label": "Currency Tokens"
+        },
+        {
+          "bit": 14,
+          "name": "QUEST_ITEMS",
+          "label": "Quest Items"
+        }
+      ]
+    },
+    "questFlags": {
+      "flags": [
+        {
+          "bit": 0,
+          "name": "STAY_ALIVE",
+          "label": "Stay Alive"
+        },
+        {
+          "bit": 1,
+          "name": "PARTY_ACCEPT",
+          "label": "Party Accept"
+        },
+        {
+          "bit": 2,
+          "name": "EXPLORATION",
+          "label": "Exploration"
+        },
+        {
+          "bit": 3,
+          "name": "SHARABLE",
+          "label": "Sharable"
+        },
+        {
+          "bit": 4,
+          "name": "HAS_CONDITION",
+          "label": "Has Condition"
+        },
+        {
+          "bit": 5,
+          "name": "HIDE_REWARD_POI",
+          "label": "Hide Reward POI"
+        },
+        {
+          "bit": 6,
+          "name": "RAID",
+          "label": "Raid"
+        },
+        {
+          "bit": 7,
+          "name": "TBC",
+          "label": "TBC"
+        },
+        {
+          "bit": 8,
+          "name": "NO_MONEY_FROM_XP",
+          "label": "No Money From XP"
+        },
+        {
+          "bit": 9,
+          "name": "HIDDEN_REWARDS",
+          "label": "Hidden Rewards"
+        },
+        {
+          "bit": 10,
+          "name": "TRACKING",
+          "label": "Tracking"
+        },
+        {
+          "bit": 11,
+          "name": "DEPRECATE_REPUTATION",
+          "label": "Deprecate Reputation"
+        },
+        {
+          "bit": 12,
+          "name": "DAILY",
+          "label": "Daily"
+        },
+        {
+          "bit": 13,
+          "name": "FLAGS_PVP",
+          "label": "PvP"
+        },
+        {
+          "bit": 14,
+          "name": "UNAVAILABLE",
+          "label": "Unavailable"
+        },
+        {
+          "bit": 15,
+          "name": "WEEKLY",
+          "label": "Weekly"
+        },
+        {
+          "bit": 16,
+          "name": "AUTOCOMPLETE",
+          "label": "Auto Complete"
+        },
+        {
+          "bit": 17,
+          "name": "DISPLAY_ITEM_IN_TRACKER",
+          "label": "Display Item in Tracker"
+        },
+        {
+          "bit": 18,
+          "name": "OBJ_TEXT",
+          "label": "Objective Text"
+        },
+        {
+          "bit": 19,
+          "name": "AUTO_ACCEPT",
+          "label": "Auto Accept"
+        }
+      ]
+    },
+    "questSpecialFlags": {
+      "flags": [
+        {
+          "bit": 0,
+          "name": "REPEATABLE",
+          "label": "Repeatable"
+        },
+        {
+          "bit": 1,
+          "name": "EXPLORATION_OR_EVENT",
+          "label": "Exploration / External Event"
+        },
+        {
+          "bit": 2,
+          "name": "AUTO_ACCEPT",
+          "label": "Auto Accept"
+        },
+        {
+          "bit": 3,
+          "name": "DF_QUEST",
+          "label": "Dungeon Finder Quest"
+        },
+        {
+          "bit": 4,
+          "name": "MONTHLY",
+          "label": "Monthly"
+        },
+        {
+          "bit": 5,
+          "name": "CAST",
+          "label": "Spell Cast"
+        }
+      ]
+    },
+    "gameobjectFlags": {
+      "flags": [
+        {
+          "bit": 0,
+          "name": "IN_USE",
+          "label": "In Use"
+        },
+        {
+          "bit": 1,
+          "name": "LOCKED",
+          "label": "Locked"
+        },
+        {
+          "bit": 2,
+          "name": "INTERACT_COND",
+          "label": "Interact Condition"
+        },
+        {
+          "bit": 3,
+          "name": "TRANSPORT",
+          "label": "Transport"
+        },
+        {
+          "bit": 4,
+          "name": "NOT_SELECTABLE",
+          "label": "Not Selectable"
+        },
+        {
+          "bit": 5,
+          "name": "NODESPAWN",
+          "label": "No Despawn"
+        },
+        {
+          "bit": 6,
+          "name": "TRIGGERED",
+          "label": "Triggered"
+        },
+        {
+          "bit": 9,
+          "name": "DAMAGED",
+          "label": "Damaged"
+        },
+        {
+          "bit": 10,
+          "name": "DESTROYED",
+          "label": "Destroyed"
+        }
+      ]
+    },
+    "smartEventFlags": {
+      "flags": [
+        {
+          "bit": 0,
+          "name": "NOT_REPEATABLE",
+          "label": "Not Repeatable"
+        },
+        {
+          "bit": 1,
+          "name": "DIFFICULTY_0",
+          "label": "Difficulty 0"
+        },
+        {
+          "bit": 2,
+          "name": "DIFFICULTY_1",
+          "label": "Difficulty 1"
+        },
+        {
+          "bit": 3,
+          "name": "DIFFICULTY_2",
+          "label": "Difficulty 2"
+        },
+        {
+          "bit": 4,
+          "name": "DIFFICULTY_3",
+          "label": "Difficulty 3"
+        },
+        {
+          "bit": 7,
+          "name": "DEBUG_ONLY",
+          "label": "Debug Only"
+        },
+        {
+          "bit": 8,
+          "name": "DONT_RESET",
+          "label": "Dont Reset"
+        },
+        {
+          "bit": 9,
+          "name": "WHILE_CHARMED",
+          "label": "While Charmed"
+        }
+      ]
+    }
+  }
+}

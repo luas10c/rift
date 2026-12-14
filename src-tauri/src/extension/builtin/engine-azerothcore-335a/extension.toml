@@ -1,0 +1,11 @@
+id = "rift.engine-azerothcore-335a"
+publisher = "rift"
+verified = true
+name = "AzerothCore 3.3.5a Engine"
+version = "0.0.1"
+description = "Suporte ao AzerothCore para o World of Warcraft 3.3.5a (build 12340)."
+kind = "engine"
+
+[[contributes.engines]]
+spec = "engine.json"
+engine = "azerothcore-335a"

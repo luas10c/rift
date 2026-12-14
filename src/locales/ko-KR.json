@@ -1,0 +1,5198 @@
+{
+  "common": {
+    "portraits": {
+      "creature": "NPC 아바타",
+      "quest": "퀘스트 초상화",
+      "gameobject": "게임 개체 초상화"
+    },
+    "lineAffected_one": "영향을 받은 {{count}} 행 · {{mode}}.",
+    "lineAffected_other": "영향을 받은 {{count}} 행 · {{mode}}.",
+    "cancel": "취소",
+    "fileDropzone": {
+      "prompt": "여기에 파일을 놓거나 클릭하여 찾아보세요.",
+      "replace": "파일을 교체하려면 클릭하세요.",
+      "clear": "{{label}} 지우기"
+    },
+    "unsavedChanges": {
+      "title": "변경사항을 취소하시겠습니까?",
+      "description": "이 항목에 대한 변경사항이 삭제됩니다.",
+      "continueEditing": "계속 편집",
+      "saveDraft": "초안 저장",
+      "discardChanges": "변경사항 취소",
+      "discard": "변경사항 취소",
+      "restoreDraft": "초안 복원",
+      "pendingChanges_one": "{{count}} 변경 대기 중",
+      "pendingChanges_other": "{{count}} 대기 중인 변경사항",
+      "unsavedDraft": "저장되지 않은 초안",
+      "savedDraft": "초안을 저장했습니다.",
+      "autosaving": "절약…",
+      "autosavedAt": "{{time}}에 초안이 저장되었습니다.",
+      "autosaveError": "임시 저장 오류",
+      "inlineBannerLabel": "임시 복구",
+      "inlineDraftAvailable": "{{time}}에서 이 항목에 저장되지 않은 변경사항이 있습니다.",
+      "conflictWarning": "이 초안이 저장된 이후 서버의 기록이 변경되었습니다.",
+      "restoreAction": "복원하다",
+      "restoreAnyway": "어쨌든 복원",
+      "discardAction": "버리다",
+      "discardAllAction": "모두 폐기",
+      "recoveryDialogTitle": "대기 중인 초안이 발견되었습니다.",
+      "recoveryDialogDescription": "이전 세션에서 저장되지 않은 편집 내용은 디스크에 보존되었습니다. 복원하거나 삭제하도록 선택합니다.",
+      "noPendingDrafts": "대기 중인 초안이 없습니다.",
+      "recoveryToastTitle_one": "{{count}} 대기 중인 초안이 발견되었습니다.",
+      "recoveryToastTitle_other": "{{count}} 대기 중인 초안이 발견되었습니다.",
+      "recoveryToastDescription": "보류 중인 편집 내용을 검토, 복원 또는 삭제하려면 클릭하세요.",
+      "reviewDraftsAction": "검토",
+      "corruptRecoveredTitle": "임시 데이터베이스가 복구되었습니다.",
+      "orphanConnection": "제거된 연결(고아)",
+      "otherConnectionHint": "(또 다른 연결)",
+      "newEntryBadge": "신규 항목",
+      "untitledDraft": "제목 없는 초안",
+      "confirmDiscardOneTitle": "초안을 삭제하시겠습니까?",
+      "confirmDiscardAllTitle": "모든 초안을 삭제하시겠습니까?",
+      "confirmDiscardDescription": "이렇게 하면 저장된 초안이 영구적으로 제거됩니다.",
+      "entityTypes": {
+        "item": "목",
+        "creature": "생물",
+        "quest": "탐구",
+        "gameobject": "게임오브젝트"
+      },
+      "savedDraftDescription": "Explorer에서 중단한 부분을 떠나서 다시 시작할 수 있습니다."
+    },
+    "fieldHelpLabel": "필드 정보: {{field}}",
+    "loading": "로드 중...",
+    "close": "닫다",
+    "code": "암호",
+    "codeWithLang": "{{lang}} 코드",
+    "colorPicker": {
+      "saturation": "채도",
+      "saturationValue": "포화도 {{value}}%",
+      "value": "색상 값",
+      "brightness": "색상 밝기",
+      "brightnessValue": "밝기 {{value}}%",
+      "format": "색상 형식",
+      "code": "색상 코드"
+    },
+    "referenceEntry": {
+      "emptyPrompt": "여기에 전리품 그룹을 미리 보려면 참조 항목을 입력하세요.",
+      "loading": "참조 로드 중…",
+      "errorTitle": "데이터베이스를 쿼리할 수 없습니다.",
+      "errorHint": "이 데이터베이스에 reference_loot_template 테이블이 있는지 확인하세요.",
+      "retry": "다시 시도하세요",
+      "notFoundTitle": "참조 {{entry}}를 찾을 수 없습니다.",
+      "notFoundBefore": "행 없음",
+      "notFoundAfter": "이 항목에 대해.",
+      "refresh": "새로 고치다",
+      "refreshAria": "참조 새로 고침",
+      "heading": "참조",
+      "itemCount_one": "{{count}} 항목",
+      "itemCount_other": "{{count}} 항목",
+      "viewDetails": "참조 세부정보 보기",
+      "viewReference": "참조 {{value}} 보기"
+    },
+    "save": "저장",
+    "add": "추가",
+    "edit": "편집",
+    "delete": "삭제",
+    "remove": "제거",
+    "refresh": "새로고침",
+    "test": "테스트",
+    "testing": "테스트 중...",
+    "active": "활성",
+    "copied": "복사됨"
+  },
+  "form": {
+    "incrementValue": "가치 증가",
+    "decrementValue": "값 감소",
+    "selectOption": "선택하다",
+    "options": "옵션",
+    "searchOptions": "찾다...",
+    "noResults": "결과 없음",
+    "changed": "변경됨",
+    "revertField": "원래 값으로 되돌리기",
+    "originalValue": "원본: {{value}}",
+    "none": "없음",
+    "loadingRecord": "기록 로드 중…",
+    "idLoading": "찾는 중…",
+    "idNotFound": "찾을 수 없음",
+    "idError": "조회 실패",
+    "pickId": "{{label}} 조회",
+    "addRow": "추가하다",
+    "removeRow": "{{index}} 행 삭제",
+    "showColumnNames": "열 이름 표시",
+    "collapseSearchPanel": "검색 패널 접기",
+    "expandSearchPanel": "검색 패널 확장",
+    "collapseResults": "결과 접기",
+    "expandResults": "결과 펼치기",
+    "listView": "목록 보기",
+    "tableView": "전체 테이블",
+    "columns": "열",
+    "hideColumn": "열 숨기기",
+    "addColumn": "열 추가",
+    "collapsePanel": "패널 축소",
+    "expandPanel": "패널 확장",
+    "expandEditorPanel": "편집기 패널 펼치기",
+    "reorderRow": "{{index}} 행을 드래그하여 재정렬하거나 ↑/↓ 키를 사용하세요."
+  },
+  "sqlQuery": {
+    "title": "통합 SQL 쿼리",
+    "modifiedTables_one": "{{count}} 수정된 테이블",
+    "modifiedTables_other": "{{count}} 수정된 테이블",
+    "commands_one": "{{count}} 명령",
+    "commands_other": "{{count}} 명령",
+    "noPending": "이 항목의 탭에 대기 중인 변경사항이 없습니다.",
+    "modeBatch": "일괄(업데이트)",
+    "modeFull": "전체(삭제 + 삽입)",
+    "modeSwitch": "전체 및 일괄 SQL 모드 간 전환",
+    "copySql": "SQL 복사",
+    "executing": "실행 중…",
+    "executeAll": "모두 실행",
+    "executeSql": "SQL 실행",
+    "allTables": "모두({{count}})",
+    "noQueryTitle": "대기 중인 쿼리가 없습니다.",
+    "noQueryDescription": "이 엔터티의 모든 탭에서 필드를 변경하세요. 모든 쿼리는 여기에 테이블별로 그룹화되어 표시되므로 함께 검토, 복사 또는 실행할 수 있습니다.",
+    "viewerDescription": "양식 변경으로 인해 생성된 SQL",
+    "fullSql": "전체 SQL",
+    "close": "닫다",
+    "executeAria": "데이터베이스에서 실행",
+    "viewerTitle": "질문"
+  },
+  "confirm": {
+    "deleteTitle": "DELETE 문을 실행하시겠습니까?",
+    "deleteDescription": "그러면 DELETE 문({{label}})이 실행됩니다. 새 버전이 삽입되기 전에 행이 삭제됩니다.",
+    "executeAnyway": "어쨌든 실행"
+  },
+  "commandPalette": {
+    "placeholder": "검색하거나 명령어를 실행하세요…",
+    "noResults": "명령을 찾을 수 없습니다.",
+    "openPalette": "명령 팔레트 열기",
+    "groups": {
+      "navigation": "탐색",
+      "application": "애플리케이션",
+      "connection": "연결"
+    }
+  },
+  "itemEditor": {
+    "sections": {
+      "basic": "기초적인",
+      "requirements": "요구사항",
+      "stats": "통계",
+      "damage": "손상",
+      "resistances": "저항",
+      "spells": "주문",
+      "sockets": "소켓",
+      "misc": "기타"
+    },
+    "sectionIndex": "섹션",
+    "addStat": "통계 추가",
+    "addSpell": "주문 추가",
+    "addSocket": "소켓 추가",
+    "addDamage": "피해 추가",
+    "newItem": "새 항목",
+    "closeTab": "탭 {{label}} 닫기",
+    "openDocuments": "문서 열기",
+    "preview": "시사",
+    "sql": "SQL",
+    "inspector": "검사관",
+    "collapseInspector": "축소 검사기",
+    "reviewSql": "SQL 검토",
+    "execute": "실행하다",
+    "executing": "실행 중…",
+    "noChanges": "변경사항 없음",
+    "connectionLostDrafts": "연결 불가 - 실행이 비활성화되었습니다. 자동 저장을 초안으로 변경합니다.",
+    "lootDescriptions": {
+      "item": "이 아이템을 열거나 사용할 때 드롭되는 아이템입니다(item_loot_template · 항목 = 아이템).",
+      "disenchant": "마력 추출을 통해 얻은 아이템(disenchant_loot_template · 항목 = 아이템의 DisenchantID).",
+      "prospecting": "이 광석을 탐사하여 얻은 아이템(prospecting_loot_template · Entry = 광석 아이템 항목).",
+      "milling": "이 허브를 제분하여 얻은 아이템(milling_loot_template · Entry = 허브 아이템 항목).",
+      "reference": "참조별 공유 항목(reference_loot_template · 항목 = 참조 ID)입니다."
+    },
+    "derivedWeaponDamageHint": "MoP 5.4.8은 아이템 레벨, 품질, 공격 속도로 무기 피해를 계산합니다 (item_template에 dmg_min1/dmg_max1 컬럼 없음).",
+    "weaponDpsLabel": "DPS",
+    "weaponSpeedLabel": "속도 (초)",
+    "tabs": {
+      "Template": "템플릿",
+      "Item Loot": "아이템 전리품",
+      "Disenchant Loot": "마력 추출 전리품",
+      "Prospecting Loot": "보석 추출 전리품",
+      "Milling Loot": "제분 전리품",
+      "Reference Loot": "참조 전리품",
+      "Enchantment": "마법부여",
+      "Looted From": "획득처",
+      "Sold By": "판매 상인",
+      "Involved in": "관련 항목",
+      "Locales": "번역"
+    },
+    "meta": {
+      "class": "분류",
+      "inventoryType": "착용 부위",
+      "itemLevel": "아이템 레벨",
+      "requiredLevel": "요구 레벨",
+      "quality": "등급"
+    },
+    "lootTitles": {
+      "item": "아이템 전리품",
+      "disenchant": "마력 추출 전리품",
+      "prospecting": "보석 추출 전리품",
+      "milling": "제분 전리품",
+      "reference": "참조 전리품"
+    }
+  },
+  "bitmask": {
+    "all": "모두({{count}})",
+    "selectedFilter": "선택됨({{count}})",
+    "openEditor": "플래그 편집기 열기",
+    "closeEditor": "플래그 편집기 닫기",
+    "editTitle": "플래그 편집",
+    "searchFlags": "검색 플래그",
+    "searchPlaceholder": "이름, 설명, 비트, 10진수 또는 16진수로 검색하세요.",
+    "selectAll": "모두 선택",
+    "invert": "거꾸로 하다",
+    "clear": "분명한",
+    "unknownBits": "매핑되지 않은 {{value}}",
+    "unknownBitsTitle": "알려진 플래그 외부의 비트입니다. 토글 시 보존됩니다. \"Clear\"만 마스크를 0으로 설정합니다.",
+    "flagsGroup": "플래그 목록",
+    "noSelected": "선택한 플래그가 없습니다.",
+    "noFlagsFound": "플래그를 찾을 수 없습니다.",
+    "noSelectedHint": "플래그를 활성화하려면 \"모두\"로 돌아가세요.",
+    "noFoundHint": "다른 용어, 비트 수, 10진수 또는 16진수를 사용해 보세요.",
+    "clearSearch": "검색 지우기",
+    "done": "완료",
+    "more": "+{{count}} 이상",
+    "none": "없음",
+    "value": "값",
+    "flagTitle": "{{label}} — 10진수: {{decimal}} · 16진수: {{hex}}"
+  },
+  "templateFields": {
+    "aiName": "AI Name",
+    "allowableClasses": "허용되는 클래스",
+    "allowableRaces": "허용되는 경주",
+    "ammoType": "탄약 종류",
+    "arcaneResistance": "비전 저항력",
+    "area": "영역",
+    "areadescription": "지역 설명",
+    "armor": "갑옷",
+    "armorDamageModifier": "방어구 피해 수정자",
+    "armormodifier": "방어도 배율",
+    "bagFamily": "가방 제품군",
+    "baseattacktime": "기본 공격 속도",
+    "basevariance": "기본 편차",
+    "block": "차단하다",
+    "bonding": "본딩",
+    "buyCount": "구매 횟수",
+    "buyPrice": "구매 가격",
+    "castbarcaption": "Castbar Caption",
+    "category": "범주",
+    "categoryCooldown": "카테고리 쿨다운",
+    "charges": "요금",
+    "class": "수업",
+    "containerSlots": "컨테이너 슬롯",
+    "cooldown": "쿨다운",
+    "creatureimmunitiesid": "Immunities ID",
+    "damageType1": "피해 유형 1",
+    "damageType2": "피해 유형 2",
+    "damagemodifier": "피해 배율",
+    "delay": "지연",
+    "detectionRange": "Detection Range",
+    "difficultyEntry1": "난이도 항목 1",
+    "difficultyEntry2": "난이도 항목 2",
+    "difficultyEntry3": "난이도 항목 3",
+    "disenchantId": "마력 추출 ID",
+    "displayId": "디스플레이 ID",
+    "dmgschool": "Damage School",
+    "duration": "지속",
+    "dynamicflags": "동적 플래그",
+    "exclusivegroup": "Exclusive Group",
+    "exp": "확장팩",
+    "experiencemodifier": "경험치 배율",
+    "faction": "당파",
+    "family": "계열",
+    "fireResistance": "내화성",
+    "flags": "플래그",
+    "flagsCustom": "플래그 맞춤",
+    "flagsExtra": "플래그 엑스트라",
+    "flags3": "플래그 3",
+    "statScalingFactor": "능력치 스케일링 계수",
+    "currencySubstitutionId": "대체 화폐 ID",
+    "currencySubstitutionCount": "대체 화폐 수량",
+    "foodType": "식품 유형",
+    "frostResistance": "냉기 저항",
+    "gemProperties": "보석 속성",
+    "gossipMenuId": "가십 메뉴 ID",
+    "healthmodifier": "생명력 배율",
+    "holidayId": "휴일 ID",
+    "holyResistance": "신성한 저항",
+    "hoverheight": "부유 높이",
+    "iconname": "아이콘",
+    "id": "ID",
+    "inhabitType": "Inhabit Type",
+    "inventoryType": "재고 유형",
+    "itemLevel": "아이템 레벨",
+    "itemLimitCategory": "품목 한도 카테고리",
+    "itemSet": "아이템 세트",
+    "itemdropquantityn": "Item Drop Quantity {{n}}",
+    "killcredit1": "Kill Credit 1",
+    "killcredit2": "Kill Credit 2",
+    "language": "언어",
+    "logdescription": "기록 설명",
+    "logtitle": "기록 제목",
+    "lootid": "Loot ID",
+    "manamodifier": "마나 배율",
+    "map": "지도",
+    "material": "재료",
+    "maxCount": "최대 개수",
+    "maxDamage1": "최대 데미지 1",
+    "maxDamage2": "최대 데미지 2",
+    "maxDurability": "최대 내구성",
+    "maxMoneyLoot": "맥스 머니 전리품",
+    "maxgold": "최대 골드",
+    "maxlevel": "최대 레벨",
+    "mechanicImmuneMask": "메커니즘 면역",
+    "minDamage1": "최소 데미지 1",
+    "minDamage2": "최소 데미지 2",
+    "minMoneyLoot": "최소 돈 전리품",
+    "mingold": "최소 골드",
+    "minlevel": "최소 레벨",
+    "modelid1": "Model ID 1",
+    "modelid2": "Model ID 2",
+    "modelid3": "Model ID 3",
+    "modelid4": "Model ID 4",
+    "movementid": "이동 ID",
+    "movementtype": "이동 유형",
+    "name": "이름",
+    "natureResistance": "자연 저항",
+    "nextquestid": "Next Quest ID",
+    "npcflag": "NPC 플래그",
+    "objectivetextn": "목표 텍스트 {{n}}",
+    "pageMaterial": "페이지 자료",
+    "pageText": "페이지 텍스트",
+    "petspelldataid": "소환수 주문 ID",
+    "pickpocketloot": "Pickpocket Loot",
+    "ppmRate": "PPM 비율",
+    "prequestid": "Previous Quest ID",
+    "quality": "품질",
+    "questcompletionlog": "완료 기록",
+    "questdescription": "퀘스트 설명",
+    "questinfoid": "퀘스트 정보 ID",
+    "questlevel": "퀘스트 레벨",
+    "questsortid": "지역 / 분류",
+    "questtype": "퀘스트 유형",
+    "randomProperty": "무작위 속성",
+    "randomSuffix": "무작위 접미사",
+    "rangeattacktime": "원거리 공격 속도",
+    "rangedModRange": "원거리 모드 범위",
+    "rangevariance": "원거리 편차",
+    "rank": "등급",
+    "regenhealth": "생명력 회복",
+    "requiredCityRank": "필수 도시 순위",
+    "requiredDisenchantSkill": "필수 디스인챈트 스킬",
+    "requiredHonorRank": "필수 명예 등급",
+    "requiredLevel": "필수레벨",
+    "requiredReputationFaction": "필수 평판 세력",
+    "requiredReputationRank": "필수 평판 순위",
+    "requiredSkill": "필수 스킬",
+    "requiredSkillRank": "필요 스킬 랭크",
+    "requiredSpell": "필수 주문",
+    "requiredfactionidn": "Required Faction {{n}}",
+    "requiredfactionvaluen": "Required Faction Value {{n}}",
+    "requireditemcountn": "Required Item Count {{n}}",
+    "requirednpcorgocountn": "필요 NPC/GO 수량 {{n}}",
+    "requirednpcorgon": "필요 NPC/GO {{n}}",
+    "requiredplayerkills": "필요 플레이어 처치",
+    "resistance1": "Holy Resistance",
+    "resistance2": "Fire Resistance",
+    "resistance3": "Nature Resistance",
+    "resistance4": "Frost Resistance",
+    "resistance5": "Shadow Resistance",
+    "resistance6": "Arcane Resistance",
+    "rewardamountn": "보상 수량 {{n}}",
+    "rewardarenapoints": "투기장 점수",
+    "rewardchoiceitemquantityn": "선택 보상 수량 {{n}}",
+    "rewardfactionid": "보상 진영 ID",
+    "rewardfactionoverride": "평판 재정의",
+    "rewardfactionvalue": "평판 값",
+    "rewardhonor": "보상 명예",
+    "rewardkillhonor": "처치 명예",
+    "rewardmoneydifficulty": "금액 난이도",
+    "rewardnextquest": "다음 퀘스트",
+    "rewardspell": "보상 주문",
+    "rewardtalents": "보상 특성",
+    "rewardtitle": "보상 칭호",
+    "rewardxpdifficulty": "경험치 난이도",
+    "scale": "크기",
+    "scalingStatDistribution": "스케일링 통계 분포",
+    "scalingStatValue": "스케일링 통계 값",
+    "scriptName": "스크립트 이름",
+    "sellPrice": "판매 가격",
+    "shadowResistance": "암흑 저항",
+    "sheathType": "칼집 유형",
+    "size": "크기",
+    "skinloot": "Skinning Loot",
+    "socketBonus": "소켓 보너스",
+    "socketNColor": "소켓 {{n}} 색상",
+    "socketNContent": "소켓 {{n}} 콘텐츠",
+    "soundOverrideSubclass": "사운드 오버라이드 하위 클래스",
+    "specialflags": "Special Flags",
+    "speedFlight": "Flight Speed",
+    "speedRun": "달리기 속도",
+    "speedSwim": "Swim Speed",
+    "speedWalk": "걷기 속도",
+    "spell1": "주문 1",
+    "spell2": "주문 2",
+    "spell3": "주문 3",
+    "spell4": "주문 4",
+    "spell5": "주문 5",
+    "spell6": "주문 6",
+    "spell7": "주문 7",
+    "spell8": "주문 8",
+    "spellNId": "{{n}} ID 철자",
+    "stackable": "쌓을 수 있음",
+    "startQuest": "퀘스트 시작",
+    "statNType": "통계 {{n}} 유형",
+    "statNValue": "통계 {{n}} 값",
+    "statsCount": "통계 개수",
+    "subclass": "아강",
+    "suggestedgroupnum": "권장 인원",
+    "timeallowed": "제한 시간",
+    "totemCategory": "토템 카테고리",
+    "trainerClass": "Trainer Class",
+    "trainerRace": "Trainer Race",
+    "trainerType": "Trainer Type",
+    "trigger": "방아쇠",
+    "type": "유형",
+    "typeFlags": "유형 플래그",
+    "unitClass": "직업",
+    "unitFlags": "유닛 플래그",
+    "unitFlags2": "유닛 플래그 2",
+    "unk1": "Unknown 1",
+    "unkint32": "Unknown Int32",
+    "vehicleid": "Vehicle ID",
+    "verifiedBuild": "검증된 빌드",
+    "zoneorsort": "지역 또는 분류",
+    "statAllocation": "할당량",
+    "statSocketCostMultiplier": "소켓 배율",
+    "unk430_1": "Unk 430 (1)",
+    "unk430_2": "Unk 430 (2)",
+    "lockId": "잠금 ID",
+    "racialleader": "종족 지도자",
+    "startitem": "시작 아이템",
+    "requireditemidn": "Required Item {{n}}",
+    "requiredFactions": "Required Factions",
+    "itemdropn": "Item Drop {{n}}",
+    "rewardmoney": "보상 금액",
+    "rewarditemn": "보상 아이템 {{n}}",
+    "rewardchoiceitemidn": "선택 보상 아이템 {{n}}"
+  },
+  "contextMenu": {
+    "copy": "복사",
+    "cut": "자르다",
+    "paste": "반죽",
+    "selectAll": "모두 선택"
+  },
+  "titlebar": {
+    "brand": "지구",
+    "screens": {
+      "home": "집",
+      "newConnection": "새로운 연결",
+      "connections": "사이",
+      "extensions": "확장",
+      "settings": "설정",
+      "creatures": "생물",
+      "items": "품목",
+      "quests": "퀘스트",
+      "gameobjects": "게임오브젝트",
+      "smartai": "스마트AI",
+      "gossip": "잡담",
+      "waypoints": "웨이포인트",
+      "conditions": "정황"
+    },
+    "menu": {
+      "file": "파일",
+      "view": "보다",
+      "help": "돕다",
+      "newConnection": "새로운 연결",
+      "quit": "그만두다",
+      "extensions": "확장",
+      "creatures": "생물",
+      "items": "품목",
+      "quests": "퀘스트",
+      "gameObjects": "게임오브젝트",
+      "fullscreen": "전체 화면",
+      "smartai": "스마트AI",
+      "gossip": "잡담",
+      "waypoints": "웨이포인트",
+      "conditions": "정황"
+    },
+    "about": {
+      "title": "리프트 소개",
+      "description": "월드 오브 워크래프트 서버(AzerothCore, TrinityCore 등)용 최신 편집기입니다.",
+      "logoAlt": "리프트 로고",
+      "closeAriaLabel": "닫다",
+      "version": "버전",
+      "commit": "저지르다",
+      "date": "날짜",
+      "tauri": "타우리",
+      "os": "운영체제",
+      "webview": "웹뷰",
+      "github": "GitHub",
+      "openGithubError": "GitHub를 열 수 없습니다.",
+      "copy": "복사",
+      "copiedBtn": "복사되었습니다!",
+      "copied": "정보가 클립보드에 복사되었습니다!",
+      "copyError": "클립보드에 복사하지 못했습니다.",
+      "close": "좋아요"
+    },
+    "menubarLabel": "메인 메뉴"
+  },
+  "windowControls": {
+    "minimize": "창 최소화",
+    "maximize": "창 최대화",
+    "restore": "복원 창",
+    "close": "창 닫기"
+  },
+  "activityBar": {
+    "explorer": "탐침",
+    "connections": "사이",
+    "history": "쿼리 기록",
+    "extensions": "확장",
+    "manage": "관리하다",
+    "manageWithHint": "관리(설정)",
+    "settingsMenuLabel": "설정 메뉴",
+    "toolbarLabel": "활동 표시줄",
+    "settings": "설정",
+    "shortcuts": "키보드 단축키",
+    "themes": "색상 테마",
+    "checkForUpdates": "업데이트 확인...",
+    "about": "리프트 소개"
+  },
+  "themePicker": {
+    "title": "색상 테마",
+    "description": "인터페이스의 색상 테마를 선택합니다.",
+    "searchPlaceholder": "색상 테마 선택...",
+    "searchLabel": "색상 테마 필터링",
+    "listLabel": "사용 가능한 테마",
+    "empty": "테마를 찾을 수 없습니다.",
+    "current": "현재의",
+    "browseMore": "확장 프로그램에서 더 많은 테마를 찾아보세요...",
+    "hintNavigate": "항해하다",
+    "hintApply": "적용하다",
+    "hintCancel": "취소",
+    "applyError": "테마를 적용하지 못했습니다."
+  },
+  "statusBar": {
+    "loadingExtensions": "확장 프로그램 로드 중...",
+    "connected": "연결됨:",
+    "notConnected": "연결되지 않음",
+    "production": "생산",
+    "markProduction": "프로덕션으로 표시",
+    "markDevelopment": "개발로 표시",
+    "connectionTitle": "활성 연결: {{name}}",
+    "noConnectionTitle": "활성 연결 없음",
+    "disconnect": "연결 끊기",
+    "disconnecting": "연결 해제 중...",
+    "disconnectTitle": "활성 연결 끊기",
+    "newConnection": "새로운 연결",
+    "newConnectionTitle": "새 연결 만들기",
+    "disconnectedToast": "연결이 끊김",
+    "disconnectedDescription": "데이터베이스 세션이 닫혔습니다.",
+    "disconnectError": "연결을 끊는 중 오류가 발생했습니다.",
+    "discord": {
+      "connected": "디스코드에 연결됨",
+      "paused": "Discord 재연결이 일시중지되었습니다",
+      "reconnecting": "디스코드에 다시 연결하는 중...",
+      "reconnectingIn": "{{seconds}}에서 Discord에 다시 연결하기"
+    },
+    "updateReady": "업데이트하려면 다시 시작하세요({{version}}).",
+    "updateReadyTitle": "v{{version}} 업데이트를 적용할 준비가 되었습니다.",
+    "switchConnection": "연결 전환…",
+    "connectionSelectorAria": "활성 연결: {{name}}. 관리하려면 클릭하세요.",
+    "connectionMenuLabel": "연결 메뉴",
+    "reconnectingLabel": "다시 연결 중:",
+    "lostLabel": "연결 끊김:"
+  },
+  "boot": {
+    "restoringConnection": "연결을 복원하는 중..."
+  },
+  "filtersDrawer": {
+    "title": "필터",
+    "description": "기준을 조정하여 테이블을 구체화합니다.",
+    "clear": "필터 지우기",
+    "noActive": "활성 필터 없음",
+    "oneActive": "활성 필터 1개",
+    "manyActive": "{{count}} 활성 필터",
+    "close": "필터 닫기",
+    "contentLabel": "콘텐츠 필터링",
+    "handleLabel": "필터를 닫으려면 드래그하거나 클릭하세요."
+  },
+  "donation": {
+    "eyebrow": "프로젝트를 지원하세요",
+    "title": "커피는 리프트를 살아있게 한다",
+    "description": "Rift는 무료이며 한 사람이 여가 시간에 만들 수 있습니다. 서버 데이터베이스를 검색하는 데 이미 시간을 절약했다면 커피 한 잔은 감사를 표하고 다음 기능을 계속 제공하는 간단한 방법입니다.",
+    "note": "Buy Me a Coffee 페이지에서 커피 한 잔 또는 여러 잔의 양을 선택하세요.",
+    "donateButton": "Buy Me a Coffee에 기부하세요",
+    "notNow": "지금은 아님",
+    "githubAriaLabel": "프로젝트 GitHub 열기",
+    "followUs": "우리를 따르라",
+    "discordAriaLabel": "Rift Discord 서버를 엽니다.",
+    "joinCommunity": "커뮤니티에 가입하세요",
+    "errorToast": "기부 페이지를 열 수 없습니다"
+  },
+  "settings": {
+    "title": "설정",
+    "subtitle": "Rift의 모양과 동작을 조정하세요. 변경 사항은 즉시 적용되고 `config.toml`에 저장됩니다.",
+    "contentLabel": "설정",
+    "navLabel": "설정 섹션",
+    "navGroups": {
+      "general": "일반적인",
+      "workspace": "작업공간",
+      "system": "체계"
+    },
+    "navSearchEmpty": "섹션을 찾을 수 없습니다.",
+    "sections": {
+      "language": {
+        "title": "언어",
+        "description": "인터페이스 언어를 선택하세요. 변경 사항은 즉시 적용됩니다.",
+        "rowTitle": "인터페이스 언어",
+        "rowDescription": "메뉴, 화면, 메시지 및 도우미 텍스트.",
+        "portuguese": "포르투갈어",
+        "english": "영어",
+        "picker": {
+          "searchPlaceholder": "언어 검색...",
+          "searchLabel": "언어 검색",
+          "empty": "언어를 찾을 수 없습니다."
+        }
+      },
+      "theme": {
+        "title": "색상 테마",
+        "description": "Explorer 미리보기를 통해 인터페이스 색상 테마를 선택하세요.",
+        "legend": "색상 테마"
+      },
+      "typography": {
+        "title": "타이포그래피",
+        "description": "인터페이스와 코드의 텍스트 크기를 선택합니다. 인터페이스 규모는 전체 창을 확대/축소합니다. 고정폭 스케일은 SQL 편집기와 코드 블록에 영향을 미칩니다.",
+        "uiFontScale": {
+          "title": "인터페이스 글꼴 크기",
+          "description": "메뉴, 테이블, 패널 및 양식.",
+          "legend": "인터페이스 글꼴 크기"
+        },
+        "monoFontScale": {
+          "title": "고정 폭 글꼴 크기",
+          "description": "SQL 편집기(QueryEditor), UPDATE 미리 보기 및 코드 블록.",
+          "legend": "고정 폭 글꼴 크기"
+        },
+        "showColumnNames": {
+          "title": "열 이름 표시",
+          "description": "편집기에서 친숙한 각 필드 레이블 옆에 DB 열 이름을 모노로 표시합니다."
+        },
+        "uiPreview": "민첩한 갈색 여우가 게으른 개를 뛰어넘습니다 — 0123456789"
+      },
+      "connections": {
+        "title": "사이",
+        "description": "서버 데이터베이스와의 연결 동작입니다."
+      },
+      "resources": {
+        "title": "자원",
+        "description": "생성된 로컬 리소스 팩 및 아이콘 캐시를 관리합니다.",
+        "stateMissing": "설치되지 않음",
+        "installedBadge": "설치됨",
+        "versionBuild": "버전 {{version}} · 클라이언트 {{build}}",
+        "iconsAndMappings": "{{icons}} 아이콘 · {{mappings}} DBC 매핑 · {{size}}",
+        "previousVersion": "대체 버전: {{path}}",
+        "lastChecked": "마지막 확인: {{date}}",
+        "availableUpdate": "업데이트 가능: {{version}}({{build}} · {{size}})",
+        "upToDate": "리소스가 최신 상태입니다.",
+        "repoLabel": "GitHub 저장소(소유자/저장소)",
+        "repoPlaceholder": "소유자/균열 자원",
+        "channelLabel": "출시 채널",
+        "channelStable": "안정적인 릴리스",
+        "channelBeta": "베타/사전 출시",
+        "autoUpdateLabel": "시작 시 업데이트 확인",
+        "autoUpdateHint": "인터페이스를 차단하지 않고 백그라운드에서 실행됩니다.",
+        "saveConfig": "구성 저장",
+        "configSaved": "리소스 구성이 저장되었습니다.",
+        "tokenLabel": "GitHub 토큰(비공개 저장소의 경우 선택 사항)",
+        "tokenPlaceholder": "ghp_... OS 키링에 안전하게 저장됨",
+        "tokenConfigured": "키링에 저장된 토큰",
+        "saveToken": "토큰 저장",
+        "clearToken": "토큰 제거",
+        "checkUpdates": "업데이트 확인",
+        "downloadResources": "리소스 다운로드",
+        "updateNow": "업데이트({{version}})",
+        "verifyIntegrity": "무결성 확인",
+        "verifyPassed": "무결성 확인: {{icons}} 아이콘과 {{mappings}} 매핑이 그대로 유지됩니다.",
+        "verifyFailed": "무결성 검사 실패",
+        "clearAndRedownload": "지우고 다시 다운로드",
+        "clearAll": "리소스 지우기",
+        "cancel": "취소",
+        "delete": "제거하다",
+        "confirmAction": "확인하다",
+        "confirmRedownloadTitle": "리소스를 삭제하고 다시 다운로드하시겠습니까?",
+        "confirmRedownloadDescription": "그러면 {{version}}({{size}})를 다운로드하고 로컬 파일을 완전히 교체하기 전에 체크섬을 확인합니다. 이전 대체 캐시가 제거됩니다.",
+        "confirmClearAllTitle": "설치된 리소스를 모두 삭제하시겠습니까?",
+        "confirmClearAllDescription": "로컬 리소스 폴더 내에 다운로드된 모든 아이콘과 ItemDisplayInfo 매핑이 제거됩니다. 항목 툴팁은 다시 다운로드될 때까지 물음표 아이콘으로 대체됩니다.",
+        "offlineRedownloadBlocked": "GitHub 릴리스에 연결할 수 없습니다. 지우고 다시 다운로드하려면 활성 연결이 필요하므로 기존 리소스가 안전하게 보존되었습니다.",
+        "orphansTitle": "고아 리소스 디렉터리",
+        "orphansDescription": "이러한 폴더는 resources.toml에 활성 색인 항목이 없는 디스크에 있습니다.",
+        "removeOrphan": "제거하다",
+        "progressChecking": "GitHub 릴리스 매니페스트를 확인하는 중…",
+        "progressDownloading": "리소스 자산 다운로드 중…",
+        "progressExtracting": "아이콘 검증 및 추출 중…",
+        "progressVerifying": "체크섬 및 파일 확인 중...",
+        "progressCompleted": "리소스가 준비되었습니다.",
+        "progressError": "작업이 실패했습니다.",
+        "warningsTitle": "화해고지",
+        "packsTitle": "로컬 리소스 팩",
+        "packsDescription": "아이콘 및 현지화된 도구 설명을 포함하여 클라이언트 파일에서 추출된 리소스입니다.",
+        "sourceLabel": "이미지 출처",
+        "packStateMissing": "DBC를 가져오지 않음",
+        "packStateImported": "DBC를 가져왔습니다.",
+        "packStateDownloading": "다운로드 중…",
+        "packStateReady": "준비가 된",
+        "packStats": "{{mappings}} 매핑 · {{downloaded}} / {{distinct}} 아이콘 · {{size}}",
+        "packProgress": "{{done}} / {{total}} 아이콘({{percent}}%)",
+        "packProgressFailed": "{{failed}} 실패",
+        "importDbc": "ItemDisplayInfo.dbc 가져오기",
+        "reimportDbc": "DBC 다시 가져오기",
+        "downloadIcons": "아이콘 다운로드",
+        "retryMissingIcons": "다운로드 누락",
+        "cancelDownload": "다운로드 취소",
+        "deletePack": "팩 삭제",
+        "importSuccess": "가져온 DBC: {{mapped}} 매핑 및 {{distinct}} 고유 아이콘.",
+        "downloadSuccess": "다운로드 완료: {{downloaded}} 다운로드됨, {{skipped}} 건너뛰기, {{failed}} 실패.",
+        "downloadCancelled": "다운로드가 취소되었습니다({{downloaded}} 다운로드됨, {{skipped}} 건너뛰음).",
+        "packDeleted": "아이콘 팩이 제거되었습니다.",
+        "clearCache": "캐시 지우기",
+        "clearAllCacheLabel": "모두에 대해 캐시 지우기",
+        "cacheCleared": "아이콘 캐시가 지워졌습니다. 언제든지 다시 다운로드할 수 있습니다.",
+        "confirmClearCacheTitle": "아이콘 캐시를 지우시겠습니까?",
+        "confirmClearCacheDescription": "{{label}}에 대해 캐시된 아이콘 이미지는 디스크에서 삭제되며 가져온 DBC 매핑은 유지되므로 다시 다운로드할 수 있습니다.",
+        "confirmDeletePackTitle": "아이콘 팩을 삭제하시겠습니까?",
+        "confirmDeletePackDescription": "가져온 DBC 매핑과 {{label}}에 대해 다운로드한 모든 아이콘이 디스크에서 제거됩니다.",
+        "dbcLabel": "ItemDisplayInfo.dbc 파일",
+        "dbcDropzoneHint": "ItemDisplayInfo.dbc를 여기에 놓거나 클릭하여 찾아보세요.",
+        "dbcDropzoneReplace": "매핑을 업데이트하려면 다른 .dbc를 클릭하거나 드롭하세요.",
+        "dbcDropzoneDescription": "WoW 클라이언트 내부의 DBFilesClient/ItemDisplayInfo.dbc에 있습니다.",
+        "metricMappings": "DBC 매핑",
+        "metricCachedIcons": "캐시된 아이콘",
+        "metricCacheSize": "디스크 사용량",
+        "tooltipDbcTitle": "툴팁 DBC(주문/소켓 보너스/아이템 세트)",
+        "tooltipDbcReady": "{{spells}} 주문 · {{enchantments}} 보너스 · {{sets}} 세트",
+        "tooltipDbcMissing": "Spell.dbc, SpellItemEnchantment.dbc 및 ItemSet.dbc(또는 DBFilesClient 폴더) 가져오기",
+        "tooltipDbcImport": "도구 설명 DBC 가져오기",
+        "tooltipDbcSuccess": "가져온 도구 설명 DBC: {{spells}} 주문, {{enchantments}} 보너스, {{sets}} 세트.",
+        "importDbcFile": "{{file}} 가져오기",
+        "dbcFileDropzoneHint": "여기에 {{file}}를 입력하거나 클릭하여 찾아보세요.",
+        "dbcFileDropzoneDescription": "WoW 클라이언트 내부의 DBFilesClient/{{file}}에 위치",
+        "dbcFileRecords": "{{count}} 레코드가 로드됨({{file}})",
+        "dbcFileImportSuccess": "{{file}}를 가져왔습니다({{count}} 레코드).",
+        "dbcFileCleared": "{{file}}가 캐시에서 삭제되었습니다.",
+        "dbcLocalesDetected": "DBC 로케일: {{locales}}",
+        "dbcLocaleMismatchWarning": "생성된 리소스에는 {{locales}}만 포함됩니다. 철자 텍스트는 저장된 그대로 표시됩니다. 인터페이스 언어(enUS, ptBR, esES/esMX 또는 ruRU)로 리소스를 재생성하면 해당 언어로 설명을 볼 수 있습니다.",
+        "downloadTitle": "리소스 다운로드",
+        "downloadDescription": "다운로드할 WoW 클라이언트 빌드를 선택하세요. 주문, 아이템 세트, 아이템 인첸트가 함께 포함됩니다.",
+        "selectedCount": "{{selected}} / {{total}} 선택됨",
+        "selectAll": "모두 선택",
+        "clearSelection": "분명한",
+        "buildInstalled": "설치됨",
+        "buildNotDownloaded": "다운로드되지 않음",
+        "toggleBuildAria": "다운로드하려면 {{build}} 빌드를 선택하세요.",
+        "includedResources": "포함된 리소스",
+        "requiredForNow": "지금은 필수",
+        "downloadFooterReady": "선택한 빌드: {{builds}}",
+        "downloadFooterEmpty": "리소스를 다운로드하려면 빌드를 하나 이상 선택하세요.",
+        "downloadSelected": "선택한 다운로드",
+        "downloadSelectionSummary": "다운로드용으로 선택한 빌드: {{builds}}",
+        "packActionsAria": "{{label}}에 대한 작업",
+        "confirmClearAllCacheDescription": "설치된 팩 전체에 걸쳐 캐시된 모든 아이콘 이미지는 가져온 DBC 매핑을 유지하면서 디스크에서 삭제됩니다.",
+        "builds": {
+          "tbc": "불타는 성전",
+          "wotlk": "리치 왕의 분노",
+          "mop": "판다리아의 안개"
+        },
+        "resourceItems": {
+          "icons": "아이콘",
+          "iconsSubtitle": "아이템, 주문 및 UI",
+          "spells": "주문",
+          "itemSets": "아이템 세트",
+          "itemEnchantments": "아이템 마법부여"
+        },
+        "activeBuildBadge": "사용 중",
+        "installedSummary": "{{total}} 중 {{installed}}가 설치됨",
+        "installedSummaryWithSize": "{{total}}개 중 {{installed}}개 설치됨 · {{size}}",
+        "noneInstalled": "설치된 팩 없음",
+        "buildStatusPartial": "불완전",
+        "buildStatusUpdateAvailable": "업데이트 가능",
+        "buildStatusDownloading": "다운로드 중",
+        "buildStatusError": "오류",
+        "iconsProgress": "{{done}} / {{total}} ({{percent}}%)",
+        "iconsExtraBadge": "+{{count}}개 추가",
+        "iconsExtraTooltip": "캐시에서 발견된 추가 아이콘입니다(예: 주문 아이콘 또는 아이템 매핑 외의 파일).",
+        "compatibleEngines": "호환 엔진: {{engines}}",
+        "contentSectionTitle": "패키지 콘텐츠",
+        "storageSectionTitle": "저장소 및 메타데이터",
+        "resourcesStatusTitle": "패키지 리소스",
+        "resourceDbcData": "DBC 데이터 (툴팁)",
+        "resourceDbcReady": "{{count}}개 레코드",
+        "resourceDbcMissing": "설치되지 않음",
+        "updatedAtLabel": "{{date}} 업데이트됨",
+        "packageBuildVersion": "패키지 빌드 {{build}}",
+        "diskUsageBreakdown": "아이콘 캐시: {{icons}} · DBC 데이터: {{dbc}}",
+        "clearCacheWithSize": "캐시 지우기 ({{size}} 확보)",
+        "clearCacheTooltip": "디스크의 캐시된 아이콘 이미지만 삭제합니다. DBC 매핑은 유지되며 아이콘은 언제든지 다시 다운로드할 수 있습니다.",
+        "deletePackTooltip": "디스크에서 이 버전 패키지(캐시된 아이콘 및 DBC 데이터)를 완전히 제거합니다.",
+        "confirmClearCacheDescriptionWithSize": "{{label}}의 캐시된 아이콘 이미지가 디스크에서 삭제됩니다({{size}} 확보). DBC 매핑은 유지되므로 언제든지 다시 다운로드할 수 있습니다.",
+        "confirmClearAllCacheDescriptionWithSize": "설치된 모든 팩의 캐시된 아이콘 이미지가 디스크에서 삭제됩니다({{size}} 확보). 가져온 DBC 매핑은 유지됩니다.",
+        "confirmDeletePackDescriptionWithSize": "{{label}} 패키지 전체(DBC 매핑 및 다운로드된 모든 아이콘)가 디스크에서 제거되어 {{size}}가 확보됩니다.",
+        "downloadAgain": "다시 다운로드",
+        "retryDownload": "다시 시도",
+        "updateResources": "업데이트",
+        "checkingUpdates": "확인 중…",
+        "downloadSpeedEta": "{{speed}}/s · 약 {{eta}} 남음",
+        "downloadSpeedOnly": "{{speed}}/s",
+        "emptyVersionHint": "이 버전에는 아직 다운로드된 리소스가 없습니다. 패키지를 다운로드하여 오프라인 아이콘과 툴팁을 활성화하세요.",
+        "confirmClearCacheAction": "캐시 지우기"
+      },
+      "updates": {
+        "title": "업데이트",
+        "description": "애플리케이션 업데이트를 확인, 다운로드 및 적용하는 방법을 구성합니다.",
+        "modeLabel": "업데이트 모드",
+        "modeHint": "Rift가 새 버전을 자동으로 확인할 시기를 선택합니다.",
+        "modeLegend": "업데이트 모드",
+        "modes": {
+          "default": "기본",
+          "start": "시작 시",
+          "manual": "수동",
+          "none": "끄다"
+        },
+        "showReleaseNotesLabel": "출시 노트 표시",
+        "showReleaseNotesHint": "업데이트 대화 상자에 새 버전에 대한 변경 로그를 표시합니다.",
+        "autoDownloadLabel": "자동으로 업데이트 다운로드",
+        "autoDownloadHint": "선택: 업데이트가 백그라운드에서 다운로드되고 다시 시작할 때 적용됩니다. 선택 취소: 알림을 받고 다운로드 시기를 선택합니다.",
+        "channelLabel": "채널 업데이트",
+        "channelStable": "안정적인",
+        "channelBeta": "베타",
+        "currentVersion": "현재 버전: v{{version}}",
+        "lastChecked": "마지막 확인: {{date}}",
+        "neverChecked": "확인하지 않음",
+        "checkUpdates": "업데이트 확인",
+        "restartToUpdate": "업데이트하려면 다시 시작하세요.",
+        "openDialog": "업데이트 보기",
+        "stateUpToDate": "최신",
+        "stateChecking": "확인 중…",
+        "stateAvailable": "버전 {{version}} 사용 가능",
+        "stateDownloading": "{{percent}}% 다운로드 중",
+        "stateDownloadingIndeterminate": "다운로드 중…",
+        "stateReady": "준비 — 적용하려면 다시 시작하세요",
+        "stateApplying": "업데이트 적용 중…",
+        "stateError": "오류: {{message}}",
+        "toastUpToDate": "최신 버전을 사용 중입니다.",
+        "toastReadyTitle": "v{{version}} 업데이트 준비 완료",
+        "toastReadyDescription": "업데이트를 적용하려면 앱을 다시 시작하세요.",
+        "toastLater": "나중에",
+        "advanced": "고급의",
+        "autoDownloadShort": "자동 다운로드",
+        "stateNotChecked": "확인되지 않음"
+      },
+      "history": {
+        "title": "쿼리 기록",
+        "subtitle": "SQLite 쿼리 기록, 보존 정책 및 내보내기 옵션을 구성합니다.",
+        "description": "History.db에 저장된 로컬 SQL 실행 내역을 관리합니다.",
+        "retentionTitle": "보유",
+        "dataTitle": "로컬 데이터",
+        "enabledLabel": "쿼리 기록 기록",
+        "enabledHint": "선택: 서버 데이터베이스에 대해 실행된 모든 SQL 쿼리는 자격 증명 없이 로컬에 저장됩니다.",
+        "recordReadQueriesLabel": "UI 검색 기록 및 SELECT 읽기",
+        "recordReadQueriesHint": "선택 취소하면 자동 검색 및 엔터티 로드 SELECT를 건너뜁니다. 오류, 쓰기 및 수동 실행은 계속 저장됩니다.",
+        "maskSensitiveLabel": "민감한 계정 값을 마스크합니다.",
+        "maskSensitiveHint": "SQL을 저장하기 전에 비밀번호, sha_pass_hash, salt 및 검증자 리터럴을 마스크합니다.",
+        "maxRecordsLabel": "최대 기록",
+        "maxAgeDaysLabel": "최대 기간(일)",
+        "maxSqlKbLabel": "최대 SQL 크기(KB)",
+        "invalidMaxRecords": "최대 레코드는 100~1,000,000개 사이여야 합니다.",
+        "invalidMaxAgeDays": "최대 기간은 1~3,650일 사이여야 합니다.",
+        "invalidMaxSqlKb": "최대 SQL 크기는 1KB에서 1,024KB 사이여야 합니다.",
+        "maxRecordsHint": "100~1,000,000 사이",
+        "maxAgeDaysHint": "1~3,650일 사이",
+        "maxSqlKbHint": "1KB에서 1,024KB 사이",
+        "saveRetention": "보존 저장",
+        "unsavedChanges": "저장되지 않은 변경사항",
+        "saved": "기록 설정이 저장되었습니다.",
+        "statsSummary": "{{total}} 레코드({{favorites}} 즐겨찾기) · {{size}}",
+        "statsTotalLabel": "기록",
+        "statsFavoritesLabel": "즐겨찾기",
+        "statsSizeLabel": "크기",
+        "exportJson": "JSON 내보내기",
+        "exportCsv": "CSV 내보내기",
+        "exportSuccess": "{{count}} 기록 기록을 내보냈습니다.",
+        "clearButton": "기록 지우기",
+        "copyPathLabel": "데이터베이스 경로 복사",
+        "copyPathSuccess": "경로가 복사되었습니다.",
+        "confirmClearTitle": "쿼리 기록을 지우시겠습니까?",
+        "confirmClearDescription": "History.db에서 기록된 SQL 실행을 제거합니다. 이 작업은 취소할 수 없습니다.",
+        "keepFavoritesLabel": "별표 표시된 즐겨찾기 유지",
+        "confirmClearAction": "분명한",
+        "clearedSuccess": "쿼리 기록이 삭제되었습니다."
+      },
+      "scrollbar": {
+        "title": "스크롤바",
+        "description": "스크롤 막대가 스크롤 가능한 영역에 나타나는 시기를 선택합니다.",
+        "rowTitle": "스크롤바 가시성",
+        "rowDescription": "스크롤하거나 마우스를 올리면 자동 표시됩니다. 스크롤은 스크롤하는 동안에만 표시됩니다. 항상 눈에 띄게 유지하세요.",
+        "legend": "스크롤바 가시성 모드",
+        "options": {
+          "auto": "자동",
+          "scroll": "스크롤",
+          "always": "언제나"
+        }
+      },
+      "discord": {
+        "title": "불화의 존재",
+        "description": "Rift가 Discord 활동 상태를 얼마나 세부적으로 공유하는지 제어하세요.",
+        "rowTitle": "활동 세부 수준",
+        "rowDescription": "Basic은 활성 편집기와 엔진을 표시합니다. 세부정보에는 엔터티 이름과 ID도 포함됩니다. Minimal에서는 Rift 사용만 표시됩니다.",
+        "legend": "Discord 활동 세부 수준",
+        "options": {
+          "basic": "기초적인",
+          "detailed": "상세한",
+          "minimal": "최소"
+        }
+      },
+      "ai": {
+        "title": "AI Models",
+        "description": "Connect local AI CLIs (Codex, Claude, Gemini, Antigravity) or HTTP APIs to edit and generate items."
+      }
+    },
+    "backToLauncher": "연결로 돌아가기",
+    "offlineAvailabilityNote": "로컬 기본 설정, 언어, 확장 프로그램, 리소스 및 업데이트는 오프라인으로 작동합니다. 서버 작업은 연결될 때까지 비활성화된 상태로 유지됩니다.",
+    "ai": {
+      "enable": {
+        "title": "Enable AI assistance",
+        "description": "Enable AI model integration in editors."
+      },
+      "timeout": {
+        "title": "Request timeout",
+        "description": "Maximum wait time for local CLI or HTTP API responses."
+      },
+      "detectedClis": {
+        "title": "Detected local CLIs",
+        "description": "Automatically found on your machine. Uses your existing CLI login with no API key required.",
+        "found": "Found",
+        "notFound": "Not found",
+        "configured": "Activate"
+      },
+      "providers": {
+        "title": "Configured providers",
+        "description": "Manage CLI and HTTP API profiles. API keys are stored securely in your OS keychain.",
+        "add": "Add provider",
+        "empty": "No AI providers configured yet. Add a detected CLI above or click Add provider to connect an API.",
+        "setActive": "Set active",
+        "remove": "Remove provider",
+        "apiKeyStored": "API key stored in keychain",
+        "noApiKey": "No API key",
+        "defaultConfig": "Default configuration",
+        "testFailed": "Test failed"
+      },
+      "dialog": {
+        "addTitle": "Add AI Provider",
+        "editTitle": "Edit AI Provider",
+        "description": "Configure a local CLI agent or HTTP API endpoint.",
+        "kind": "Provider type",
+        "name": "Display name",
+        "model": "Model (optional for CLIs)",
+        "binaryPath": "Binary path (optional)",
+        "extraArgs": "Extra CLI arguments",
+        "baseUrl": "Base URL (optional)",
+        "apiKey": "API Key (stored in OS keychain)",
+        "autoDetectedPath": "Auto-detected from PATH",
+        "apiKeyKeepPlaceholder": "•••••••• (saved in keychain — leave blank to keep)"
+      },
+      "validation": {
+        "nameRequired": "Provider display name is required.",
+        "binaryRequired": "Custom CLI requires a binary path.",
+        "modelRequired": "Model name is required for OpenAI-compatible providers."
+      },
+      "addedProvider": "Added AI provider \"{{name}}\".",
+      "activatedProvider": "Activated AI provider \"{{name}}\".",
+      "savedProvider": "Saved AI provider \"{{name}}\".",
+      "removedProvider": "Removed AI provider \"{{name}}\".",
+      "testFailedToast": "Failed to test {{name}}"
+    }
+  },
+  "discordPresence": {
+    "usingRift": "리프트 사용",
+    "noDatabase": "데이터베이스 연결 없음",
+    "theme": "테마: {{theme}}",
+    "creatingEntity": "새로운 {{entity}} 생성",
+    "editingEntityNamed": "{{entity}} 편집 중: {{name}}(#{{id}})",
+    "editingEntityById": "{{entity}} #{{id}} 편집 중",
+    "states": {
+      "idle": "게으른",
+      "databaseConnected": "데이터베이스가 연결됨"
+    },
+    "sections": {
+      "creatures": "생물 편집하기",
+      "items": "항목 편집",
+      "quests": "퀘스트 편집",
+      "gameobjects": "게임오브젝트 편집",
+      "smartai": "SmartAI 편집",
+      "gossip": "가십 편집하기",
+      "waypoints": "웨이포인트 편집",
+      "conditions": "조건 편집",
+      "explorer": "탐색 탐색기",
+      "history": "기록 보기",
+      "extensions": "확장 관리",
+      "settings": "설정 구성",
+      "default": "데이터베이스 및 게임 데이터 편집"
+    },
+    "entities": {
+      "creature": "생물",
+      "item": "목",
+      "quest": "탐구",
+      "gameobject": "게임오브젝트",
+      "smartai": "스마트AI",
+      "gossip": "잡담",
+      "waypoint": "웨이포인트",
+      "condition": "상태",
+      "default": "실재"
+    }
+  },
+  "history": {
+    "sources": {
+      "editor": "편집자",
+      "items": "품목",
+      "creatures": "생물",
+      "quests": "퀘스트",
+      "gameobjects": "게임오브젝트",
+      "smartai": "스마트AI",
+      "gossip": "잡담",
+      "waypoints": "웨이포인트",
+      "conditions": "정황",
+      "search": "찾다",
+      "tooltip": "툴팁",
+      "history": "역사"
+    },
+    "stats": {
+      "queries": "쿼리",
+      "writes": "쓰기",
+      "errors": "오류"
+    },
+    "title": "쿼리 기록",
+    "subtitle": "연결 전체에서 실행되는 SQL 쿼리를 검사, 필터링, 복사, 즐겨찾기 또는 다시 실행하세요.",
+    "listLabel": "기록된 SQL 쿼리",
+    "refresh": "기록 새로고침",
+    "loading": "쿼리 기록 로드 중…",
+    "loadingMore": "더 로드 중…",
+    "loadMore": "더 로드하기",
+    "empty": "현재 필터와 일치하는 쿼리가 없습니다.",
+    "emptyDescription": "여기에서 기록을 보려면 쿼리를 실행하거나 필터를 조정하세요.",
+    "rowsCount": "{{count}}행",
+    "batchSelected": "{{count}} 선택됨",
+    "selectAll": "모두 선택",
+    "clearSelection": "선택 취소",
+    "deleteSelected": "선택 항목 삭제",
+    "clearAll": "모두 지우기",
+    "clearAllSuccess": "쿼리 기록이 모두 삭제되었습니다.",
+    "selectItem": "검색어 #{{id}}를 선택하세요.",
+    "favoriteAction": "즐겨찾기에 추가",
+    "unfavoriteAction": "즐겨찾기에서 제거",
+    "filters": {
+      "title": "필터",
+      "clear": "분명한",
+      "searchPlaceholder": "SQL 또는 오류 텍스트 검색…",
+      "connectionLabel": "연결별로 필터링",
+      "allConnections": "모든 연결",
+      "statusLabel": "상태별로 필터링",
+      "allStatuses": "모든 상태",
+      "statusOk": "성공(괜찮아)",
+      "statusError": "오류",
+      "periodLabel": "시간 범위로 필터링",
+      "periodAll": "모든 시간",
+      "period24h": "지난 24시간",
+      "period7d": "지난 7일",
+      "period30d": "지난 30일",
+      "sourceLabel": "소스별로 필터링",
+      "allSources": "모든 소스",
+      "favoritesOnly": "즐겨찾기",
+      "writesOnly": "쓰기 전용"
+    },
+    "actions": {
+      "whereTimeline": "WHERE에 대한 타임라인 보기",
+      "rerun": "쿼리 다시 실행",
+      "openEditor": "SQL 편집기에서 열기",
+      "openEditorShort": "편집자",
+      "copy": "SQL 복사",
+      "delete": "항목 삭제",
+      "toggleDetails": "SQL 세부정보 전환"
+    },
+    "timeline": {
+      "today": "오늘",
+      "yesterday": "어제",
+      "eventsCount": "{{count}} 이벤트",
+      "scopedTitle": "동일한 타임라인 WHERE",
+      "clearScope": "전체 타임라인으로 돌아가기",
+      "changesLabel": "변경된 필드",
+      "whereClause": "어디에서 {{clause}}"
+    },
+    "details": {
+      "executedAt": "실행됨",
+      "host": "주인",
+      "truncatedNotice": "최대 크기 제한으로 인해 SQL이 잘렸습니다."
+    },
+    "writeConfirm": {
+      "title": "쓰기 쿼리 실행 확인",
+      "description": "이 SQL은 \"{{connection}}\" 연결의 데이터를 수정합니다. 실행하기 전에 명령문을 검토하십시오.",
+      "confirm": "SQL 실행"
+    },
+    "deleteConfirm": {
+      "title": "기록 항목을 삭제하시겠습니까?",
+      "description": "이 쿼리는 로컬 기록에서 영구적으로 삭제됩니다.",
+      "confirm": "항목 삭제"
+    },
+    "clearAllConfirm": {
+      "title": "쿼리 기록을 모두 삭제하시겠습니까?",
+      "description": "기록에 기록된 모든 쿼리(즐겨찾기 포함)가 영구적으로 삭제됩니다. 이 작업은 취소할 수 없습니다.",
+      "confirm": "모두 삭제"
+    },
+    "connectionPrompt": {
+      "title": "대상 연결 선택",
+      "missingDescription": "원래 연결 \"{{original}}\"가 더 이상 존재하지 않습니다. 이 쿼리를 실행하려면 다른 연결을 선택하세요.",
+      "differentDescription": "이 쿼리는 원래 '{{original}}'에서 실행되었지만 '{{active}}'는 현재 활성화되어 있습니다. 연결을 선택하세요:",
+      "selectTarget": "대상 연결",
+      "continue": "계속하다"
+    },
+    "sqlEditorModal": {
+      "title": "SQL 쿼리 편집기",
+      "description": "복사 또는 실행하기 전에 SQL 문을 검토하거나 조정하세요.",
+      "sqlLabel": "SQL 문"
+    },
+    "resultModal": {
+      "title": "쿼리 결과"
+    },
+    "corruptRecoveredTitle": "쿼리 기록 데이터베이스가 복구되었습니다."
+  },
+  "updaterDialog": {
+    "title": "새 업데이트 사용 가능",
+    "versionComparison": "버전 v{{newVersion}}를 사용할 수 있습니다(현재: v{{currentVersion}}).",
+    "releaseNotes": "릴리스 노트",
+    "noReleaseNotes": "이 버전에는 릴리스 노트가 제공되지 않았습니다.",
+    "downloadNow": "지금 다운로드",
+    "remindLater": "나중에 알림",
+    "closeKeepDownloading": "백그라운드에서 계속",
+    "restartNow": "지금 다시 시작",
+    "restartLater": "나중에 다시 시작",
+    "readyMessage": "업데이트 v{{version}}가 다운로드되고 확인되었습니다. 적용하려면 다시 시작하세요.",
+    "retry": "다시 시도하세요",
+    "close": "닫다"
+  },
+  "sql": {
+    "copy": {
+      "title": "SQL이 복사되었습니다.",
+      "description": "명세서가 클립보드에 복사되었습니다.",
+      "errorTitle": "복사할 수 없습니다.",
+      "errorDescription": "클립보드를 사용할 수 없습니다."
+    },
+    "execute": {
+      "successTitle": "성공적으로 실행됨",
+      "noConnectionTitle": "데이터베이스 연결 없음",
+      "noConnectionDescription": "실행하기 전에 New Connection에서 연결하십시오.",
+      "errorTitle": "실행 실패"
+    }
+  },
+  "extensions": {
+    "title": "확장",
+    "found_one": "{{count}} 찾음",
+    "found_other": "{{count}} 찾음",
+    "tabs": {
+      "all": "모두",
+      "installed": "설치됨",
+      "builtin": "내장",
+      "themes": "테마",
+      "features": "특징",
+      "marketplace": "시장",
+      "engines": "엔진"
+    },
+    "searchPlaceholder": "확장 검색...",
+    "searchLabel": "확장 검색",
+    "filterLabel": "확장 프로그램 필터링",
+    "verified": "확인된 확장 프로그램",
+    "verifiedPublisher": "검증된 게시자",
+    "selectExtension": "확장 프로그램 {{name}} 선택",
+    "selectHint": "확장 프로그램 선택",
+    "selectHintDescription": "README를 읽고 세부 정보를 보려면 왼쪽 목록에서 확장을 선택하세요.",
+    "installedBadge": "설치됨",
+    "installing": "설치 중...",
+    "install": "설치하다",
+    "reinstall": "재설치",
+    "enable": "할 수 있게 하다",
+    "disable": "장애를 입히다",
+    "loadingMarketplace": "마켓플레이스 로드 중...",
+    "loadingReadme": "README.md 로드 중...",
+    "empty": {
+      "marketplaceTitle": "빈 시장",
+      "marketplaceDescription": "원격 카탈로그에 사용 가능한 확장이 없습니다.",
+      "noResultsTitle": "확장 프로그램을 찾을 수 없습니다.",
+      "noResultsDescription": "다른 키워드나 필터를 사용해 보세요."
+    },
+    "marketplace": {
+      "eyebrow": "시장",
+      "subtitle": "원격 확장 카탈로그",
+      "infoTitle": "커뮤니티 확장 설치",
+      "cta": "테마 확장은 단일 <code>*.theme.toml</code> 파일입니다. 기능 확장은 <code>activate(rift)</code> API를 사용하여 앱에서 실행되는 <code>extension.js</code>를 제공합니다. 설치 시 파일을 쓰기 전에 인덱스에 제공된 SHA-256 체크섬의 유효성을 검사합니다.",
+      "installedDescription": "{{name}}는 마켓플레이스에서 설치되었습니다.",
+      "installFailedDescription": "{{name}}를 설치할 수 없습니다."
+    },
+    "docs": {
+      "eyebrow": "선적 서류 비치",
+      "document": "{{name}} · README.md"
+    },
+    "readme": {
+      "notFound": "README.md를 찾을 수 없습니다",
+      "notFoundDescription": "이 확장은 README.md 파일을 제공하지 않습니다."
+    },
+    "info": {
+      "eyebrow": "정보",
+      "noneSelected": "선택한 확장 프로그램 없음",
+      "emptyTitle": "확장 정보",
+      "emptyDescription": "메타데이터, 작업, 테마를 보려면 목록에서 항목을 선택하세요."
+    },
+    "details": {
+      "capabilities": "기능",
+      "title": "세부",
+      "identifier": "식별자",
+      "version": "버전",
+      "category": "범주",
+      "type": "유형",
+      "builtin": "내장",
+      "community": "지역 사회"
+    },
+    "themes": {
+      "contributed": "제공 테마({{count}})",
+      "extensionDisabled": "확장 프로그램이 비활성화되었습니다.",
+      "extensionDisabledNotice": "이 확장 프로그램은 비활성화되었습니다. 테마 중 하나를 적용하려면 활성화하세요.",
+      "apply": "테마 적용"
+    },
+    "toasts": {
+      "installed": "확장 프로그램이 설치됨",
+      "installFailed": "설치 실패",
+      "enabled": "확장 프로그램 활성화됨",
+      "disabled": "확장 프로그램이 비활성화되었습니다.",
+      "enabledDescription": "{{name}}가 활성화되었습니다.",
+      "disabledDescription": "{{name}}가 비활성화되었습니다.",
+      "actionFailed": "작업 실패",
+      "actionFailedDescription": "{{name}}의 상태를 변경할 수 없습니다.",
+      "themeReverted": "테마가 복원되었습니다.",
+      "themeRevertedDescription": "\"{{name}}\"가 비활성화되었기 때문에 테마가 \"최소\"로 변경되었습니다.",
+      "applyThemeFailed": "테마를 적용할 수 없습니다.",
+      "themeApplied": "테마 적용됨",
+      "themeAppliedDescription": "'{{name}}' 테마가 성공적으로 적용되었습니다.",
+      "applyThemeError": "테마를 적용하지 못했습니다.",
+      "applyThemeErrorDescription": "{{name}} 테마를 적용할 수 없습니다.",
+      "disabledThemeDescription": "'{{name}}' 확장 프로그램이 비활성화되어 '{{label}}' 테마를 적용할 수 없습니다."
+    },
+    "kind": {
+      "theme": "주제",
+      "feature": "특징",
+      "engine": "엔진"
+    },
+    "engineError": "활성화 실패",
+    "engineConflict": "동일한 ID의 내장 엔진과 충돌합니다.",
+    "engineDescription": "엔진 기여도: {{engines}}",
+    "engineInvalid": "엔진 사양이 잘못되었습니다.",
+    "sortLabel": "종류:",
+    "copyId": "신분증 복사",
+    "sort": {
+      "name": "이름",
+      "publisher": "발행자",
+      "version": "버전"
+    },
+    "enabled": "활성화됨",
+    "disabled": "장애가 있는",
+    "uninstall": "제거",
+    "uninstalling": "제거 중…",
+    "uninstalled": "확장 프로그램이 제거되었습니다.",
+    "uninstallFailed": "확장 프로그램을 제거하지 못했습니다.",
+    "copied": "신분증 복사됨",
+    "refresh": "새로 고치다",
+    "viewList": "목록 보기",
+    "viewGrid": "그리드 보기",
+    "sortDirection": "정렬 방향 전환",
+    "uninstallMenuLabel": "{{name}} 제거 옵션",
+    "installSpecificVersion": {
+      "action": "특정 버전을 설치하세요…",
+      "title": "특정 버전 설치 — {{name}}",
+      "description": "설치할 {{name}} 버전을 선택하세요.",
+      "noVersions": "{{name}}에는 다른 버전을 사용할 수 없습니다. 현재 버전({{version}})만 설치됩니다.",
+      "current": "설치됨",
+      "currentTag": "(현재의)",
+      "install": "설치하다",
+      "installing": "설치 중…",
+      "successTitle": "설치된 버전",
+      "successDescription": "{{name}} {{version}}가 설치되었습니다.",
+      "failedTitle": "버전을 설치하지 못했습니다.",
+      "failedDescription": "{{name}}를 설치할 수 없습니다.",
+      "preRelease": "사전 출시",
+      "searchPlaceholder": "설치할 버전 선택",
+      "listLabel": "사용 가능한 버전",
+      "loading": "버전 로드 중…",
+      "loadError": "버전을 로드할 수 없습니다.",
+      "retry": "다시 시도하세요",
+      "empty": "버전을 찾을 수 없습니다"
+    },
+    "sidebar": {
+      "searchPlaceholder": "Marketplace에서 검색 확장 프로그램",
+      "clearSearch": "명확한 결과",
+      "filter": "필터",
+      "installed": "설치됨",
+      "update": "업데이트",
+      "filterMenu": {
+        "featured": "추천",
+        "mcpServers": "MCP 서버",
+        "agentPlugins": "에이전트 플러그인",
+        "mostPopular": "가장 인기있는",
+        "recentlyPublished": "최근 게시됨",
+        "recommended": "추천",
+        "category": "범주",
+        "installed": "설치됨",
+        "updates": "업데이트",
+        "builtIn": "내장",
+        "enabled": "활성화됨",
+        "disabled": "장애가 있는",
+        "workspaceUnsupported": "지원되지 않는 작업공간",
+        "sortBy": "정렬 기준"
+      },
+      "moreActions": "보기 및 추가 작업...",
+      "empty": "확장 프로그램을 찾을 수 없습니다"
+    },
+    "detail": {
+      "rating": "평가 {{rating}}",
+      "disable": "장애를 입히다",
+      "enable": "할 수 있게 하다",
+      "moreOptions": "추가 옵션",
+      "autoUpdate": "자동 업데이트",
+      "gearMenu": "확장 설정",
+      "autoUpdateAllFromPublisher": "모두 자동 업데이트(게시자로부터)",
+      "copy": "복사",
+      "copyExtensionId": "확장 ID 복사",
+      "copyLink": "링크 복사",
+      "settings": "설정",
+      "tabDetails": "세부",
+      "tabFeatures": "특징",
+      "tabChangelog": "변경 내역",
+      "noReadme": "읽어보기가 없습니다.",
+      "noFeatures": "선언된 기능이 없습니다.",
+      "noChangelog": "변경 내역이 없습니다.",
+      "backToTop": "맨 위로 돌아가기",
+      "installation": "설치",
+      "identifier": "식별자",
+      "version": "버전",
+      "lastUpdated": "마지막 업데이트",
+      "size": "크기",
+      "marketplace": "시장",
+      "published": "게시됨",
+      "lastReleased": "마지막 출시",
+      "categories": "카테고리",
+      "resources": "자원",
+      "repository": "저장소",
+      "issues": "문제",
+      "license": "특허",
+      "update": "업데이트"
+    },
+    "uninstallDescription": "{{name}}를 제거하시겠습니까? 그러면 확장 파일이 제거됩니다.",
+    "uninstalledDescription": "{{name}} 확장 프로그램이 제거되었습니다."
+  },
+  "connections": {
+    "title": "사이",
+    "newConnection": "새로운 연결",
+    "searchPlaceholder": "이름, 호스트 또는 사용자로 검색...",
+    "searchLabel": "연결 검색",
+    "filtersButton": "필터",
+    "filtersDrawerDescription": "목록에 표시된 연결을 구체화합니다.",
+    "connectionTypeLabel": "연결 유형",
+    "sortByLabel": "정렬 기준",
+    "filterTypeLabel": "연결 유형 필터",
+    "filters": {
+      "all": "모두",
+      "ssh": "SSH",
+      "ssl": "SSL/TLS",
+      "direct": "직접"
+    },
+    "showing": "{{total}} 중 {{shown}} 표시 중",
+    "clearFilters": "필터 지우기",
+    "loading": "연결 로드 중...",
+    "loadErrorTitle": "연결을 로드하지 못했습니다.",
+    "loadErrorHint": "로컬 저장소를 확인하고 다시 시도하세요.",
+    "retry": "다시 시도하세요",
+    "empty": {
+      "noneTitle": "저장된 연결이 없습니다.",
+      "noneHint": "Rift를 시작하려면 첫 번째 연결을 만드세요.",
+      "filteredTitle": "연결을 찾을 수 없습니다.",
+      "filteredHint": "검색이나 필터를 조정하세요."
+    },
+    "createConnection": "연결 생성",
+    "sortLabel": "정렬 기준:",
+    "sort": {
+      "name": "이름",
+      "host": "주인",
+      "engine": "엔진"
+    },
+    "exportTooltip": "연결 내보내기(TOML)",
+    "importTooltip": "연결 가져오기(TOML)",
+    "moreActions": "추가 작업",
+    "importAction": "연결 가져오기",
+    "exportAction": "연결 내보내기",
+    "connected": "연결됨",
+    "saved": {
+      "connect": "연결하다",
+      "connectAria": "{{name}}에 연결",
+      "duplicate": "복제하다",
+      "delete": "삭제",
+      "sshConfigured": "SSH 터널이 구성됨",
+      "sslEnabled": "SSL/TLS 활성화됨"
+    },
+    "header": {
+      "newConnection": "새로운 연결",
+      "editingHint": "기존 구성 편집",
+      "newHint": "MySQL 데이터베이스, SSH 터널 및 SSL/TLS 구성",
+      "nova": "새로운",
+      "editing": "편집",
+      "unsaved": "저장되지 않음",
+      "newButton": "새로운"
+    },
+    "stepConnection": {
+      "title": "연결",
+      "description": "서버 식별 및 MySQL 자격 증명."
+    },
+    "validation": {
+      "invalidPort": "잘못된 포트",
+      "portInteger": "포트는 정수여야 합니다.",
+      "portRange": "포트는 1에서 65535 사이여야 합니다.",
+      "nameRequired": "이름을 입력하세요",
+      "hostRequired": "호스트를 입력하세요",
+      "usernameRequired": "사용자 이름을 입력하세요",
+      "invalidColor": "잘못된 색상",
+      "engineRequired": "엔진을 선택하세요",
+      "sshHostRequired": "SSH 호스트를 입력하세요",
+      "sshUsernameRequired": "SSH 사용자 이름을 입력하세요",
+      "sshPrivateKeyRequired": "개인 키 경로를 입력하세요."
+    },
+    "colors": {
+      "emerald": "에메랄드",
+      "skyBlue": "하늘색",
+      "indigo": "남빛",
+      "purple": "보라",
+      "rose": "분홍색",
+      "orange": "주황색",
+      "amber": "호박색",
+      "slate": "슬레이트"
+    },
+    "connection": {
+      "title": "연결",
+      "description": "MySQL 서버 식별 및 자격 증명.",
+      "nameLabel": "연결 이름 *",
+      "namePlaceholder": "예를 들어 AzerothCore 개발(로컬)",
+      "colorLabel": "컬러 태그",
+      "colorButton": "꼬리표",
+      "hostLabel": "호스트 / 주소 *",
+      "hostPlaceholder": "127.0.0.1 또는 로컬호스트",
+      "portLabel": "포트 *",
+      "userLabel": "사용자 *",
+      "userPlaceholder": "뿌리",
+      "passwordLabel": "비밀번호",
+      "passwordPlaceholder": "데이터베이스 비밀번호",
+      "passwordPlaceholderEdit": "(변경되지 않음 — 교체할 유형)",
+      "databaseLabel": "기본 데이터베이스(선택 사항)",
+      "databasePlaceholder": "예를 들어 acore_world",
+      "engineLabel": "엔진 *",
+      "engineInfoAria": "엔진에 대하여",
+      "engineHint": "쿼리되는 테이블/열을 정의합니다(예: item_template은 TC/AC/SF에 따라 다릅니다)."
+    },
+    "ssh": {
+      "title": "SSH 터널",
+      "description": "보안 SSH 연결을 통해 MySQL 트래픽을 라우팅합니다.",
+      "enableLabel": "SSH 터널 활성화",
+      "hostLabel": "SSH 호스트 *",
+      "hostPlaceholder": "ssh.myserver.com 또는 192.168.1.50",
+      "portLabel": "SSH 포트",
+      "userLabel": "SSH 사용자 *",
+      "userPlaceholder": "우분투 또는 루트",
+      "authMethodLabel": "인증 방법",
+      "authKey": "개인 키(파일)",
+      "authPassword": "SSH 비밀번호",
+      "keyLabel": "개인 키 경로",
+      "keyHint": "키 파일을 삭제하거나 클릭하여 선택하세요.",
+      "keyDescription": "형식: pem, 키 또는 확장자가 없는 파일",
+      "passphraseLabel": "키 비밀번호/패스프레이즈(옵션)",
+      "passphrasePlaceholder": "키에 암호가 없으면 비워 두세요.",
+      "sshPasswordLabel": "SSH 비밀번호",
+      "sshPasswordPlaceholder": "SSH 사용자 비밀번호"
+    },
+    "ssl": {
+      "title": "SSL/TLS",
+      "description": "TLS/SSL 인증서를 사용한 종단 간 암호화 연결입니다.",
+      "enableLabel": "SSL/TLS 암호화 활성화",
+      "caLabel": "CA 인증서(PEM)",
+      "caHint": "ca.pem을 삭제하거나 클릭하여 선택하세요.",
+      "caDescription": "공백 = 시스템 인증서",
+      "clientCertLabel": "클라이언트 인증서(client-cert.pem)",
+      "clientCertHint": "client-cert.pem을 삭제하거나 클릭하세요.",
+      "clientCertDescription": "상호 mTLS의 경우",
+      "clientKeyLabel": "클라이언트 개인 키(client-key.pem)",
+      "clientKeyHint": "client-key.pem을 삭제하거나 클릭하세요.",
+      "clientKeyDescription": "상호 mTLS의 경우",
+      "acceptInvalid": "자체 서명되었거나 유효하지 않은 인증서 수락(안전하지 않음 - 로컬 개발에만 해당)"
+    },
+    "test": {
+      "button": "연결 테스트",
+      "testing": "테스트 중...",
+      "successToast": "연결 성공!",
+      "successDescription": "{{host}}:{{port}}에 대한 연결이 설정되고 검증되었습니다.",
+      "failedToast": "연결 실패",
+      "hostRequiredToast": "호스트 필수",
+      "hostRequiredDescription": "MySQL 호스트 주소를 입력합니다.",
+      "okStatus": "연결됨 · {{ms}}ms · {{version}}",
+      "engineDetected": "감지된 엔진: {{engine}}",
+      "engineMismatch": "{{detected}}처럼 보입니다. 엔진을 바꾸나요?",
+      "useDetectedEngine": "감지된 엔진 사용",
+      "failedStatus": "실패: {{message}}"
+    },
+    "save": {
+      "button": "연결 저장",
+      "saving": "절약...",
+      "savedToast": "연결이 저장되었습니다",
+      "saveErrorToast": "저장 실패",
+      "saveConnect": "저장 및 연결",
+      "connecting": "연결 중...",
+      "connectedToast": "성공적으로 연결되었습니다!",
+      "connectedDescription": "\"{{name}}\"로 활성 세션이 설정되었습니다.",
+      "connectErrorToast": "연결 실패",
+      "savedDescription": "\"{{name}}\" 연결이 성공적으로 저장되었습니다."
+    },
+    "delete": {
+      "title": "연결 삭제",
+      "description": "'{{name}}' 연결을 삭제하시겠습니까? 저장된 키체인 자격 증명도 영구적으로 제거됩니다.",
+      "button": "삭제",
+      "cancel": "취소",
+      "deletedToast": "연결이 삭제되었습니다.",
+      "deletedDescription": "'{{name}}' 연결이 제거되었습니다.",
+      "errorToast": "삭제 실패"
+    },
+    "duplicate": {
+      "toast": "연결이 중복되었습니다.",
+      "description": "설정이 '{{name}}'에 복사되었습니다. 비밀번호를 입력하고 저장하세요.",
+      "copySuffix": "복사"
+    },
+    "dirty": {
+      "title": "저장되지 않은 변경사항",
+      "description": "양식에 저장되지 않은 변경사항이 있습니다. 삭제하고 계속하시겠습니까?",
+      "discard": "버리다",
+      "cancel": "취소"
+    },
+    "overwrite": {
+      "title": "연결 덮어쓰기",
+      "description": "이름이 '{{name}}'인 연결이 이미 존재합니다. 저장된 구성을 덮어쓰시겠습니까?",
+      "button": "덮어쓰기",
+      "cancel": "취소"
+    },
+    "preview": {
+      "title": "시사",
+      "aria": "연결 미리보기",
+      "untitled": "새로운 연결",
+      "dirty": "저장되지 않은 변경사항",
+      "clean": "모든 것이 저장되었습니다",
+      "urlLabel": "연결 문자열",
+      "copy": "URL 복사",
+      "copied": "복사되었습니다!",
+      "credentialsLabel": "자격증명 저장",
+      "keychainNote": "비밀번호는 OS 키체인에 저장됩니다. 내보내기에는 표시되거나 포함되지 않습니다.",
+      "shortcutsLabel": "단축키",
+      "shortcutSaveConnect": "저장하고 연결하세요",
+      "shortcutSave": "구하다",
+      "editingNote": "저장된 연결을 편집하고 있습니다. 저장하면 원래 이름이 유지됩니다.",
+      "shortcutConnectSelected": "연결이 선택됨",
+      "shortcutNew": "새로운 연결",
+      "shortcutSwitchWorkspace": "스위치 연결(작업 공간)"
+    },
+    "errorSummary": {
+      "title": "{{count}} 강조 표시된 필드 수정",
+      "subtitle": "계속하려면 위에 표시된 필드를 수정하세요."
+    },
+    "import": {
+      "tooltip": "연결 가져오기(TOML)",
+      "title": "연결 가져오기",
+      "successToast": "가져온 {{imported}} 연결",
+      "partialDescription": "{{skipped}}는 이미 존재하므로 건너뛰었습니다. {{invalid}} 잘못된 파일입니다.",
+      "errorToast": "가져오기 실패",
+      "invalidFile": "파일이 잘못되었습니다. 예상: [[connections]] 테이블이 포함된 TOML 파일."
+    },
+    "export": {
+      "tooltip": "연결 내보내기(TOML)",
+      "title": "연결 내보내기",
+      "successToast": "내보낸 {{count}} 연결",
+      "description": "비밀번호는 포함되지 않습니다(키체인에 보관됨).",
+      "errorToast": "내보내기 실패"
+    },
+    "lastUsedBadge": "마지막으로 사용됨",
+    "connectingTo": "{{name}}에 연결하는 중…",
+    "errorCategory": {
+      "timeout": "연결 시간이 초과되었습니다.",
+      "credentials": "인증 / 자격 증명 실패",
+      "ssh": "SSH 터널/호스트 키 오류",
+      "ssl": "SSL/TLS 연결 오류",
+      "network": "네트워크 오류/호스트에 연결할 수 없음",
+      "cancelled": "연결이 취소되었습니다.",
+      "unknown": "연결 실패"
+    },
+    "switch": {
+      "toastTitle": "세션이 종료되었습니다.",
+      "toastDescription": "계속하려면 다른 연결을 선택하거나 편집하세요."
+    },
+    "reconnect": {
+      "errorToast": "다시 연결하지 못했습니다."
+    },
+    "lostBanner": {
+      "title": "연결이 끊어졌습니다",
+      "description": "연결을 복원하려고 합니다. 편집 내용과 초안은 보존됩니다.",
+      "reconnectingTitle": "연결이 끊어졌습니다 — 다시 연결 중 ({{attempt}}/{{max}})…",
+      "exhaustedHint": "자동 재연결에 실패했습니다. 다시 연결하거나 연결을 해제하세요.",
+      "reconnect": "다시 연결",
+      "disconnect": "연결 해제"
+    },
+    "pendingQueries": {
+      "title": "진행 중인 쿼리",
+      "description": "이 연결에서 실행 중인 쿼리가 {{count}}개 있습니다. 취소하고 연결을 해제하시겠습니까?",
+      "confirm": "쿼리 취소 및 연결 해제"
+    },
+    "engineSelect": {
+      "title": "엔진",
+      "missingWarningTitle": "확장 프로그램이 비활성화되었거나 설치되지 않았습니다",
+      "missingWarningDesc": "이 연결의 \"{{engine}}\" 엔진이 비활성화되었거나 설치되지 않았습니다.",
+      "emptyTitle": "활성 엔진 없음",
+      "emptyAction": "확장 프로그램 관리",
+      "manage": "확장 프로그램 관리...",
+      "extension": "확장 프로그램",
+      "default": "기본값"
+    },
+    "settings": {
+      "title": "연결 환경설정",
+      "description": "Rift 시작 시 자동으로 다시 연결할지 선택합니다.",
+      "autoConnectTitle": "시작 시 자동 연결",
+      "autoConnectDescription": "앱이 열리면 즉시 선택한 저장된 연결에 연결합니다.",
+      "autoConnectTarget": "자동 연결할 연결",
+      "autoConnectTargetDescription": "Rift가 시작될 때 자동으로 열리는 연결입니다.",
+      "selectConnection": "연결 선택",
+      "noSavedConnections": "저장된 연결 없음"
+    }
+  },
+  "spellTooltip": {
+    "loading": "주문 로드 중...",
+    "notFound": "DBC/데이터베이스에서 주문 #{{id}}을(를) 찾을 수 없습니다",
+    "lookupError": "주문을 조회할 수 없습니다",
+    "meleeRange": "근접 사정거리",
+    "rangeMinMax": "사정거리 {{min}}–{{max}}야드",
+    "rangeMax": "사정거리 {{max}}야드",
+    "instant": "즉시 시전",
+    "castTime": "시전 시간 {{seconds}}초",
+    "cooldown": "재사용 대기시간 {{duration}}",
+    "duration": "지속시간",
+    "radius": "반경",
+    "radiusValue": "{{value}}야드",
+    "units": {
+      "sec": "{{value}}초",
+      "min": "{{value}}분",
+      "hr": "{{value}}시간"
+    },
+    "power": {
+      "mana": "마나",
+      "rage": "분노",
+      "focus": "집중",
+      "energy": "기력",
+      "runicPower": "룬 마력"
+    }
+  },
+  "itemTooltip": {
+    "loading": "아이템 로드 중...",
+    "notFound": "item_template에서 아이템 #{{id}}을(를) 찾을 수 없습니다",
+    "lookupError": "데이터베이스에서 아이템을 조회할 수 없습니다",
+    "heroic": "영웅",
+    "heroicWarforged": "영웅 전쟁벼림",
+    "itemLevel": "아이템 레벨 {{level}}",
+    "bonding": {
+      "1": "획득 시 귀속",
+      "2": "착용 시 귀속",
+      "3": "사용 시 귀속",
+      "4": "퀘스트 아이템",
+      "5": "퀘스트 아이템",
+      "account": "계정 귀속"
+    },
+    "unique": {
+      "unique": "고유 아이템",
+      "uniqueEquipped": "고유 장착 아이템"
+    },
+    "containerSlots": "{{count}}칸 가방",
+    "slots": {
+      "1": "머리",
+      "2": "목",
+      "3": "어깨",
+      "4": "속옷",
+      "5": "가슴",
+      "6": "허리",
+      "7": "다리",
+      "8": "발",
+      "9": "손목",
+      "10": "손",
+      "11": "손가락",
+      "12": "장신구",
+      "13": "한손 장비",
+      "14": "방패",
+      "15": "원거리 장비",
+      "16": "등",
+      "17": "양손 장비",
+      "18": "가방",
+      "19": "휘장",
+      "20": "가슴",
+      "21": "주장비",
+      "22": "보조장비",
+      "23": "보조장비",
+      "24": "탄약",
+      "25": "투척 무기",
+      "26": "원거리 장비",
+      "27": "화살통",
+      "28": "성물"
+    },
+    "subclasses": {
+      "0": {
+        "0": "소비용품",
+        "1": "물약",
+        "2": "비약",
+        "3": "영약",
+        "4": "두루마리",
+        "5": "음식과 음료",
+        "6": "아이템 강화",
+        "7": "붕대",
+        "8": "기타"
+      },
+      "1": {
+        "0": "가방",
+        "1": "영혼의 가방",
+        "2": "약초 가방",
+        "3": "마법부여 가방",
+        "4": "기계공학 가방",
+        "5": "보석 가방",
+        "6": "채광 가방",
+        "7": "가죽세공 가방",
+        "8": "주문각인 가방"
+      },
+      "2": {
+        "0": "도끼 (한손)",
+        "1": "도끼 (양손)",
+        "2": "활",
+        "3": "총",
+        "4": "둔기 (한손)",
+        "5": "둔기 (양손)",
+        "6": "장창",
+        "7": "도검 (한손)",
+        "8": "도검 (양손)",
+        "10": "지팡이",
+        "11": "특수 무기 (한손)",
+        "12": "특수 무기 (양손)",
+        "13": "장착 무기",
+        "14": "기타",
+        "15": "단검",
+        "16": "투척 무기",
+        "17": "창",
+        "18": "석궁",
+        "19": "마법봉",
+        "20": "낚싯대"
+      },
+      "3": {
+        "0": "붉은색",
+        "1": "푸른색",
+        "2": "노란색",
+        "3": "보라색",
+        "4": "녹색",
+        "5": "주황색",
+        "6": "얼개",
+        "7": "일반",
+        "8": "다색"
+      },
+      "4": {
+        "0": "기타",
+        "1": "천",
+        "2": "가죽",
+        "3": "사슬",
+        "4": "판금",
+        "6": "방패",
+        "7": "성서",
+        "8": "우상",
+        "9": "토템",
+        "10": "인장"
+      },
+      "5": {
+        "0": "재료"
+      },
+      "6": {
+        "2": "화살",
+        "3": "탄환"
+      },
+      "7": {
+        "0": "직업용품",
+        "1": "부품",
+        "2": "폭발물",
+        "3": "장치",
+        "4": "보석세공",
+        "5": "천",
+        "6": "가죽",
+        "7": "금속과 광물",
+        "8": "고기",
+        "9": "약초",
+        "10": "원소",
+        "11": "기타",
+        "12": "마법부여",
+        "13": "재료",
+        "14": "방어구 마법부여",
+        "15": "무기 마법부여"
+      },
+      "9": {
+        "0": "책",
+        "1": "가죽세공",
+        "2": "재봉술",
+        "3": "기계공학",
+        "4": "대장기술",
+        "5": "요리",
+        "6": "연금술",
+        "7": "응급치료",
+        "8": "마법부여",
+        "9": "낚시",
+        "10": "보석세공",
+        "11": "주문각인"
+      },
+      "11": {
+        "2": "화살통",
+        "3": "탄약 주머니"
+      },
+      "12": {
+        "0": "퀘스트"
+      },
+      "13": {
+        "0": "열쇠",
+        "1": "자물쇠 따개"
+      },
+      "14": {
+        "0": "영구"
+      },
+      "15": {
+        "0": "잡동사니",
+        "1": "재료",
+        "2": "애완동물",
+        "3": "축제",
+        "4": "기타",
+        "5": "탈것"
+      },
+      "17": {
+        "0": "전투 애완동물"
+      }
+    },
+    "schools": {
+      "0": "물리",
+      "1": "신성",
+      "2": "화염",
+      "3": "자연",
+      "4": "냉기",
+      "5": "암흑",
+      "6": "비전"
+    },
+    "weapon": {
+      "damage": "피해 {{min}} - {{max}}",
+      "damageSchool": "{{school}} 피해 {{min}} - {{max}}",
+      "secondaryDamage": "추가 {{school}} 피해 {{min}} - {{max}}",
+      "speed": "공격 속도 {{speed}}",
+      "dps": "(초당 공격력 {{dps}})"
+    },
+    "armor": "방어도 {{value}}",
+    "block": "피해 방어량 {{value}}",
+    "primaryStatFormat": "{{stat}} {{signed}}",
+    "primaryStats": {
+      "0": "마나",
+      "1": "생명력",
+      "3": "민첩성",
+      "4": "힘",
+      "5": "지능",
+      "6": "정신력",
+      "7": "체력"
+    },
+    "resistanceFormat": "{{school}} 저항력 +{{value}}",
+    "resistanceSchools": {
+      "holy_res": "신성",
+      "fire_res": "화염",
+      "nature_res": "자연",
+      "frost_res": "냉기",
+      "shadow_res": "암흑",
+      "arcane_res": "비전"
+    },
+    "ratings": {
+      "12": "착용 효과: 방어 숙련도가 {{value}}만큼 증가합니다.",
+      "13": "착용 효과: 회피 숙련도가 {{value}}만큼 증가합니다.",
+      "14": "착용 효과: 무기 막기 숙련도가 {{value}}만큼 증가합니다.",
+      "15": "착용 효과: 방패 막기 숙련도가 {{value}}만큼 증가합니다.",
+      "31": "착용 효과: 적중도가 {{value}}만큼 증가합니다.",
+      "32": "착용 효과: 치명타 및 극대화 적중도가 {{value}}만큼 증가합니다.",
+      "35": "착용 효과: 탄력도가 {{value}}만큼 증가합니다.",
+      "36": "착용 효과: 가속도가 {{value}}만큼 증가합니다.",
+      "37": "착용 효과: 숙련도가 {{value}}만큼 증가합니다.",
+      "38": "착용 효과: 전투력이 {{value}}만큼 증가합니다.",
+      "40": "착용 효과: 표범, 곰, 광포한 곰, 달빛야수 변신 시에만 전투력이 {{value}}만큼 증가합니다.",
+      "43": "착용 효과: 매 5초마다 {{value}}의 마나가 회복됩니다.",
+      "44": "착용 효과: 방어구 관통력이 {{value}}만큼 증가합니다.",
+      "45": "착용 효과: 주문력이 {{value}}만큼 증가합니다.",
+      "46": "착용 효과: 매 5초마다 {{value}}의 생명력이 회복됩니다.",
+      "47": "착용 효과: 주문 관통력이 {{value}}만큼 증가합니다.",
+      "48": "착용 효과: 방패의 피해 방어량이 {{value}}만큼 증가합니다.",
+      "49": "착용 효과: 특화도가 {{value}}만큼 증가합니다."
+    },
+    "sockets": {
+      "meta": "얼개 보석 홈",
+      "red": "붉은색 보석 홈",
+      "yellow": "노란색 보석 홈",
+      "blue": "푸른색 보석 홈",
+      "prismatic": "다색 보석 홈"
+    },
+    "socketBonus": "보석 장착 보너스: {{bonus}}",
+    "socketBonusId": "(보너스 #{{id}})",
+    "durability": "내구도 {{current}} / {{max}}",
+    "allowableClasses": "직업: {{list}}",
+    "classes": {
+      "1": "전사",
+      "2": "성기사",
+      "4": "사냥꾼",
+      "8": "도적",
+      "16": "사제",
+      "32": "죽음의 기사",
+      "64": "주술사",
+      "128": "마법사",
+      "256": "흑마법사",
+      "512": "수도사",
+      "1024": "드루이드"
+    },
+    "allowableRaces": "종족: {{list}}",
+    "races": {
+      "1": "인간",
+      "2": "오크",
+      "4": "드워프",
+      "8": "나이트 엘프",
+      "16": "언데드",
+      "32": "타우렌",
+      "64": "노움",
+      "128": "트롤",
+      "256": "고블린",
+      "512": "블러드 엘프",
+      "1024": "드레나이",
+      "2097152": "늑대인간",
+      "8388608": "판다렌",
+      "16777216": "판다렌 (얼라이언스)",
+      "33554432": "판다렌 (호드)"
+    },
+    "requiresSkill": "필요 숙련: {{skill}}",
+    "requiresSkillRank": "필요 숙련: {{skill}} ({{rank}})",
+    "skills": {
+      "43": "한손 도검류",
+      "44": "한손 도끼류",
+      "45": "활류",
+      "46": "총기류",
+      "54": "한손 둔기류",
+      "55": "양손 도검류",
+      "95": "방어 숙련",
+      "129": "응급치료",
+      "136": "지팡이류",
+      "160": "양손 둔기류",
+      "162": "맨손",
+      "164": "대장기술",
+      "165": "가죽세공",
+      "171": "연금술",
+      "172": "양손 도끼류",
+      "173": "단검류",
+      "176": "투척 무기류",
+      "182": "약초채집",
+      "185": "요리",
+      "186": "채광",
+      "197": "재봉술",
+      "202": "기계공학",
+      "226": "석궁류",
+      "228": "마법봉류",
+      "229": "장창류",
+      "293": "판금 갑옷",
+      "333": "마법부여",
+      "356": "낚시",
+      "393": "무두질",
+      "413": "사슬 갑옷",
+      "414": "가죽 갑옷",
+      "415": "천 갑옷",
+      "433": "방패",
+      "473": "장착 무기류",
+      "755": "보석세공",
+      "762": "타기",
+      "773": "주문각인"
+    },
+    "requiresLevel": "최소 요구 레벨 {{level}}",
+    "triggers": {
+      "use": "사용 효과: ",
+      "equip": "착용 효과: ",
+      "chanceOnHit": "발동 효과: ",
+      "soulstone": "영혼석: ",
+      "cast": "시전: ",
+      "learn": "습득: "
+    },
+    "spellCharges": " ({{count}}회 사용 가능)",
+    "spellCooldown": " (재사용 대기시간 {{seconds}}초)",
+    "spell": "주문 #{{id}}",
+    "itemSet": "세트: 아이템 세트 #{{id}}",
+    "itemSetNamed": "세트: {{name}}",
+    "sellPrice": "판매 가격:",
+    "noSellPrice": "판매 불가",
+    "money": {
+      "gold": "골드",
+      "silver": "실버",
+      "copper": "코퍼"
+    }
+  },
+  "templateSearch": {
+    "fields": {
+      "entry": "Entry",
+      "entryPlaceholder": "예: {{example}}",
+      "name": "이름",
+      "description": "설명",
+      "subname": "부제목",
+      "subnamePlaceholder": "크리처 부제목",
+      "title": "제목",
+      "scriptName": "ScriptName",
+      "scriptNamePlaceholder": "예: {{example}}"
+    },
+    "actions": {
+      "search": "검색",
+      "searching": "검색 중…",
+      "filters": "필터",
+      "goToConnections": "연결로 이동 →",
+      "retry": "다시 시도"
+    },
+    "states": {
+      "searchError": "검색 오류",
+      "noConnectionTitle": "활성 연결 없음",
+      "rangeResults": "총 {{total}}개 중 {{from}}–{{to}}",
+      "zeroResults": "총 {{total}}개 중 0개",
+      "searchToSeeResults": "결과를 보려면 검색하세요"
+    },
+    "pagination": {
+      "rowsPerPage": "페이지당 행 수",
+      "firstPage": "첫 페이지",
+      "previousPage": "이전 페이지",
+      "nextPage": "다음 페이지",
+      "lastPage": "마지막 페이지",
+      "page": "{{page}}페이지"
+    },
+    "filters": {
+      "all": "전체",
+      "allSubclasses": "모든 하위 분류",
+      "type": "유형",
+      "quality": "품질",
+      "class": "분류",
+      "subclass": "하위 분류",
+      "subclassSelectClassHint": "하위 분류로 필터링하려면 위에서 분류를 선택하세요.",
+      "subclassSelectedHint": "선택된 분류의 하위 분류 (예: 4 — 방어구).",
+      "inventoryType": "인벤토리 유형",
+      "itemLevel": "ItemLevel",
+      "itemLevelHint": "아이템 레벨로 제한하지 않으려면 비워 두세요.",
+      "minRequiredLevel": "최소 RequiredLevel",
+      "minRequiredLevelHint": "아이템의 최소 요구 레벨 (RequiredLevel). 비활성화하려면 비워 두세요.",
+      "min": "최소",
+      "max": "최대",
+      "rank": "등급",
+      "level": "레벨",
+      "creatureLevelHint": "크리처의 레벨 범위가 입력된 값과 겹치면 일치합니다.",
+      "questLevelHint": "레벨로 제한하지 않으려면 비워 두세요.",
+      "faction": "진영",
+      "factionHint": "`creature_template.faction`의 정확한 진영 ID (비활성화하려면 비워 두세요).",
+      "presence": "존재 여부",
+      "scriptOnly": "ScriptName 있는 항목만",
+      "aiOnly": "AIName 있는 항목만",
+      "scriptOrAiHint": "정의된 스크립트나 AI가 있는 레코드만 표시합니다.",
+      "scriptOnlyDesc": "정의된 ScriptName이 있는 레코드만 표시합니다.",
+      "hasDescription": "설명이 있는 항목만",
+      "scriptOrDescHint": "정의된 스크립트나 설명이 있는 레코드만 표시합니다.",
+      "displayId": "DisplayId",
+      "displayIdHint": "Display ID 부분 일치. 비활성화하려면 비워 두세요.",
+      "aiName": "AIName",
+      "aiNameHint": "AIName 부분 일치 또는 정의된 AI가 있는 레코드만 표시. 비활성화하려면 비워 두세요.",
+      "size": "크기",
+      "sizeHint": "gameobject_template의 `size`로 필터링합니다. 비활성화하려면 비워 두세요.",
+      "questChain": "연계 퀘스트",
+      "hasNextQuest": "연계 퀘스트에 포함",
+      "hasPreQuest": "선행 퀘스트 있음",
+      "questChainHint": "nextQuestId > 0 (다른 퀘스트로 이어짐) 및/또는 preQuestId > 0 (이전 퀘스트 필요).",
+      "minReward": "최소 보상",
+      "minRewardHint": "최소 코퍼 보상 (rewardMoney). 비활성화하려면 비워 두세요.",
+      "aria": {
+        "minItemLevel": "최소 아이템 레벨",
+        "maxItemLevel": "최대 아이템 레벨",
+        "minRequiredLevel": "최소 요구 레벨",
+        "displayId": "Display ID",
+        "minCreatureLevel": "최소 크리처 레벨",
+        "maxCreatureLevel": "최대 크리처 레벨",
+        "factionId": "진영 ID",
+        "minQuestLevel": "최소 퀘스트 레벨",
+        "maxQuestLevel": "최대 퀘스트 레벨",
+        "minRewardMoney": "최소 보상 금액 (코퍼)",
+        "aiName": "AI 이름",
+        "minSize": "최소 크기",
+        "maxSize": "최대 크기"
+      }
+    },
+    "entities": {
+      "items": {
+        "namePlaceholder": "아이템 이름",
+        "descriptionPlaceholder": "아이템 설명",
+        "drawerDescription": "표에 표시되는 아이템을 필터링합니다.",
+        "tableLabel": "아이템 템플릿 검색 결과",
+        "emptyTitle": "서버에서 아이템 검색",
+        "emptyCriteria": "최소 하나의 조건(entry, %name%, %description% 또는 %scriptname%)을 입력하고 <bold>검색</bold>을 클릭하세요.",
+        "searching": "아이템 검색 중...",
+        "noResults": "아이템을 찾을 수 없습니다. 필터를 조정하고 다시 시도하세요.",
+        "noConnectionDescription": "아이템을 검색하려면 연결 화면에서 서버에 연결하세요."
+      },
+      "creatures": {
+        "namePlaceholder": "이름",
+        "drawerDescription": "표에 표시되는 크리처를 필터링합니다.",
+        "tableLabel": "크리처 템플릿 검색 결과",
+        "emptyTitle": "서버에서 크리처 검색",
+        "emptyCriteria": "최소 하나의 조건(entry, %name%, %subname% 또는 %scriptname%)을 입력하고 <bold>검색</bold>을 클릭하세요.",
+        "searching": "크리처 검색 중...",
+        "noResults": "크리처를 찾을 수 없습니다. 필터를 조정하고 다시 시도하세요.",
+        "noConnectionDescription": "크리처를 검색하려면 연결 화면에서 서버에 연결하세요."
+      },
+      "quests": {
+        "titlePlaceholder": "퀘스트 제목",
+        "drawerDescription": "표에 표시되는 퀘스트를 필터링합니다.",
+        "tableLabel": "퀘스트 템플릿 검색 결과",
+        "emptyTitle": "서버에서 퀘스트 검색",
+        "emptyCriteria": "최소 하나의 조건(entry, %title%, %sortid%)을 입력하고 <bold>검색</bold>을 클릭하세요.",
+        "searching": "퀘스트 검색 중...",
+        "noResults": "퀘스트를 찾을 수 없습니다. 필터를 조정하고 다시 시도하세요.",
+        "noConnectionDescription": "퀘스트를 검색하려면 연결 화면에서 서버에 연결하세요."
+      },
+      "gameobjects": {
+        "namePlaceholder": "게임 오브젝트 이름",
+        "drawerDescription": "표에 표시되는 게임 오브젝트를 필터링합니다.",
+        "tableLabel": "GameObject 템플릿 검색 결과",
+        "emptyTitle": "서버에서 게임 오브젝트 검색",
+        "emptyCriteria": "최소 하나의 조건(entry, %name% 또는 %scriptname%)을 입력하고 <bold>검색</bold>을 클릭하세요.",
+        "searching": "게임 오브젝트 검색 중...",
+        "noResults": "게임 오브젝트를 찾을 수 없습니다. 필터를 조정하고 다시 시도하세요.",
+        "noConnectionDescription": "게임 오브젝트를 검색하려면 연결 화면에서 서버에 연결하세요."
+      }
+    }
+  },
+  "explorer": {
+    "title": "탐색기",
+    "subtitle": "빠른 생성, 최근 항목 및 초안",
+    "search": {
+      "typeLabel": "유형",
+      "placeholder": "ID 또는 이름으로 검색…",
+      "clear": "검색 지우기",
+      "idOrNameHint": "ID 또는 이름으로 검색 · Enter로 검색",
+      "allTypes": "전체 (편집 가능)",
+      "searching": "검색 중…",
+      "error": "검색 실패",
+      "noResults": "검색 결과가 없습니다",
+      "hint": "검색할 ID 또는 이름을 입력하세요",
+      "noConnection": "검색하려면 서버에 연결하세요",
+      "noEditor": "이 앱에는 {{type}} 전용 편집기가 없습니다",
+      "resultsCount": "결과 {{count}}개",
+      "sectionLabel": "탐색기"
+    },
+    "types": {
+      "item": "아이템",
+      "creature": "크리처",
+      "quest": "퀘스트",
+      "gameobject": "오브젝트",
+      "spell": "주문",
+      "loot": "전리품",
+      "gossip": "대화",
+      "smartai": "SmartAI"
+    },
+    "createNew": {
+      "title": "새로 만들기",
+      "shortcut": "새 {{type}} 만들기",
+      "nextFreeId": "추천 다음 사용 가능 ID",
+      "noConnection": "다음 사용 가능 ID를 추천받으려면 서버에 연결하세요",
+      "errorTitle": "생성할 수 없습니다"
+    },
+    "recents": {
+      "title": "최근 연 항목",
+      "empty": "최근 연 항목이 없습니다",
+      "emptyDescription": "연 항목이 빠른 접근을 위해 여기에 표시됩니다.",
+      "remove": "최근 항목에서 제거",
+      "clearAll": "모두 지우기",
+      "clearConfirmTitle": "최근 연 항목을 모두 지우시겠습니까?",
+      "clearConfirmDescription": "이 연결의 모든 최근 기록을 제거합니다. 초안에는 영향을 미치지 않습니다.",
+      "clearConfirmAction": "모두 지우기"
+    },
+    "drafts": {
+      "title": "대기 중인 초안",
+      "loading": "초안 로드 중...",
+      "empty": "대기 중인 초안이 없습니다",
+      "emptyDescription": "저장되지 않은 편집 초안이 여기에 나열됩니다.",
+      "restore": "복원",
+      "discard": "초안 삭제",
+      "newEntry": "신규",
+      "refresh": "새로고침"
+    },
+    "table": {
+      "name": "이름",
+      "type": "유형",
+      "entry": "Entry",
+      "opened": "열림",
+      "saved": "저장됨",
+      "actions": "작업"
+    },
+    "cards": {
+      "title": "편집기",
+      "item": {
+        "description": "템플릿 행, 전리품, 마법부여, 출처 및 지역화."
+      },
+      "creature": {
+        "description": "템플릿, 모델, 장비, 전리품, 상인 및 기술 전문가."
+      },
+      "quest": {
+        "description": "템플릿, 목표, 보상, 대화 및 POI."
+      },
+      "gameobject": {
+        "description": "템플릿, 데이터 필드, 전리품 및 퀘스트 연결."
+      },
+      "spell": {
+        "description": "ID 또는 이름으로 주문을 검색합니다 (DBC 기반 범위)."
+      },
+      "loot": {
+        "description": "전리품 템플릿 전반에서 전리품 참조 항목을 검색합니다."
+      },
+      "gossip": {
+        "description": "메뉴, 옵션, NPC 텍스트 및 브로드캐스트 텍스트."
+      },
+      "smartai": {
+        "description": "크리처, 오브젝트 또는 목록별 이벤트/액션 스크립트."
+      },
+      "waypoints": {
+        "description": "지도상의 스폰 및 SmartAI 웨이포인트 경로."
+      },
+      "conditions": {
+        "description": "퀘스트, 전리품 등을 위한 재사용 가능한 조건 그룹."
+      },
+      "history": {
+        "description": "이 연결에서 실행된 모든 구문."
+      }
+    },
+    "connection": {
+      "title": "연결",
+      "name": "이름",
+      "host": "호스트",
+      "database": "데이터베이스",
+      "engine": "엔진",
+      "environment": "환경",
+      "development": "개발",
+      "status": "상태"
+    },
+    "shortcuts": {
+      "title": "키보드 단축키",
+      "closeTab": "문서 탭 닫기",
+      "searchFocus": "검색창으로 이동",
+      "toggleSearch": "검색 패널 전환"
+    },
+    "pagination": {
+      "firstPage": "첫 페이지",
+      "previousPage": "이전 페이지",
+      "nextPage": "다음 페이지",
+      "lastPage": "마지막 페이지",
+      "page": "{{page}}페이지",
+      "pageOf": "{{page}} / {{total}}페이지"
+    }
+  },
+  "keyboardShortcuts": {
+    "title": "키보드 단축키",
+    "subtitle": "키보드 단축키를 등록하고 관리합니다.",
+    "searchPlaceholder": "단축키 검색…",
+    "searchLabel": "단축키 검색",
+    "noResults": "단축키를 찾을 수 없습니다.",
+    "addKeybinding": "단축키 추가",
+    "remove": "단축키 제거",
+    "removeShort": "제거",
+    "reset": "기본값으로 재설정",
+    "resetShort": "재설정",
+    "resetAll": "모두 재설정",
+    "recording": "키를 누르세요…",
+    "recordingHint": "원하는 키를 누르세요. Esc는 취소, Backspace는 지우기입니다.",
+    "unassigned": "지정되지 않음",
+    "defaultValue": "기본값: {{value}}",
+    "conflict": "충돌: {{names}}",
+    "groups": {
+      "app": "애플리케이션",
+      "navigation": "탐색",
+      "connection": "연결",
+      "edit": "편집",
+      "other": "기타"
+    },
+    "commands": {
+      "appReload": "앱 새로고침",
+      "appQuit": "종료",
+      "appFullscreen": "전체 화면 전환",
+      "appThemes": "색상 테마",
+      "navSettings": "설정",
+      "navExplorer": "탐색기",
+      "navExtensions": "확장 프로그램",
+      "navHistory": "쿼리 기록",
+      "navKeyboardShortcuts": "키보드 단축키",
+      "connectionSwitch": "연결 전환",
+      "commandPalette": "명령 팔레트",
+      "editUndo": "실행 취소",
+      "editRedo": "다시 실행"
+    },
+    "columns": {
+      "command": "명령",
+      "keybinding": "단축키"
+    }
+  },
+  "fieldHelp": {
+    "creature_template": {
+      "entry": {
+        "title": "entry",
+        "description": "이 크리처 템플릿을 식별하는 고유 기본 키입니다."
+      },
+      "difficulty_entry": {
+        "title": "difficulty_entry",
+        "description": "더 높은 던전/공격대 난이도(영웅 / 25인)에 사용되는 크리처 템플릿 entry입니다."
+      },
+      "killcredit": {
+        "title": "KillCredit",
+        "description": "이 크리처가 사망할 때 퀘스트 처치 인정을 함께 받는 크리처 템플릿 entry입니다."
+      },
+      "name": {
+        "title": "name",
+        "description": "크리처 머리 위와 툴팁에 표시되는 기본 이름입니다."
+      },
+      "subname": {
+        "title": "subname",
+        "description": "크리처 이름 아래 꺾쇠 괄호 안에 표시되는 선택적 칭호 또는 길드형 태그입니다."
+      },
+      "iconname": {
+        "title": "IconName",
+        "description": "크리처 위에 마우스를 올렸을 때 표시되는 커서 아이콘입니다 (예: Directions, Gunner, VehichleCursor, Attack)."
+      },
+      "gossip_menu_id": {
+        "title": "gossip_menu_id",
+        "description": "플레이어가 이 NPC와 대화할 때 표시되는 gossip_menu.MenuID 참조입니다 (Gossip npcflag 필요)."
+      },
+      "minlevel": {
+        "title": "minlevel",
+        "description": "크리처가 스폰될 수 있는 최소 레벨입니다."
+      },
+      "maxlevel": {
+        "title": "maxlevel",
+        "description": "크리처가 스폰될 수 있는 최대 레벨입니다 (minlevel과 maxlevel 사이에서 무작위 결정)."
+      },
+      "exp": {
+        "title": "exp",
+        "description": "기본 생명력/마나/피해 능력치에 사용되는 확장팩 테이블입니다 (0 = 오리지널, 1 = 불타는 성전, 2 = 리치 왕의 분노)."
+      },
+      "faction": {
+        "title": "faction",
+        "description": "적대감, 우호도 및 PvP 동작을 제어하는 FactionTemplate.dbc ID입니다."
+      },
+      "npcflag": {
+        "title": "npcflag",
+        "description": "상호작용 가능한 NPC 역할(대화, 퀘스트 제공자, 상인, 기술 전문가, 은행원 등)을 정의하는 비트마스크입니다."
+      },
+      "speed_walk": {
+        "title": "speed_walk",
+        "description": "걷기 이동 속도 배율입니다 (1.0 = 기본 2.5 yd/s)."
+      },
+      "speed_run": {
+        "title": "speed_run",
+        "description": "달리기 이동 속도 배율입니다 (1.14286 = 기본 8.0 yd/s)."
+      },
+      "speed_swim": {
+        "title": "speed_swim",
+        "description": "수영 이동 속도 배율입니다 (1.0 = 기본값)."
+      },
+      "speed_flight": {
+        "title": "speed_flight",
+        "description": "비행 이동 속도 배율입니다 (1.0 = 기본값)."
+      },
+      "detection_range": {
+        "title": "detection_range",
+        "description": "어그로/감지 반경(야드)입니다 (기본값 20)."
+      },
+      "scale": {
+        "title": "scale",
+        "description": "시각적 모델 크기 배율입니다 (0은 creature_model_info의 기본 모델 크기를 사용합니다)."
+      },
+      "rank": {
+        "title": "rank",
+        "description": "크리처 등급입니다 (0 = 일반, 1 = 정예, 2 = 희귀 정예, 3 = 우두머리, 4 = 희귀)."
+      },
+      "dmgschool": {
+        "title": "dmgschool",
+        "description": "근접 자동 공격의 피해 속성입니다 (0 = 물리, 1 = 신성, 2 = 화염, 3 = 자연, 4 = 냉기, 5 = 암흑, 6 = 비전)."
+      },
+      "damagemodifier": {
+        "title": "DamageModifier",
+        "description": "creature_classlevelstats의 기본 피해에 적용되는 배율입니다."
+      },
+      "baseattacktime": {
+        "title": "BaseAttackTime",
+        "description": "근접 공격 간격(밀리초)입니다 (일반적으로 2000 ms)."
+      },
+      "rangeattacktime": {
+        "title": "RangeAttackTime",
+        "description": "원거리 공격 간격(밀리초)입니다 (일반적으로 2000 ms)."
+      },
+      "basevariance": {
+        "title": "BaseVariance",
+        "description": "근접 공격의 피해 편차 계수입니다 (기본값 1.0)."
+      },
+      "rangevariance": {
+        "title": "RangeVariance",
+        "description": "원거리 공격의 피해 편차 계수입니다 (기본값 1.0)."
+      },
+      "unit_class": {
+        "title": "unit_class",
+        "description": "creature_classlevelstats와 함께 사용되는 기본 능력치 직업 템플릿입니다 (1 = 전사, 2 = 성기사, 4 = 도적, 8 = 마법사)."
+      },
+      "unit_flags": {
+        "title": "unit_flags",
+        "description": "전투 가능 여부, 면역, 대상 지정 불가 상태, PvP 플래그 등을 제어하는 UNIT_FLAG 비트마스크입니다."
+      },
+      "unit_flags2": {
+        "title": "unit_flags2",
+        "description": "보조 UNIT_FLAG2 비트마스크입니다 (죽은 척하기, 환영 복제, 강제 이동 등)."
+      },
+      "dynamicflags": {
+        "title": "dynamicflags",
+        "description": "동적 시각 플래그입니다 (전리품 가능, 유닛 추적, 선점, 사망 외형 등)."
+      },
+      "family": {
+        "title": "family",
+        "description": "야수/소환수의 먹이와 기술을 결정하는 CreatureFamily.dbc ID입니다 (늑대, 살쾡이, 곰 등)."
+      },
+      "trainer_type": {
+        "title": "trainer_type",
+        "description": "레거시 기술 전문가 유형입니다 (0 = 직업, 1 = 탈것, 2 = 전문 기술, 3 = 소환수)."
+      },
+      "trainer_race": {
+        "title": "trainer_race",
+        "description": "레거시 탈것 전문가의 종족 ID 제한입니다 (ChrRaces.dbc)."
+      },
+      "trainer_class": {
+        "title": "trainer_class",
+        "description": "레거시 직업 전문가의 직업 ID 제한입니다 (ChrClasses.dbc)."
+      },
+      "type": {
+        "title": "type",
+        "description": "CreatureType.dbc ID입니다 (1 = 야수, 2 = 용족, 3 = 악마, 6 = 언데드, 7 = 인간형 등)."
+      },
+      "type_flags": {
+        "title": "type_flags",
+        "description": "유형 동작을 제어하는 비트마스크입니다 (길들임 가능, 유령에게 보임, 우두머리 몹, 약초/채광/기계공학 전리품 등)."
+      },
+      "lootid": {
+        "title": "lootid",
+        "description": "크리처 처치 시 드롭되는 creature_loot_template.Entry 참조입니다."
+      },
+      "pickpocketloot": {
+        "title": "pickpocketloot",
+        "description": "도적의 훔치기로 획득 가능한 pickpocketing_loot_template.Entry 참조입니다."
+      },
+      "skinloot": {
+        "title": "skinloot",
+        "description": "무두질, 약초채집, 채광 또는 기계공학으로 획득 가능한 skinning_loot_template.Entry 참조입니다."
+      },
+      "resistance1": {
+        "title": "resistance1 (신성)",
+        "description": "크리처의 신성 마법 저항력입니다."
+      },
+      "resistance2": {
+        "title": "resistance2 (화염)",
+        "description": "크리처의 화염 마법 저항력입니다."
+      },
+      "resistance3": {
+        "title": "resistance3 (자연)",
+        "description": "크리처의 자연 마법 저항력입니다."
+      },
+      "resistance4": {
+        "title": "resistance4 (냉기)",
+        "description": "크리처의 냉기 마법 저항력입니다."
+      },
+      "resistance5": {
+        "title": "resistance5 (암흑)",
+        "description": "크리처의 암흑 마법 저항력입니다."
+      },
+      "resistance6": {
+        "title": "resistance6 (비전)",
+        "description": "크리처의 비전 마법 저항력입니다."
+      },
+      "spell": {
+        "title": "spell",
+        "description": "소환수, 현혹 대상 또는 탈것으로 제어될 때 이 크리처가 사용할 수 있는 주문 ID입니다."
+      },
+      "petspelldataid": {
+        "title": "PetSpellDataId",
+        "description": "사냥꾼/흑마법사 소환수의 기본 주문을 나열하는 CreatureSpellData.dbc ID입니다."
+      },
+      "vehicleid": {
+        "title": "VehicleId",
+        "description": "이 크리처를 탑승/제어 가능한 탈것으로 만드는 Vehicle.dbc ID입니다."
+      },
+      "mingold": {
+        "title": "mingold",
+        "description": "처치 시 드롭되는 최소 금액(코퍼)입니다 (0 = 최소 코퍼 없음)."
+      },
+      "maxgold": {
+        "title": "maxgold",
+        "description": "처치 시 드롭되는 최대 금액(코퍼)입니다 (0 = 돈을 드롭하지 않음)."
+      },
+      "ainame": {
+        "title": "AIName",
+        "description": "이 크리처가 사용하는 코어 AI 핸들러입니다 (예: SmartAI, NullAI, AggressorAI, PassiveAI)."
+      },
+      "movementtype": {
+        "title": "MovementType",
+        "description": "기본 이동 생성기입니다 (0 = 대기, 1 = 무작위 이동, 2 = 웨이포인트 이동)."
+      },
+      "inhabit_type": {
+        "title": "InhabitType",
+        "description": "허용되는 이동 매체 비트마스크입니다 (1 = 지상, 2 = 수중, 4 = 공중, 8 = 어디서나)."
+      },
+      "hoverheight": {
+        "title": "HoverHeight",
+        "description": "크리처가 공중에 떠 있을 때 지면으로부터의 높이(야드)입니다."
+      },
+      "healthmodifier": {
+        "title": "HealthModifier",
+        "description": "creature_classlevelstats의 기본 생명력에 적용되는 배율입니다."
+      },
+      "manamodifier": {
+        "title": "ManaModifier",
+        "description": "creature_classlevelstats의 기본 마나에 적용되는 배율입니다."
+      },
+      "armormodifier": {
+        "title": "ArmorModifier",
+        "description": "creature_classlevelstats의 기본 방어도에 적용되는 배율입니다."
+      },
+      "experiencemodifier": {
+        "title": "ExperienceModifier",
+        "description": "처치 시 획득하는 기본 경험치에 적용되는 배율입니다 (0 = 경험치 없음)."
+      },
+      "racialleader": {
+        "title": "RacialLeader",
+        "description": "크리처를 진영 종족 지도자로 표시합니다 (1 = 예, 0 = 아니요)."
+      },
+      "movementid": {
+        "title": "movementId",
+        "description": "사용자 지정 이동 애니메이션용 CreatureMovementInfo.dbc ID입니다."
+      },
+      "regenhealth": {
+        "title": "RegenHealth",
+        "description": "비전투 중 크리처가 생명력을 회복하는지 여부입니다 (1 = 예, 0 = 아니요)."
+      },
+      "mechanic_immune_mask": {
+        "title": "mechanic_immune_mask",
+        "description": "크리처가 면역인 주문 메커니즘 비트마스크입니다 (현혹, 공포, 기절, 속박, 침묵 등)."
+      },
+      "creatureimmunitiesid": {
+        "title": "CreatureImmunitiesId",
+        "description": "크리처 면역 데이터를 참조하는 선택적 면역 프로필 ID입니다."
+      },
+      "flags_extra": {
+        "title": "flags_extra",
+        "description": "특수 동작(트리거, 민간인, 경비병, 도발 면역, 던전 우두머리 등)을 제어하는 서버 측 비트마스크입니다."
+      },
+      "scriptname": {
+        "title": "ScriptName",
+        "description": "코어에서 이 크리처에 바인딩된 C++ 스크립트 이름입니다 (AIName보다 우선함)."
+      },
+      "verifiedbuild": {
+        "title": "VerifiedBuild",
+        "description": "이 행이 스니핑/검증된 클라이언트 빌드 번호입니다 (0 = 미검증, -1 = 사용자 지정/자리 표시자)."
+      },
+      "modelid": {
+        "title": "modelid",
+        "description": "크리처의 시각적 모델을 렌더링하는 데 사용되는 CreatureDisplayInfo.dbc 표시 ID입니다."
+      },
+      "questitem": {
+        "title": "questItem",
+        "description": "레거시 스키마에서 크리처의 툴팁/전리품 정보에 표시되는 퀘스트 아이템 entry입니다."
+      }
+    },
+    "item_template": {
+      "entry": {
+        "title": "entry",
+        "description": "이 아이템 템플릿을 식별하는 고유 기본 키입니다."
+      },
+      "class": {
+        "title": "class",
+        "description": "기본 아이템 분류입니다 (0 = 소비용품, 1 = 가방, 2 = 무기, 4 = 방어구, 12 = 퀘스트 등)."
+      },
+      "subclass": {
+        "title": "subclass",
+        "description": "분류에 따른 하위 분류입니다 (예: 도검, 도끼, 천, 판금, 물약)."
+      },
+      "soundoverridesubclass": {
+        "title": "SoundOverrideSubclass",
+        "description": "무기 타격 사운드 하위 분류를 재정의합니다 (-1 = 기본 하위 분류 사운드 사용)."
+      },
+      "name": {
+        "title": "name",
+        "description": "가방, 툴팁 및 대화 링크에 표시되는 아이템 이름입니다."
+      },
+      "displayid": {
+        "title": "displayid",
+        "description": "아이템의 아이콘과 3D 모델을 정의하는 ItemDisplayInfo.dbc ID입니다."
+      },
+      "quality": {
+        "title": "Quality",
+        "description": "아이템 등급 색상입니다 (0 = 하급, 1 = 일반, 2 = 고급, 3 = 희귀, 4 = 영웅, 5 = 전설, 6 = 유물, 7 = 계승)."
+      },
+      "flags": {
+        "title": "Flags",
+        "description": "아이템 속성(소환됨, 열 수 있음, 영웅, 고유 장착, 파티 전리품 등)을 제어하는 비트마스크입니다."
+      },
+      "flagsextra": {
+        "title": "FlagsExtra",
+        "description": "추가 비트마스크입니다 (호드/얼라이언스 전용, 입찰 불가, Battle.net 계정 귀속 등)."
+      },
+      "flagscustom": {
+        "title": "flagsCustom",
+        "description": "서버 측 사용자 지정 플래그입니다 (예: 실시간 지속시간, 퀘스트 상태 무시, 전리품 규칙 따름)."
+      },
+      "buycount": {
+        "title": "BuyCount",
+        "description": "상인에게서 구매할 때 클릭 한 번에 구매되는 묶음 수량입니다."
+      },
+      "buyprice": {
+        "title": "BuyPrice",
+        "description": "상인 구매 가격(코퍼)입니다 (100 = 1실버, 10000 = 1골드)."
+      },
+      "sellprice": {
+        "title": "SellPrice",
+        "description": "상인에게 판매할 때 받는 금액(코퍼)입니다 (0 = 판매 불가)."
+      },
+      "inventorytype": {
+        "title": "InventoryType",
+        "description": "아이템을 착용할 수 있는 장비 슬롯입니다 (0 = 장착 불가, 1 = 머리, 13 = 한손, 17 = 양손 등)."
+      },
+      "allowableclass": {
+        "title": "AllowableClass",
+        "description": "이 아이템을 사용/착용할 수 있는 직업 비트마스크입니다 (-1 = 모든 직업)."
+      },
+      "allowablerace": {
+        "title": "AllowableRace",
+        "description": "이 아이템을 사용/착용할 수 있는 종족 비트마스크입니다 (-1 = 모든 종족)."
+      },
+      "itemlevel": {
+        "title": "ItemLevel",
+        "description": "능력치 배분 및 요구사항에 사용되는 기본 아이템 레벨(iLvl)입니다."
+      },
+      "requiredlevel": {
+        "title": "RequiredLevel",
+        "description": "아이템을 착용하거나 사용하는 데 필요한 최소 캐릭터 레벨입니다."
+      },
+      "requiredskill": {
+        "title": "RequiredSkill",
+        "description": "이 아이템을 사용/착용하는 데 필요한 SkillLine.dbc ID입니다 (예: 기계공학, 타기)."
+      },
+      "requiredskillrank": {
+        "title": "RequiredSkillRank",
+        "description": "RequiredSkill에 필요한 최소 숙련도입니다."
+      },
+      "requiredspell": {
+        "title": "requiredspell",
+        "description": "이 아이템을 사용하기 위해 플레이어가 습득해야 하는 주문 ID입니다."
+      },
+      "requiredhonorrank": {
+        "title": "requiredhonorrank",
+        "description": "이 아이템을 사용하는 데 필요한 레거시 PvP 명예 계급입니다."
+      },
+      "requiredcityrank": {
+        "title": "RequiredCityRank",
+        "description": "사용되지 않는 레거시 도시 계급 요구사항입니다."
+      },
+      "requiredreputationfaction": {
+        "title": "RequiredReputationFaction",
+        "description": "플레이어가 RequiredReputationRank를 유지해야 하는 Faction.dbc ID입니다."
+      },
+      "requiredreputationrank": {
+        "title": "RequiredReputationRank",
+        "description": "RequiredReputationFaction에 필요한 최소 평판 등급입니다 (4 = 약간 우호적, 5 = 우호적, 6 = 매우 우호적, 7 = 확고한 동맹)."
+      },
+      "maxcount": {
+        "title": "maxcount",
+        "description": "플레이어가 한 번에 소유할 수 있는 최대 개수입니다 (0 = 무제한, 1 = 고유)."
+      },
+      "stackable": {
+        "title": "stackable",
+        "description": "단일 인벤토리 슬롯에 겹칠 수 있는 최대 개수입니다."
+      },
+      "containerslots": {
+        "title": "ContainerSlots",
+        "description": "이 아이템이 가방/보관함인 경우 제공하는 인벤토리 슬롯 수입니다."
+      },
+      "statscount": {
+        "title": "StatsCount",
+        "description": "활성 stat_type/stat_value 쌍의 개수입니다 (TrinityCore에서 사용; AzerothCore에서는 자동 계산)."
+      },
+      "stat_type": {
+        "title": "stat_type",
+        "description": "착용 시 부여되는 능력치 보너스 유형입니다 (힘, 민첩성, 체력, 지능, 치명타, 가속 등)."
+      },
+      "stat_value": {
+        "title": "stat_value",
+        "description": "해당 stat_type 보너스의 수치입니다."
+      },
+      "scalingstatdistribution": {
+        "title": "ScalingStatDistribution",
+        "description": "계승/성장형 아이템용 ScalingStatDistribution.dbc ID입니다."
+      },
+      "scalingstatvalue": {
+        "title": "ScalingStatValue",
+        "description": "ScalingStatValues.dbc의 어떤 컬럼을 이 아이템에 적용할지 선택하는 비트마스크입니다."
+      },
+      "dmg_min": {
+        "title": "dmg_min",
+        "description": "이 피해 구성요소의 타격당 최소 무기 피해입니다."
+      },
+      "dmg_max": {
+        "title": "dmg_max",
+        "description": "이 피해 구성요소의 타격당 최대 무기 피해입니다."
+      },
+      "dmg_type": {
+        "title": "dmg_type",
+        "description": "이 무기 피해 구성요소의 마법/물리 피해 속성입니다."
+      },
+      "armor": {
+        "title": "armor",
+        "description": "착용 시 부여되는 방어도 수치입니다."
+      },
+      "holy_res": {
+        "title": "holy_res",
+        "description": "착용 시 부여되는 추가 신성 마법 저항력입니다."
+      },
+      "fire_res": {
+        "title": "fire_res",
+        "description": "착용 시 부여되는 추가 화염 마법 저항력입니다."
+      },
+      "nature_res": {
+        "title": "nature_res",
+        "description": "착용 시 부여되는 추가 자연 마법 저항력입니다."
+      },
+      "frost_res": {
+        "title": "frost_res",
+        "description": "착용 시 부여되는 추가 냉기 마법 저항력입니다."
+      },
+      "shadow_res": {
+        "title": "shadow_res",
+        "description": "착용 시 부여되는 추가 암흑 마법 저항력입니다."
+      },
+      "arcane_res": {
+        "title": "arcane_res",
+        "description": "착용 시 부여되는 추가 비전 마법 저항력입니다."
+      },
+      "delay": {
+        "title": "delay",
+        "description": "무기 공격 속도(밀리초)입니다 (예: 2600 = 2.60초)."
+      },
+      "ammo_type": {
+        "title": "ammo_type",
+        "description": "원거리 무기가 소모하는 탄약 유형입니다 (0 = 없음, 2 = 화살, 3 = 탄환)."
+      },
+      "rangedmodrange": {
+        "title": "RangedModRange",
+        "description": "원거리 무기 사거리 보정값입니다 (활/총/석궁은 일반적으로 100)."
+      },
+      "spellid": {
+        "title": "spellid",
+        "description": "이 아이템이 시전하거나 발동하는 Spell.dbc ID입니다."
+      },
+      "spelltrigger": {
+        "title": "spelltrigger",
+        "description": "주문 발동 시점입니다 (0 = 사용, 1 = 착용 시, 2 = 발동 효과, 4 = 영혼석, 5 = 지연 없이 사용, 6 = 습득)."
+      },
+      "spellcharges": {
+        "title": "spellcharges",
+        "description": "소모되기 전 충전 횟수입니다 (0 = 무제한, 음수 = 충전 소진 시 아이템 파괴)."
+      },
+      "spellppmrate": {
+        "title": "spellppmRate",
+        "description": "발동 효과 주문의 분당 발동 횟수(PPM)입니다 (0 = 주문 기본 발동 확률 사용)."
+      },
+      "spellcooldown": {
+        "title": "spellcooldown",
+        "description": "이 주문의 재사용 대기시간(밀리초)입니다 (-1 = 주문 기본 재사용 대기시간 사용)."
+      },
+      "spellcategory": {
+        "title": "spellcategory",
+        "description": "카테고리 재사용 대기시간을 공유하는 SpellCategory.dbc ID입니다."
+      },
+      "spellcategorycooldown": {
+        "title": "spellcategorycooldown",
+        "description": "공유 카테고리 재사용 대기시간(밀리초)입니다 (-1 = 기본값 사용)."
+      },
+      "bonding": {
+        "title": "bonding",
+        "description": "귀속 동작입니다 (0 = 없음, 1 = 획득 시 귀속, 2 = 착용 시 귀속, 3 = 사용 시 귀속, 4 = 퀘스트 아이템)."
+      },
+      "description": {
+        "title": "description",
+        "description": "아이템 툴팁 하단에 표시되는 노란색 설명 텍스트입니다."
+      },
+      "pagetext": {
+        "title": "PageText",
+        "description": "읽을 수 있는 책, 편지 또는 두루마리용 page_text.ID 참조입니다."
+      },
+      "languageid": {
+        "title": "LanguageID",
+        "description": "PageText가 작성된 언어의 Languages.dbc ID입니다 (0 = 공용)."
+      },
+      "pagematerial": {
+        "title": "PageMaterial",
+        "description": "아이템을 읽을 때 배경 텍스처를 정의하는 PageTextMaterial.dbc ID입니다 (양피지, 돌, 대리석 등)."
+      },
+      "startquest": {
+        "title": "startquest",
+        "description": "플레이어가 이 아이템을 우클릭할 때 시작되는 퀘스트 ID(quest_template.ID)입니다."
+      },
+      "material": {
+        "title": "Material",
+        "description": "인벤토리에서 아이템을 옮길 때 재생되는 사운드를 제어하는 Material.dbc ID입니다."
+      },
+      "sheath": {
+        "title": "sheath",
+        "description": "캐릭터에 무기를 수납하는 위치입니다 (1 = 등 양손, 3 = 허리/옆구리, 4 = 방패 등)."
+      },
+      "randomproperty": {
+        "title": "RandomProperty",
+        "description": "무작위 속성/접미사 마법부여용 item_enchantment_template.entry 참조입니다 (RandomSuffix와 상호 배타적)."
+      },
+      "randomsuffix": {
+        "title": "RandomSuffix",
+        "description": "성장형 무작위 접미사용 item_enchantment_template.entry 참조입니다 (RandomProperty와 상호 배타적)."
+      },
+      "block": {
+        "title": "block",
+        "description": "착용 시 부여되는 방패 피해 방어량입니다."
+      },
+      "itemset": {
+        "title": "itemset",
+        "description": "이 아이템을 세트 보너스가 있는 방어구/무기 세트에 연결하는 ItemSet.dbc ID입니다."
+      },
+      "maxdurability": {
+        "title": "MaxDurability",
+        "description": "아이템의 최대 내구도입니다 (0 = 파괴 불가)."
+      },
+      "area": {
+        "title": "area",
+        "description": "이 아이템을 사용할 수 있는 지역을 제한하는 AreaTable.dbc ID입니다 (0 = 어디서나)."
+      },
+      "map": {
+        "title": "Map",
+        "description": "이 아이템을 사용할 수 있는 지도/인스턴스를 제한하는 Map.dbc ID입니다 (0 = 모든 지도)."
+      },
+      "bagfamily": {
+        "title": "BagFamily",
+        "description": "이 아이템을 보관할 수 있는 특수 가방을 정의하는 비트마스크입니다 (약초, 영혼의 조각, 채광, 보석 등)."
+      },
+      "totemcategory": {
+        "title": "TotemCategory",
+        "description": "이 아이템을 전문 기술 도구 또는 주술사 토템으로 표시하는 TotemCategory.dbc ID입니다."
+      },
+      "socketcolor": {
+        "title": "socketColor",
+        "description": "보석 홈 색상입니다 (1 = 얼개, 2 = 붉은색, 4 = 노란색, 8 = 푸른색)."
+      },
+      "socketcontent": {
+        "title": "socketContent",
+        "description": "내부 보석 홈 내용 필드입니다 (일반적으로 0)."
+      },
+      "socketbonus": {
+        "title": "socketBonus",
+        "description": "모든 보석 홈이 색상과 일치할 때 부여되는 SpellItemEnchantment.dbc ID입니다."
+      },
+      "gemproperties": {
+        "title": "GemProperties",
+        "description": "이 아이템 자체가 장착 가능한 보석일 때 사용되는 GemProperties.dbc ID입니다."
+      },
+      "requireddisenchantskill": {
+        "title": "RequiredDisenchantSkill",
+        "description": "이 아이템을 마력 추출하는 데 필요한 최소 마법부여 숙련도입니다 (-1 = 마력 추출 불가)."
+      },
+      "armordamagemodifier": {
+        "title": "ArmorDamageModifier",
+        "description": "더 이상 사용되지 않는 방어구 피해 보정 필드입니다."
+      },
+      "duration": {
+        "title": "duration",
+        "description": "임시 아이템의 유지 시간(초)입니다 (0 = 영구)."
+      },
+      "itemlimitcategory": {
+        "title": "ItemLimitCategory",
+        "description": "동일한 카테고리에서 착용/소지할 수 있는 아이템 수를 제한하는 ItemLimitCategory.dbc ID입니다."
+      },
+      "holidayid": {
+        "title": "HolidayId",
+        "description": "이 아이템을 특정 계절 세계 이벤트로 제한하는 Holidays.dbc ID입니다 (0 = 항상 사용 가능)."
+      },
+      "scriptname": {
+        "title": "ScriptName",
+        "description": "코어에서 이 아이템에 바인딩된 C++ 아이템 스크립트 이름입니다."
+      },
+      "disenchantid": {
+        "title": "DisenchantID",
+        "description": "마력 추출 시 드롭되는 재료를 정의하는 disenchant_loot_template.Entry 참조입니다."
+      },
+      "foodtype": {
+        "title": "FoodType",
+        "description": "사냥꾼 야수 먹이 카테고리입니다 (1 = 고기, 2 = 생선, 3 = 치즈, 4 = 빵, 5 = 버섯, 6 = 과일)."
+      },
+      "minmoneyloot": {
+        "title": "minMoneyLoot",
+        "description": "이 자물쇠 상자/보관함 아이템을 열 때 포함된 최소 코퍼입니다."
+      },
+      "maxmoneyloot": {
+        "title": "maxMoneyLoot",
+        "description": "이 자물쇠 상자/보관함 아이템을 열 때 포함된 최대 코퍼입니다."
+      },
+      "verifiedbuild": {
+        "title": "VerifiedBuild",
+        "description": "이 아이템 행이 스니핑/검증된 클라이언트 빌드 번호입니다."
+      },
+      "flags3": {
+        "title": "Flags3",
+        "description": "MoP 5.4.8 tertiary item bitmask (upgradable items, FFA loot, heirloom display, dual wield, etc.)."
+      },
+      "statscalingfactor": {
+        "title": "StatScalingFactor",
+        "description": "Float multiplier scaling item stat budget in Cataclysm/MoP."
+      },
+      "currencysubstitutionid": {
+        "title": "CurrencySubstitutionId",
+        "description": "Currency ID granted instead of this item when looted or rewarded (MoP 5.4.8)."
+      },
+      "currencysubstitutioncount": {
+        "title": "CurrencySubstitutionCount",
+        "description": "Amount of the substitution currency granted instead of this item."
+      },
+      "stat_unk1": {
+        "title": "stat_unk1_N (StatPercentEditor)",
+        "description": "Stat allocation weight used in MoP 5.4.8 to scale this stat dynamically by Item Level."
+      },
+      "stat_unk2": {
+        "title": "stat_unk2_N (SocketCostMultiplier)",
+        "description": "Socket budget penalty multiplier for this stat in MoP 5.4.8."
+      },
+      "unk430_1": {
+        "title": "unk430_1",
+        "description": "Float scaling/variance coefficient introduced in Cataclysm 4.3+ / MoP 5.4.8."
+      },
+      "unk430_2": {
+        "title": "unk430_2",
+        "description": "Secondary float scaling coefficient introduced in Cataclysm 4.3+ / MoP 5.4.8."
+      },
+      "lockid": {
+        "title": "lockid",
+        "description": "Lock.dbc entry required to open this item (used by lockboxes and locked containers)."
+      }
+    },
+    "quest_template": {
+      "id": {
+        "title": "ID",
+        "description": "이 퀘스트 템플릿을 식별하는 고유 기본 키입니다."
+      },
+      "questtype": {
+        "title": "QuestType",
+        "description": "퀘스트 수행/완료 방식입니다 (0 = 자동 완료, 1 = 비활성화, 2 = 일반)."
+      },
+      "questlevel": {
+        "title": "QuestLevel",
+        "description": "경험치 및 난이도 색상을 계산하는 데 사용되는 퀘스트 적정 레벨입니다 (-1 = 플레이어 레벨에 따라 조정)."
+      },
+      "minlevel": {
+        "title": "MinLevel",
+        "description": "이 퀘스트를 수락하는 데 필요한 최소 캐릭터 레벨입니다."
+      },
+      "questsortid": {
+        "title": "QuestSortID",
+        "description": "퀘스트 로그 카테고리입니다 (양수 = AreaTable.dbc 지역 ID, 음수 = -QuestSort.dbc ID)."
+      },
+      "zoneorsort": {
+        "title": "ZoneOrSort",
+        "description": "퀘스트 로그 카테고리입니다 (양수 = AreaTable.dbc 지역 ID, 음수 = -QuestSort.dbc ID)."
+      },
+      "questinfoid": {
+        "title": "QuestInfoID",
+        "description": "퀘스트 로그에 표시되는 QuestInfo.dbc 태그입니다 (파티, 던전, 공격대, 영웅, PvP 등)."
+      },
+      "suggestedgroupnum": {
+        "title": "SuggestedGroupNum",
+        "description": "퀘스트 로그에 표시되는 권장 파티 인원 수입니다."
+      },
+      "requiredfactionid": {
+        "title": "RequiredFactionId",
+        "description": "이 퀘스트를 수락하는 데 필요한 Faction.dbc ID입니다."
+      },
+      "requiredfactionvalue": {
+        "title": "RequiredFactionValue",
+        "description": "RequiredFactionId에 필요한 최소 평판 수치입니다."
+      },
+      "rewardnextquest": {
+        "title": "RewardNextQuest",
+        "description": "이 퀘스트 완료 시 완료 창에서 자동으로 제안되는 다음 퀘스트 ID입니다."
+      },
+      "rewardxpdifficulty": {
+        "title": "RewardXPDifficulty",
+        "description": "QuestLevel의 기본 경험치 보상을 결정하는 QuestXP.dbc 인덱스(0–8)입니다."
+      },
+      "rewardmoney": {
+        "title": "RewardMoney",
+        "description": "완료 시 보상받는 금액(코퍼)입니다 (음수 = 완료 시 금액 지불 필요)."
+      },
+      "rewardmoneydifficulty": {
+        "title": "RewardMoneyDifficulty",
+        "description": "최대 레벨에서 추가 골드 보상을 계산하는 데 사용되는 난이도 인덱스입니다."
+      },
+      "rewardspell": {
+        "title": "RewardSpell",
+        "description": "퀘스트 완료 시 플레이어에게 시전되거나 습득되는 주문 ID입니다."
+      },
+      "rewardhonor": {
+        "title": "RewardHonor",
+        "description": "퀘스트 완료 시 지급되는 고정 명예 점수입니다."
+      },
+      "rewardkillhonor": {
+        "title": "RewardKillHonor",
+        "description": "완료 시 지급되는 레벨 기반 명예 처치 명예 배율입니다."
+      },
+      "startitem": {
+        "title": "StartItem",
+        "description": "퀘스트 수락 시 플레이어의 인벤토리에 자동으로 지급되는 아이템 entry입니다."
+      },
+      "flags": {
+        "title": "Flags",
+        "description": "QUEST_FLAGS 비트마스크입니다 (생존 유지, 공유 가능, 일일, 주간, 자동 수락 등)."
+      },
+      "specialflags": {
+        "title": "SpecialFlags",
+        "description": "서버 측 퀘스트 특수 플래그입니다 (반복 가능, 외부 이벤트, 자동 수락, 탐험 등)."
+      },
+      "allowableraces": {
+        "title": "AllowableRaces",
+        "description": "이 퀘스트를 수락할 수 있는 종족 비트마스크입니다 (0 = 모든 종족)."
+      },
+      "timeallowed": {
+        "title": "TimeAllowed",
+        "description": "퀘스트 완료 제한 시간(초)입니다 (0 = 시간 제한 없음)."
+      },
+      "requiredplayerkills": {
+        "title": "RequiredPlayerKills",
+        "description": "이 PvP 퀘스트를 완료하는 데 필요한 적 플레이어 처치 수입니다."
+      },
+      "prevquestid": {
+        "title": "PrevQuestId",
+        "description": "이 퀘스트를 수행하기 전에 완료되어야 하는 선행 퀘스트 ID입니다 (음수면 진행 중이어야 함)."
+      },
+      "nextquestid": {
+        "title": "NextQuestId",
+        "description": "연계 퀘스트의 다음 퀘스트 ID입니다."
+      },
+      "exclusivegroup": {
+        "title": "ExclusiveGroup",
+        "description": "상호 배타적인 퀘스트를 그룹화합니다 (양수 = 하나만 완료 가능, 음수 = 모두 완료해야 함)."
+      },
+      "logtitle": {
+        "title": "LogTitle",
+        "description": "퀘스트 로그와 NPC 대화창에 표시되는 퀘스트 제목입니다."
+      },
+      "logdescription": {
+        "title": "LogDescription",
+        "description": "퀘스트 추적기와 퀘스트 로그 상단에 표시되는 짧은 목표 요약입니다."
+      },
+      "questdescription": {
+        "title": "QuestDescription",
+        "description": "퀘스트 수락 시와 퀘스트 로그에 표시되는 전체 이야기/설명입니다."
+      },
+      "areadescription": {
+        "title": "AreaDescription",
+        "description": "탐험/지역 트리거 목표를 완료할 때 표시되는 텍스트입니다."
+      },
+      "questcompletionlog": {
+        "title": "QuestCompletionLog",
+        "description": "모든 목표를 완료했을 때 퀘스트 로그에 표시되는 메시지입니다 (예: '...에게 돌아가십시오.')."
+      },
+      "objectivetext": {
+        "title": "ObjectiveText",
+        "description": "해당 RequiredNpcOrGo 목표에 대해 퀘스트 추적기에 표시되는 사용자 지정 텍스트입니다."
+      },
+      "requirednpcorgo": {
+        "title": "RequiredNpcOrGo",
+        "description": "처치하거나 상호작용할 대상입니다 (양수 = creature_template.entry, 음수 = -gameobject_template.entry)."
+      },
+      "requirednpcorgocount": {
+        "title": "RequiredNpcOrGoCount",
+        "description": "해당 RequiredNpcOrGo에 필요한 처치 또는 상호작용 횟수입니다."
+      },
+      "requireditemid": {
+        "title": "RequiredItemId",
+        "description": "퀘스트 완료를 위해 플레이어가 수집해 전달해야 하는 아이템 entry입니다."
+      },
+      "requireditemcount": {
+        "title": "RequiredItemCount",
+        "description": "해당 RequiredItemId의 필요 수량입니다."
+      },
+      "itemdrop": {
+        "title": "ItemDrop",
+        "description": "이 퀘스트 진행 중에만 드롭되는 퀘스트 전용 아이템 entry입니다 (목표에 직접 나열되지 않음)."
+      },
+      "itemdropquantity": {
+        "title": "ItemDropQuantity",
+        "description": "플레이어에게 드롭될 수 있는 ItemDrop의 최대 수량입니다."
+      },
+      "rewarditem": {
+        "title": "RewardItem",
+        "description": "퀘스트 완료 시 플레이어에게 확정 지급되는 보상 아이템 entry입니다."
+      },
+      "rewardamount": {
+        "title": "RewardAmount",
+        "description": "해당 확정 보상 RewardItem의 수량입니다."
+      },
+      "rewardchoiceitemid": {
+        "title": "RewardChoiceItemID",
+        "description": "완료 시 플레이어가 하나를 선택할 수 있는 선택 보상 아이템 entry입니다."
+      },
+      "rewardchoiceitemquantity": {
+        "title": "RewardChoiceItemQuantity",
+        "description": "해당 RewardChoiceItemID의 수량입니다."
+      },
+      "rewardfactionid": {
+        "title": "RewardFactionID",
+        "description": "이 퀘스트 완료 시 평판을 획득/손실하는 Faction.dbc ID입니다."
+      },
+      "rewardfactionvalue": {
+        "title": "RewardFactionValue",
+        "description": "평판 수치를 위한 QuestFactionReward.dbc 인덱스입니다 (코어에 따라 직접 값일 수 있음)."
+      },
+      "rewardfactionoverride": {
+        "title": "RewardFactionOverride",
+        "description": "100분의 1 단위의 명시적 평판 재정의값입니다 (예: 25000 = +250 평판, 0이 아니면 RewardFactionValue를 대체)."
+      },
+      "rewardtitle": {
+        "title": "RewardTitle",
+        "description": "퀘스트 완료 시 플레이어에게 수여되는 CharTitles.dbc 칭호 ID입니다."
+      },
+      "rewardtalents": {
+        "title": "RewardTalents",
+        "description": "퀘스트 완료 시 지급되는 추가 특성 포인트입니다 (예: 죽음의 기사 시작 퀘스트)."
+      },
+      "rewardarenapoints": {
+        "title": "RewardArenaPoints",
+        "description": "퀘스트 완료 시 지급되는 투기장 점수입니다."
+      }
+    },
+    "gameobject_template": {
+      "entry": {
+        "title": "entry",
+        "description": "이 gameobject 템플릿을 식별하는 고유 기본 키입니다."
+      },
+      "type": {
+        "title": "type",
+        "description": "동작과 Data0–Data23의 의미를 결정하는 GameObject 유형입니다 (0 = 문, 2 = 퀘스트 제공자, 3 = 상자, 10 = Goober 등)."
+      },
+      "displayid": {
+        "title": "displayId",
+        "description": "3D 모델, 충돌 및 애니메이션을 정의하는 GameObjectDisplayInfo.dbc ID입니다."
+      },
+      "name": {
+        "title": "name",
+        "description": "툴팁과 상호작용 텍스트에 표시되는 gameobject 이름입니다."
+      },
+      "iconname": {
+        "title": "IconName",
+        "description": "오브젝트 위에 마우스를 올렸을 때 표시되는 커서 아이콘입니다 (예: Interact, LootAll, Speak, Taxi, Repair)."
+      },
+      "castbarcaption": {
+        "title": "castBarCaption",
+        "description": "이 오브젝트와 상호작용하거나 열 때 플레이어의 시전 바에 표시되는 텍스트입니다."
+      },
+      "unk1": {
+        "title": "unk1",
+        "description": "클라이언트로 전송되는 알 수 없는/사용되지 않는 문자열 필드입니다."
+      },
+      "size": {
+        "title": "size",
+        "description": "gameobject 모델의 시각적 크기 배율입니다 (1.0 = 기본 크기)."
+      },
+      "data": {
+        "title": "Data",
+        "description": "선택한 GameObject 유형에 따라 의미가 달라지는 유형별 매개변수입니다 (예: Lock ID, Loot ID, Spell ID, Quest ID)."
+      },
+      "ainame": {
+        "title": "AIName",
+        "description": "이 gameobject가 사용하는 코어 AI 핸들러입니다 (예: SmartGameObjectAI)."
+      },
+      "scriptname": {
+        "title": "ScriptName",
+        "description": "코어에서 이 gameobject에 바인딩된 C++ 스크립트 이름입니다."
+      },
+      "faction": {
+        "title": "faction",
+        "description": "인라인 애드온 엔진용 FactionTemplate.dbc ID입니다 (어느 진영이 상호작용하거나 함정 공격을 받는지 제어)."
+      },
+      "flags": {
+        "title": "flags",
+        "description": "GO_FLAG 비트마스크입니다 (사용 중, 잠김, 대상 지정 불가, 사라지지 않음, 발동됨 등)."
+      },
+      "questitem": {
+        "title": "QuestItem",
+        "description": "퀘스트 툴팁 표시를 위해 이 gameobject에 연결된 퀘스트 아이템 entry입니다."
+      },
+      "unkint32": {
+        "title": "unkInt32",
+        "description": "알 수 없는/엔진 전용 32비트 정수 필드입니다."
+      }
+    }
+  },
+  "enums": {
+    "damageSchool": {
+      "0": "물리",
+      "1": "신성",
+      "2": "화염",
+      "3": "자연",
+      "4": "냉기",
+      "5": "암흑",
+      "6": "비전"
+    },
+    "creatureRank": {
+      "0": "일반",
+      "1": "정예",
+      "2": "희귀 정예",
+      "3": "우두머리",
+      "4": "희귀"
+    },
+    "creatureUnitClass": {
+      "1": "전사",
+      "2": "성기사",
+      "4": "도적",
+      "8": "마법사"
+    },
+    "creatureMovementType": {
+      "0": "대기",
+      "1": "무작위",
+      "2": "웨이포인트"
+    },
+    "creatureType": {
+      "0": "없음",
+      "1": "야수",
+      "2": "용족",
+      "3": "악마",
+      "4": "정령",
+      "5": "거인",
+      "6": "언데드",
+      "7": "인간형",
+      "8": "동물",
+      "9": "기계",
+      "10": "미지정",
+      "11": "토템",
+      "12": "비전투 애완동물",
+      "13": "가스 구름"
+    },
+    "itemQuality": {
+      "0": "하급",
+      "1": "일반",
+      "2": "고급",
+      "3": "희귀",
+      "4": "영웅",
+      "5": "전설",
+      "6": "유물",
+      "7": "계승"
+    },
+    "itemBonding": {
+      "0": "귀속 없음",
+      "1": "획득 시 귀속",
+      "2": "착용 시 귀속",
+      "3": "사용 시 귀속",
+      "4": "퀘스트 아이템",
+      "5": "퀘스트 아이템 1"
+    },
+    "itemSocketColor": {
+      "0": "없음",
+      "1": "얼개",
+      "2": "붉은색",
+      "4": "노란색",
+      "8": "푸른색"
+    },
+    "itemFoodType": {
+      "0": "없음",
+      "1": "고기",
+      "2": "생선",
+      "3": "치즈",
+      "4": "빵",
+      "5": "버섯",
+      "6": "과일",
+      "7": "날고기",
+      "8": "날생선"
+    },
+    "itemAmmoType": {
+      "0": "없음",
+      "2": "화살",
+      "3": "탄환"
+    },
+    "itemSpellTrigger": {
+      "0": "사용",
+      "1": "착용 시",
+      "2": "발동 효과",
+      "4": "영혼석",
+      "5": "지연 없이 사용",
+      "6": "주문 ID 습득"
+    },
+    "questType": {
+      "0": "자동 완료",
+      "1": "비활성화",
+      "2": "일반"
+    },
+    "classes": {
+      "WARRIOR": "전사",
+      "PALADIN": "성기사",
+      "HUNTER": "사냥꾼",
+      "ROGUE": "도적",
+      "PRIEST": "사제",
+      "DEATH_KNIGHT": "죽음의 기사",
+      "SHAMAN": "주술사",
+      "MAGE": "마법사",
+      "WARLOCK": "흑마법사",
+      "DRUID": "드루이드",
+      "MONK": "수도사"
+    },
+    "races": {
+      "HUMAN": "인간",
+      "ORC": "오크",
+      "DWARF": "드워프",
+      "NIGHT_ELF": "나이트 엘프",
+      "UNDEAD": "언데드",
+      "TAUREN": "타우렌",
+      "GNOME": "노움",
+      "TROLL": "트롤",
+      "GOBLIN": "고블린",
+      "BLOOD_ELF": "블러드 엘프",
+      "DRAENEI": "드레나이",
+      "WORGEN": "늑대인간",
+      "PANDAREN_NEUTRAL": "판다렌",
+      "PANDAREN_ALLIANCE": "판다렌 (얼라이언스)",
+      "PANDAREN_HORDE": "판다렌 (호드)"
+    },
+    "allowableClass": {
+      "WARRIOR": "전사",
+      "PALADIN": "성기사",
+      "HUNTER": "사냥꾼",
+      "ROGUE": "도적",
+      "PRIEST": "사제",
+      "DEATH_KNIGHT": "죽음의 기사",
+      "SHAMAN": "주술사",
+      "MAGE": "마법사",
+      "WARLOCK": "흑마법사",
+      "DRUID": "드루이드"
+    },
+    "allowableRace": {
+      "HUMAN": "인간",
+      "ORC": "오크",
+      "DWARF": "드워프",
+      "NIGHT_ELF": "나이트 엘프",
+      "UNDEAD": "언데드",
+      "TAUREN": "타우렌",
+      "GNOME": "노움",
+      "TROLL": "트롤",
+      "BLOOD_ELF": "블러드 엘프",
+      "DRAENEI": "드레나이"
+    },
+    "presets": {
+      "allClasses": "모든 직업",
+      "alliance": "얼라이언스",
+      "horde": "호드",
+      "allRaces": "모든 종족"
+    },
+    "itemClass": {
+      "0": "소비용품",
+      "1": "가방",
+      "2": "무기",
+      "3": "보석",
+      "4": "방어구",
+      "5": "재료",
+      "6": "투사체",
+      "7": "직업용품",
+      "8": "일반 (사용 안 함)",
+      "9": "조제법",
+      "10": "화폐 (사용 안 함)",
+      "11": "화살통",
+      "12": "퀘스트",
+      "13": "열쇠",
+      "14": "영구 (사용 안 함)",
+      "15": "기타",
+      "16": "문양"
+    },
+    "itemInventoryType": {
+      "0": "장착 불가",
+      "1": "머리",
+      "2": "목",
+      "3": "어깨",
+      "4": "속옷",
+      "5": "가슴",
+      "6": "허리",
+      "7": "다리",
+      "8": "발",
+      "9": "손목",
+      "10": "손",
+      "11": "손가락",
+      "12": "장신구",
+      "13": "한손 장비",
+      "14": "방패",
+      "15": "원거리 장비",
+      "16": "등",
+      "17": "양손 장비",
+      "18": "가방",
+      "19": "휘장",
+      "20": "로브",
+      "21": "주장비",
+      "22": "보조장비",
+      "23": "보조장비 (책)",
+      "24": "탄약",
+      "25": "투척 무기",
+      "26": "원거리 장비 (우)",
+      "27": "화살통",
+      "28": "성물"
+    },
+    "itemMaterial": {
+      "0": "미정의",
+      "1": "금속",
+      "2": "목재",
+      "3": "액체",
+      "4": "보석",
+      "5": "사슬",
+      "6": "판금",
+      "7": "천",
+      "8": "가죽",
+      "-1": "소비용품"
+    },
+    "itemSheath": {
+      "0": "없음",
+      "1": "양손 무기",
+      "2": "지팡이",
+      "3": "한손 무기",
+      "4": "방패",
+      "5": "마법부여 막대",
+      "6": "보조장비"
+    },
+    "questInfo": {
+      "0": "일반",
+      "1": "파티",
+      "21": "생활",
+      "41": "PvP",
+      "62": "공격대",
+      "81": "던전",
+      "82": "세계 이벤트",
+      "83": "전설",
+      "84": "호위",
+      "85": "영웅",
+      "88": "공격대 (10인)",
+      "89": "공격대 (25인)"
+    },
+    "itemSubclass": {
+      "0": {
+        "0": "소비용품",
+        "1": "물약",
+        "2": "비약",
+        "3": "영약",
+        "4": "두루마리",
+        "5": "음식과 음료",
+        "6": "아이템 강화",
+        "7": "붕대",
+        "8": "기타"
+      },
+      "1": {
+        "0": "가방",
+        "1": "영혼의 가방",
+        "2": "약초 가방",
+        "3": "마법부여 가방",
+        "4": "기계공학 가방",
+        "5": "보석 가방",
+        "6": "채광 가방",
+        "7": "가죽세공 가방",
+        "8": "주문각인 가방"
+      },
+      "2": {
+        "0": "한손 도끼류",
+        "1": "양손 도끼류",
+        "2": "활류",
+        "3": "총기류",
+        "4": "한손 둔기류",
+        "5": "양손 둔기류",
+        "6": "장창류",
+        "7": "한손 도검류",
+        "8": "양손 도검류",
+        "9": "사용 안 함",
+        "10": "지팡이류",
+        "11": "특수 무기",
+        "12": "특수 무기",
+        "13": "장착 무기류",
+        "14": "기타",
+        "15": "단검류",
+        "16": "투척 무기",
+        "17": "창류",
+        "18": "석궁류",
+        "19": "마법봉류",
+        "20": "낚싯대"
+      },
+      "3": {
+        "0": "붉은색",
+        "1": "푸른색",
+        "2": "노란색",
+        "3": "보라색",
+        "4": "녹색",
+        "5": "주황색",
+        "6": "얼개",
+        "7": "일반",
+        "8": "다색"
+      },
+      "4": {
+        "0": "기타",
+        "1": "천",
+        "2": "가죽",
+        "3": "사슬",
+        "4": "판금",
+        "5": "버클러 (사용 안 함)",
+        "6": "방패",
+        "7": "성서",
+        "8": "우상",
+        "9": "토템",
+        "10": "인장"
+      },
+      "5": {
+        "0": "재료"
+      },
+      "6": {
+        "0": "마법봉 (사용 안 함)",
+        "1": "볼트 (사용 안 함)",
+        "2": "화살",
+        "3": "탄환",
+        "4": "투척 무기 (사용 안 함)"
+      },
+      "7": {
+        "0": "직업용품",
+        "1": "부품",
+        "2": "폭발물",
+        "3": "장치",
+        "4": "보석세공",
+        "5": "천",
+        "6": "가죽",
+        "7": "금속과 광물",
+        "8": "고기",
+        "9": "약초",
+        "10": "원소",
+        "11": "기타",
+        "12": "마법부여",
+        "13": "재료",
+        "14": "방어구 마법부여",
+        "15": "무기 마법부여"
+      },
+      "8": {
+        "0": "일반 (사용 안 함)"
+      },
+      "9": {
+        "0": "책",
+        "1": "가죽세공",
+        "2": "재봉술",
+        "3": "기계공학",
+        "4": "대장기술",
+        "5": "요리",
+        "6": "연금술",
+        "7": "응급치료",
+        "8": "마법부여",
+        "9": "낚시",
+        "10": "보석세공",
+        "11": "주문각인"
+      },
+      "10": {
+        "0": "화폐 (사용 안 함)"
+      },
+      "11": {
+        "0": "화살통 (사용 안 함)",
+        "1": "화살통 (사용 안 함)",
+        "2": "화살통",
+        "3": "탄약 주머니"
+      },
+      "12": {
+        "0": "퀘스트"
+      },
+      "13": {
+        "0": "열쇠",
+        "1": "자물쇠 따개"
+      },
+      "14": {
+        "0": "영구"
+      },
+      "15": {
+        "0": "잡동사니",
+        "1": "재료",
+        "2": "애완동물",
+        "3": "축제",
+        "4": "기타",
+        "5": "탈것"
+      },
+      "16": {
+        "1": "전사",
+        "2": "성기사",
+        "3": "사냥꾼",
+        "4": "도적",
+        "5": "사제",
+        "6": "죽음의 기사",
+        "7": "주술사",
+        "8": "마법사",
+        "9": "흑마법사",
+        "11": "드루이드"
+      }
+    },
+    "itemStatType": {
+      "0": "마나",
+      "1": "생명력",
+      "3": "민첩성",
+      "4": "힘",
+      "5": "지능",
+      "6": "정신력",
+      "7": "체력",
+      "12": "방어 숙련도",
+      "13": "회피 숙련도",
+      "14": "무기 막기 숙련도",
+      "15": "방패 막기 숙련도",
+      "16": "근접 적중도",
+      "17": "원거리 적중도",
+      "18": "주문 적중도",
+      "19": "근접 치명타 적중도",
+      "20": "원거리 치명타 적중도",
+      "21": "주문 극대화 적중도",
+      "22": "근접 공격 회피",
+      "23": "원거리 공격 회피",
+      "24": "주문 적중 회피",
+      "25": "근접 치명타 회피",
+      "26": "원거리 치명타 회피",
+      "27": "주문 극대화 회피",
+      "28": "근접 가속도",
+      "29": "원거리 가속도",
+      "30": "주문 가속도",
+      "31": "적중도",
+      "32": "치명타 및 극대화 적중도",
+      "33": "적중 회피 숙련도",
+      "34": "치명타 회피 숙련도",
+      "35": "탄력도",
+      "36": "가속도",
+      "37": "숙련도",
+      "38": "전투력",
+      "39": "원거리 전투력",
+      "40": "야성 전투력",
+      "41": "주문 치유량",
+      "42": "주문 공격력",
+      "43": "마나 회복",
+      "44": "방어구 관통력",
+      "45": "주문력",
+      "46": "생명력 회복",
+      "47": "주문 관통력",
+      "48": "피해 방어량"
+    },
+    "itemLanguage": {
+      "0": "공용",
+      "1": "오크어",
+      "2": "다르나서스어",
+      "3": "타우렌어",
+      "6": "드워프어",
+      "7": "공용어",
+      "8": "악마어",
+      "9": "티탄어",
+      "10": "탈라스어",
+      "11": "용어",
+      "12": "칼리마그어",
+      "13": "노움어",
+      "14": "트롤어",
+      "33": "포세이큰어",
+      "35": "드레나이어",
+      "36": "좀비어",
+      "37": "노움 2진수",
+      "38": "고블린 2진수",
+      "39": "늑대인간어",
+      "40": "고블린어",
+      "42": "판다렌어 (중립)",
+      "43": "판다렌어 (얼라이언스)",
+      "44": "판다렌어 (호드)",
+      "168": "리키툰어"
+    },
+    "itemPageMaterial": {
+      "0": "없음",
+      "1": "양피지",
+      "2": "돌",
+      "3": "대리석",
+      "4": "은",
+      "5": "청동",
+      "6": "발렌타인",
+      "7": "일리단"
+    },
+    "itemLimitCategory": {
+      "0": "없음",
+      "3": "생명석",
+      "10": "마나석"
+    },
+    "smartEventFlags": {
+      "NOT_REPEATABLE": "반복 불가",
+      "DIFFICULTY_0": "난이도 0",
+      "DIFFICULTY_1": "난이도 1",
+      "DIFFICULTY_2": "난이도 2",
+      "DIFFICULTY_3": "난이도 3",
+      "DEBUG_ONLY": "디버그 전용",
+      "DONT_RESET": "초기화 안 함",
+      "WHILE_CHARMED": "현혹 중 실행"
+    }
+  },
+  "flagDescriptions": {
+    "allowableClass": {
+      "WARRIOR": "전사 사용 가능.",
+      "PALADIN": "성기사 사용 가능.",
+      "HUNTER": "사냥꾼 사용 가능.",
+      "ROGUE": "도적 사용 가능.",
+      "PRIEST": "사제 사용 가능.",
+      "DEATH_KNIGHT": "죽음의 기사 사용 가능.",
+      "SHAMAN": "주술사 사용 가능.",
+      "MAGE": "마법사 사용 가능.",
+      "WARLOCK": "흑마법사 사용 가능.",
+      "MONK": "수도사 사용 가능.",
+      "DRUID": "드루이드 사용 가능."
+    },
+    "allowableRace": {
+      "HUMAN": "인간 허용.",
+      "ORC": "오크 허용.",
+      "DWARF": "드워프 허용.",
+      "NIGHT_ELF": "나이트 엘프 허용.",
+      "UNDEAD": "언데드 허용.",
+      "TAUREN": "타우렌 허용.",
+      "GNOME": "노움 허용.",
+      "TROLL": "트롤 허용.",
+      "GOBLIN": "고블린 허용.",
+      "BLOOD_ELF": "블러드 엘프 허용.",
+      "DRAENEI": "드레나이 허용.",
+      "WORGEN": "늑대인간 허용.",
+      "PANDAREN_NEUTRAL": "중립 판다렌 허용.",
+      "PANDAREN_ALLIANCE": "얼라이언스 판다렌 허용.",
+      "PANDAREN_HORDE": "호드 판다렌 허용."
+    },
+    "creatureNpcFlags": {
+      "GOSSIP": "상호작용 시 대화창을 엽니다.",
+      "QUESTGIVER": "퀘스트를 제공하고 완료할 수 있습니다.",
+      "TRAINER": "일반 기술 전문가 서비스.",
+      "TRAINER_CLASS": "직업 주문을 가르칩니다.",
+      "TRAINER_PROFESSION": "전문 기술 도안 및 숙련도를 가르칩니다.",
+      "VENDOR": "npc_vendor의 아이템을 판매합니다.",
+      "VENDOR_AMMO": "탄약을 판매합니다.",
+      "VENDOR_FOOD": "음식과 음료를 판매합니다.",
+      "VENDOR_POISON": "도적 독을 판매합니다.",
+      "VENDOR_REAGENT": "주문 재료를 판매합니다.",
+      "REPAIR": "플레이어 장비를 수리할 수 있습니다.",
+      "FLIGHTMASTER": "비행 경로를 제공합니다.",
+      "SPIRITHEALER": "무덤에서 죽은 플레이어를 부활시킵니다.",
+      "SPIRITGUIDE": "전장 주기적 부활 안내자.",
+      "INNKEEPER": "플레이어의 귀환석 귀환 장소를 설정합니다.",
+      "BANKER": "개인 은행 보관함을 엽니다.",
+      "PETITIONER": "길드 또는 투기장 창단 서류 발급.",
+      "TABARDDESIGNER": "길드 휘장을 디자인합니다.",
+      "BATTLEMASTER": "전장 대기열 등록을 제공합니다.",
+      "AUCTIONEER": "경매장을 엽니다.",
+      "STABLEMASTER": "사냥꾼의 야수 우리를 관리합니다.",
+      "GUILD_BANKER": "길드 은행을 엽니다.",
+      "SPELLCLICK": "클릭 시 npc_spellclick_spells를 발동합니다.",
+      "PLAYER_VEHICLE": "플레이어가 탈것으로 탑승할 수 있습니다.",
+      "MAILBOX": "휴대용 우체통 역할을 합니다.",
+      "REFORGER": "아이템 보조 능력치를 재연마합니다.",
+      "TRANSMOGRIFIER": "아이템 외형을 형상변환합니다.",
+      "VAULTKEEPER": "공허 보관소를 엽니다.",
+      "WILD_BATTLE_PET": "상호작용 가능한 야생 전투 애완동물.",
+      "BLACK_MARKET": "암시장 경매장을 엽니다."
+    },
+    "creatureUnitFlags": {
+      "SERVER_CONTROLLED": "서버 로직에서만 단독으로 제어됩니다.",
+      "NON_ATTACKABLE": "누구도 공격할 수 없습니다.",
+      "DISABLE_MOVE": "크리처의 이동을 막습니다.",
+      "PLAYER_CONTROLLED": "플레이어와 유사한 제어/PvP 동작을 허용합니다.",
+      "RENAME": "소환수/유닛 이름 변경을 허용합니다.",
+      "PREPARATION": "투기장/전장 준비 상태 (마나/기력 소모 없음).",
+      "UNK_6": "알 수 없는 내부 유닛 플래그 6.",
+      "NOT_ATTACKABLE_1": "공격 불가 (변형 1).",
+      "IMMUNE_TO_PC": "플레이어의 공격 및 주문에 면역입니다.",
+      "IMMUNE_TO_NPC": "NPC의 공격 및 주문에 면역입니다.",
+      "LOOTING": "전리품 획득 애니메이션을 재생합니다.",
+      "PET_IN_COMBAT": "소환수를 현재 전투 중으로 표시합니다.",
+      "PVP": "PvP 전투 상태 플래그.",
+      "SILENCED": "주문을 시전할 수 없습니다.",
+      "CANNOT_SWIM": "물에 들어가거나 수영할 수 없습니다.",
+      "CAN_SWIM": "물속에서 수영 애니메이션을 표시합니다.",
+      "NON_ATTACKABLE_2": "공격 불가 (변형 2).",
+      "PACIFIED": "근접 또는 공격 행동을 할 수 없습니다.",
+      "STUNNED": "기절하여 행동할 수 없습니다.",
+      "IN_COMBAT": "전투 태세로 시작하거나 표시됩니다.",
+      "TAXI_FLIGHT": "비행 이동 중 주문 시전을 비활성화합니다.",
+      "DISARMED": "주무기 무장 해제 상태.",
+      "CONFUSED": "혼란에 빠진 듯 불규칙하게 이동합니다.",
+      "FLEEING": "공포에 질려 도망칩니다.",
+      "POSSESSED": "정신 지배 / 탈것 직접 제어 중.",
+      "NOT_SELECTABLE": "플레이어가 대상으로 지정하거나 클릭할 수 없습니다.",
+      "SKINNABLE": "사망 후 무두질할 수 있습니다.",
+      "MOUNT": "탈것에 탑승한 것처럼 표시됩니다.",
+      "UNK_28": "알 수 없는 내부 유닛 플래그 28.",
+      "PREVENT_EMOTES": "감정표현 및 죽은 척하기 효과를 방지합니다.",
+      "SHEATHE": "무기를 집어넣은 상태를 유지합니다.",
+      "IMMUNE": "모든 피해/효과에 면역입니다.",
+      "SWIMMING": "물속에서 수영 애니메이션을 표시합니다.",
+      "PVP_ATTACKABLE": "공격 가능 상태에 PvP 규칙을 적용합니다.",
+      "DISABLE_POWERS": "자원 회복/사용을 비활성화합니다 (예: 죽은 척하기)."
+    },
+    "creatureUnitFlags2": {
+      "FEIGN_DEATH": "죽은 것처럼 보입니다 (죽은 척하기).",
+      "HIDE_BODY": "유닛의 시각적 모델을 숨깁니다.",
+      "IGNORE_REPUTATION": "진영 평판 검사를 무시합니다.",
+      "COMPREHEND_LANG": "모든 언어를 이해합니다.",
+      "MIRROR_IMAGE": "소환자의 외형을 복제합니다.",
+      "DO_NOT_FADE_IN": "페이드 인 애니메이션 없이 즉시 스폰됩니다.",
+      "FORCE_MOVEMENT": "지속적으로 앞으로 이동하도록 강제합니다.",
+      "DISARM_OFFHAND": "보조무기 무장 해제 상태.",
+      "DISABLE_PRED_STATS": "클라이언트 능력치 예측을 비활성화합니다.",
+      "DISARM_RANGED": "원거리 무기 무장 해제 상태.",
+      "REGENERATE_POWER": "마나/기력/자원을 정상적으로 회복합니다.",
+      "RESTRICT_PARTY_INTERACTION": "파티원만 상호작용할 수 있습니다.",
+      "PREVENT_SPELL_CLICK": "spellclick 상호작용을 차단합니다.",
+      "ALLOW_ENEMY_INTERACT": "적대적인 플레이어도 상호작용할 수 있습니다.",
+      "CANNOT_TURN": "크리처의 방향 회전을 고정합니다.",
+      "UNK2": "알 수 없는 내부 unit_flags2 비트.",
+      "PLAY_DEATH_ANIM": "스폰 시 사망 애니메이션을 재생합니다.",
+      "ALLOW_CHEAT_SPELLS": "치트/GM 주문 시전을 허용합니다."
+    },
+    "creatureDynamicFlags": {
+      "LOOTABLE": "시체에 전리품 반짝임을 표시합니다.",
+      "TRACK_UNIT": "미니맵 추적에 표시됩니다.",
+      "TAPPED": "다른 플레이어가 선점하여 회색으로 표시됩니다.",
+      "TAPPED_BY_PLAYER": "보는 플레이어가 선점한 상태입니다.",
+      "SPECIALINFO": "특수 정보 툴팁을 표시합니다 (사냥꾼의 징표 등).",
+      "DEAD": "바닥에 죽어 쓰러진 상태로 표시됩니다.",
+      "REFER_A_FRIEND": "친구 초대 보너스 대상입니다.",
+      "TAPPED_BY_ALL_THREAT_LIST": "위협 목록의 모든 대상에게 전리품/처치 인정을 부여합니다."
+    },
+    "creatureTypeFlags": {
+      "TAMEABLE": "사냥꾼이 이 야수를 길들일 수 있습니다.",
+      "GHOST_VISIBLE": "죽은 플레이어(유령)에게만 보입니다.",
+      "BOSS_MOB": "해골 레벨 아이콘을 표시합니다 (우두머리).",
+      "DO_NOT_PLAY_WOUND_PARRY_ANIMATION": "피격/무기 막기 애니메이션을 건너뜁니다.",
+      "HIDE_FACTION_TOOLTIP": "툴팁의 진영 줄을 숨깁니다.",
+      "SPELL_ATTACKABLE": "주문 대상으로 지정할 수 있습니다.",
+      "CAN_INTERACT_WHILE_DEAD": "죽은 플레이어가 이 NPC와 상호작용할 수 있습니다.",
+      "HERB_LOOT": "무두질 전리품에 약초채집 숙련도를 사용합니다.",
+      "MINING_LOOT": "무두질 전리품에 채광 숙련도를 사용합니다.",
+      "DONT_LOG_DEATH": "전투 로그에 사망을 출력하지 않습니다.",
+      "MOUNTED_COMBAT": "탈것에 탑승한 채로 전투할 수 있습니다.",
+      "CAN_ASSIST": "전투 중 플레이어를 도울 수 있습니다.",
+      "IS_PET_BAR_USED": "제어 시 소환수 행동 단축바를 사용합니다.",
+      "MASK_UID": "클라이언트에서 크리처 UID를 마스킹합니다.",
+      "ENGINEERING_LOOT": "무두질 전리품에 기계공학 숙련도를 사용합니다.",
+      "EXOTIC_PET": "야수 특성의 특수 야수 조련 특성이 필요합니다.",
+      "USE_DEFAULT_COLLISION_BOX": "기본 충돌 경계 상자를 사용합니다.",
+      "IS_SIEGE_WEAPON": "공성 무기로 취급됩니다.",
+      "CAN_COLLIDE_WITH_MISSILES": "투사체가 이 크리처와 충돌합니다.",
+      "HIDE_NAME_PLATE": "머리 위 이름표를 숨깁니다.",
+      "DO_NOT_PLAY_MOUNTED_ANIMATIONS": "탑승 애니메이션을 비활성화합니다.",
+      "IS_LINK_ALL": "주변 유닛과 어그로를 공유합니다.",
+      "INTERACT_ONLY_WITH_CREATOR": "소환한 플레이어만 상호작용할 수 있습니다.",
+      "DO_NOT_PLAY_UNIT_EVENT_SOUNDS": "유닛 이벤트 사운드를 음소거합니다.",
+      "HAS_NO_SHADOW_BLOB": "바닥 그림자 원을 비활성화합니다.",
+      "TREAT_AS_RAID_UNIT": "주문 처리 시 공격대 유닛으로 취급됩니다.",
+      "FORCE_GOSSIP": "옵션이 1개뿐이어도 항상 대화 메뉴를 표시합니다.",
+      "DO_NOT_SHEATHE": "무기를 절대 집어넣지 않습니다.",
+      "DO_NOT_TARGET_ON_INTERACTION": "상호작용 시 플레이어의 대상이 변경되지 않습니다.",
+      "DO_NOT_RENDER_OBJECT_NAME": "떠다니는 이름 텍스트를 숨깁니다.",
+      "UNIT_IS_QUEST_BOSS": "유닛을 퀘스트 우두머리로 표시합니다.",
+      "MORE_AUDIBLE": "크리처 사운드를 더 크게 / 더 멀리서 재생합니다.",
+      "NO_PET_BAR": "소환수 행동 단축바를 비활성화합니다.",
+      "ALLOW_INTERACTION_WHILE_IN_COMBAT": "전투 중에도 플레이어가 크리처와 상호작용할 수 있습니다."
+    },
+    "creatureFlagsExtra": {
+      "INSTANCE_BIND": "처치 시 플레이어를 인스턴스에 귀속시킵니다.",
+      "CIVILIAN": "선공하지 않으며 불명예 처치를 유발합니다.",
+      "NO_PARRY": "근접 공격을 무기 막기할 수 없습니다.",
+      "NO_PARRY_HASTEN": "무기 막기가 다음 공격 속도를 높이지 않습니다.",
+      "NO_BLOCK": "공격을 방패 막기할 수 없습니다.",
+      "NO_CRUSHING_BLOWS": "강타를 입힐 수 없습니다.",
+      "NO_XP": "처치 시 경험치를 주지 않습니다.",
+      "TRIGGER": "투명한 서버 트리거 NPC.",
+      "NO_TAUNT": "도발 효과에 면역입니다.",
+      "NO_MOVE_FLAGS_UPDATE": "이동 플래그 업데이트를 방지합니다.",
+      "GHOST_VISIBILITY": "유령에게만 보입니다.",
+      "USE_OFFHAND_ATTACK": "근접 공격에 보조무기를 사용합니다.",
+      "NO_SELL_VENDOR": "플레이어가 이 상인에게 아이템을 팔 수 없습니다.",
+      "CANNOT_ENTER_COMBAT": "전투 상태에 진입할 수 없습니다.",
+      "WORLDEVENT": "세계 이벤트용 사용자 지정 플래그.",
+      "GUARD": "마을/도시 경비병 역할을 합니다.",
+      "IGNORE_FEIGN_DEATH": "사냥꾼의 죽은 척하기를 간파합니다.",
+      "NO_CRIT": "치명타를 입힐 수 없습니다.",
+      "NO_SKILL_GAINS": "공격해도 무기/방어 숙련도가 오르지 않습니다.",
+      "OBEYS_TAUNT_DIMINISHING_RETURNS": "도발에 점감 효과가 적용됩니다.",
+      "ALL_DIMINISH": "모든 군중 제어 효과에 점감 효과가 적용됩니다.",
+      "NO_PLAYER_DAMAGE_REQ": "NPC가 처치해도 전리품을 드롭합니다.",
+      "AVOID_AOE": "광역 피해를 회피합니다.",
+      "NO_DODGE": "공격을 회피할 수 없습니다.",
+      "MODULE": "AzerothCore 모듈용 예약 플래그.",
+      "DONT_CALL_ASSISTANCE": "주변 아군에게 도움을 요청하지 않습니다.",
+      "IGNORE_ALL_ASSISTANCE_CALLS": "아군의 도움 요청을 무시합니다.",
+      "DONT_OVERRIDE_ENTRY_SAI": "GUID 스크립트가 있어도 entry SmartAI를 유지합니다.",
+      "DUNGEON_BOSS": "크리처를 던전/공격대 우두머리로 표시합니다.",
+      "IGNORE_PATHFINDING": "네비메시를 무시하고 직선으로 이동합니다.",
+      "IMMUNITY_KNOCKBACK": "밀쳐내기 효과에 면역입니다.",
+      "HARD_RESET": "전투 초기화 시 전투를 완전히 리셋합니다."
+    },
+    "creatureMechanicImmuneMask": {
+      "CHARM": "현혹 / 정신 지배 면역.",
+      "DISORIENTED": "방향 감각 상실 면역.",
+      "DISARM": "무장 해제 면역.",
+      "DISTRACT": "혼란 면역.",
+      "FEAR": "공포 효과 면역.",
+      "GRIP": "죽음의 손아귀 / 끌어당김 면역.",
+      "ROOT": "이동 불가 / 속박 면역.",
+      "SLOW_ATTACK": "공격 속도 감소 면역.",
+      "SILENCE": "침묵 면역.",
+      "SLEEP": "수면 효과 면역.",
+      "SNARE": "이동 속도 감소 면역.",
+      "STUN": "기절 효과 면역.",
+      "FREEZE": "빙결 효과 면역.",
+      "KNOCKOUT": "행동 불가 / 후려치기 면역.",
+      "BLEED": "출혈 지속 피해 면역.",
+      "BANDAGE": "붕대 치유 면역.",
+      "POLYMORPH": "변이 / 사술 면역.",
+      "BANISH": "추방 면역.",
+      "SHIELD": "보호막 메커니즘 면역.",
+      "SHACKLE": "언데드 속박 면역.",
+      "MOUNT": "탈것 메커니즘 면역.",
+      "INFECTED": "감염 / 역병 메커니즘 면역.",
+      "TURN": "악령 퇴치 면역.",
+      "HORROR": "공포 (죽음의 고리) 면역.",
+      "INVULNERABILITY": "무적 메커니즘 면역.",
+      "INTERRUPT": "주문 시전을 차단할 수 없습니다.",
+      "DAZE": "뒤에서 맞아도 멍해지지 않습니다.",
+      "DISCOVERY": "발견 메커니즘 면역.",
+      "IMMUNE_SHIELD": "천상의 보호막 / 얼음 방패 면역.",
+      "SAPPED": "혼절시키기 면역.",
+      "ENRAGED": "격노 효과 면역.",
+      "WOUNDED": "부상 메커니즘 효과 면역."
+    },
+    "creatureInhabitType": {
+      "GROUND": "지상에서 걸을 수 있습니다.",
+      "WATER": "물속에서 수영할 수 있습니다.",
+      "AIR": "공중을 날 수 있습니다.",
+      "ANYWHERE": "지상, 물, 공중을 자유롭게 이동할 수 있습니다."
+    },
+    "itemFlags": {
+      "NO_PICKUP": "아이템을 주울 수 없습니다.",
+      "CONJURED": "로그아웃 후 15분이 지나면 사라집니다.",
+      "HAS_LOOT": "우클릭 시 item_loot_template을 엽니다.",
+      "HEROIC_TOOLTIP": "툴팁에 녹색 '영웅' 라벨을 표시합니다.",
+      "DEPRECATED": "더 이상 사용되지 않는 레거시 아이템.",
+      "NO_USER_DESTROY": "플레이어가 이 아이템을 직접 삭제할 수 없습니다.",
+      "PLAYERCAST": "주문이 플레이어에 의해 시전됩니다.",
+      "NO_EQUIP_COOLDOWN": "착용 시 30초 재사용 대기시간이 없습니다.",
+      "MULTI_LOOT_QUEST": "파티원 모두가 퀘스트 전리품을 획득할 수 있습니다.",
+      "IS_WRAPPER": "다른 아이템을 선물로 포장할 수 있습니다.",
+      "USES_RESOURCES": "특수 자원을 소모합니다.",
+      "MULTI_DROP": "공유 파티 전리품 드롭.",
+      "ITEM_PURCHASE_RECORD": "2시간 이내에 상인에게 환불할 수 있습니다.",
+      "PETITION": "길드 또는 투기장 창단 서류 아이템.",
+      "HAS_TEXT": "PageText가 있는 읽을 수 있는 아이템.",
+      "NO_DISENCHANT": "마력 추출할 수 없습니다.",
+      "REAL_DURATION": "오프라인 중에도 지속시간이 감소합니다.",
+      "NO_CREATOR": "'<플레이어> 제작' 줄을 숨깁니다.",
+      "IS_PROSPECTABLE": "보석세공으로 보석 추출할 수 있습니다.",
+      "UNIQUE_EQUIPPABLE": "한 번에 하나만 착용할 수 있습니다.",
+      "IGNORE_FOR_AURAS": "오라 아이템 검사에서 무시됩니다.",
+      "IGNORE_DEFAULT_ARENA_RESTRICTIONS": "기본 규칙에도 불구하고 투기장에서 사용 가능합니다.",
+      "NO_DURABILITY_LOSS": "내구도가 절대 줄어들지 않습니다.",
+      "USE_WHEN_SHAPESHIFTED": "드루이드 변신 중에도 사용할 수 있습니다.",
+      "HAS_QUEST_GLOW": "퀘스트 반짝임/광택을 표시합니다.",
+      "HIDE_UNUSABLE_RECIPE": "전문 기술/숙련도가 없으면 도안을 숨깁니다.",
+      "NOT_USEABLE_IN_ARENA": "투기장 내부에서 사용할 수 없습니다.",
+      "IS_BOUND_TO_ACCOUNT": "계승 / 계정 귀속 아이템.",
+      "NO_REAGENT_COST": "주문이 재료 요구사항을 무시합니다.",
+      "IS_MILLABLE": "주문각인으로 제분할 수 있습니다.",
+      "REPORT_TO_GUILD_CHAT": "길드 대화에 전리품을 알립니다.",
+      "NO_PROGRESSIVE_LOOT": "점진적 전리품 필터링을 비활성화합니다.",
+      "THROWABLE": "투척 무기 플래그 (내구도 손실 없음).",
+      "TRIGGERED_CAST": "아이템 주문이 발동 시전으로 처리됩니다.",
+      "BOP_TRADEABLE": "파티 전리품 거래가 가능한 획득 시 귀속 아이템."
+    },
+    "itemFlagsExtra": {
+      "HORDE_ONLY": "호드 캐릭터만 사용 가능합니다.",
+      "ALLIANCE_ONLY": "얼라이언스 캐릭터만 사용 가능합니다.",
+      "EXT_COST_REQUIRES_GOLD": "상인 추가 비용에 BuyPrice도 함께 청구됩니다.",
+      "NEED_ROLL_DISABLED": "파티 전리품에서 입찰할 수 없습니다.",
+      "CASTER_WEAPON": "입찰 시 주문 시전자 무기로 취급됩니다.",
+      "HAS_NORMAL_PRICE": "표준 구매/판매 가격을 사용합니다.",
+      "BNET_ACCOUNT_BOUND": "Battle.net 계정에 귀속됩니다.",
+      "CANNOT_BE_TRANSMOG": "외형을 다른 아이템에 형상변환할 수 없습니다.",
+      "CANNOT_TRANSMOG": "아이템에 형상변환 외형을 적용할 수 없습니다.",
+      "CAN_TRANSMOG": "형상변환을 명시적으로 허용합니다.",
+      "EVERYONE_CAN_ROLL_NEED": "직업/특성과 무관하게 모든 플레이어가 입찰할 수 있습니다.",
+      "NO_DURABILITY": "아이템에 내구도가 없습니다.",
+      "ROLE_TANK": "방어 담당 역할에 권장됩니다.",
+      "ROLE_HEALER": "치유 담당 역할에 권장됩니다.",
+      "ROLE_DAMAGE": "공격 담당 역할에 권장됩니다."
+    },
+    "itemFlagsCustom": {
+      "DURATION_REAL_TIME": "오프라인 중에도 아이템 지속시간이 감소합니다.",
+      "IGNORE_QUEST_STATUS": "퀘스트 상태와 무관하게 드롭/지급됩니다.",
+      "FOLLOW_LOOT_RULES": "표준 파티 전리품 규칙을 따릅니다."
+    },
+    "itemBagFamily": {
+      "ARROWS": "화살통에 보관 가능 (화살).",
+      "BULLETS": "탄약 주머니에 보관 가능 (탄환).",
+      "SOUL_SHARDS": "영혼의 가방에 보관 가능.",
+      "LEATHERWORKING_SUPPLIES": "가죽세공 가방에 보관 가능.",
+      "INSCRIPTION_SUPPLIES": "주문각인 가방에 보관 가능.",
+      "HERBS": "약초 가방에 보관 가능.",
+      "ENCHANTING_SUPPLIES": "마법부여 가방에 보관 가능.",
+      "ENGINEERING_SUPPLIES": "기계공학 가방에 보관 가능.",
+      "KEYS": "열쇠고리에 보관됩니다.",
+      "GEMS": "보석 가방에 보관 가능.",
+      "MINING_SUPPLIES": "채광 가방에 보관 가능.",
+      "SOULBOUND_EQUIPMENT": "귀속 장비 카테고리.",
+      "VANITY_PETS": "애완동물 / 장난감 아이템.",
+      "CURRENCY_TOKENS": "화폐 / 토큰 아이템.",
+      "QUEST_ITEMS": "퀘스트 아이템 가방 카테고리."
+    },
+    "questFlags": {
+      "STAY_ALIVE": "플레이어가 사망하면 퀘스트에 실패합니다.",
+      "PARTY_ACCEPT": "수락 시 모든 파티원에게 제안됩니다.",
+      "EXPLORATION": "지역 트리거에 도달해야 합니다.",
+      "SHARABLE": "파티원과 공유할 수 있습니다.",
+      "HAS_CONDITION": "추가 서버 조건을 사용합니다.",
+      "HIDE_REWARD_POI": "지도에서 완료 POI를 숨깁니다.",
+      "RAID": "공격대 상태에서 완료할 수 있습니다.",
+      "TBC": "불타는 성전 확장팩이 필요합니다.",
+      "NO_MONEY_FROM_XP": "최대 레벨에서 경험치가 골드로 전환되지 않습니다.",
+      "HIDDEN_REWARDS": "완료 전까지 보상을 숨깁니다.",
+      "TRACKING": "숨겨진 추적 퀘스트 (자동 완료).",
+      "DEPRECATE_REPUTATION": "사용되지 않는 평판 퀘스트 플래그.",
+      "DAILY": "하루에 한 번 반복 가능합니다.",
+      "FLAGS_PVP": "진행 중 PvP 플래그를 활성화합니다.",
+      "UNAVAILABLE": "정상적으로 획득할 수 없습니다.",
+      "WEEKLY": "일주일에 한 번 반복 가능합니다.",
+      "AUTOCOMPLETE": "수락 즉시 완료됩니다.",
+      "DISPLAY_ITEM_IN_TRACKER": "추적기에 사용 가능한 퀘스트 아이템 버튼을 표시합니다.",
+      "OBJ_TEXT": "ObjectiveText를 전체 목표로 사용합니다.",
+      "AUTO_ACCEPT": "자동으로 수락됩니다 (시작 지역 퀘스트)."
+    },
+    "questSpecialFlags": {
+      "REPEATABLE": "제한 없이 반복할 수 있습니다.",
+      "EXPLORATION_OR_EVENT": "지역 트리거 또는 스크립트 이벤트로 완료됩니다.",
+      "AUTO_ACCEPT": "서버가 퀘스트를 자동 수락합니다.",
+      "DF_QUEST": "던전 찾기 보상 퀘스트.",
+      "MONTHLY": "한 달에 한 번 반복 가능합니다.",
+      "CAST": "완료 조건으로 주문 시전이 필요합니다.",
+      "NO_REP_SPILLOVER": "보상 평판을 동맹 진영과 공유하지 않습니다.",
+      "CAN_FAIL_IN_ANY_STATE": "현재 상태와 무관하게 퀘스트에 실패할 수 있습니다.",
+      "NO_LOREMASTER_COUNT": "현자 업적 진행도에 포함되지 않습니다."
+    },
+    "gameobjectFlags": {
+      "IN_USE": "현재 활성화/열림 상태; 재사용 차단.",
+      "LOCKED": "열려면 열쇠, 자물쇠 따기 또는 주문이 필요합니다.",
+      "INTERACT_COND": "조건을 충족하지 않으면 상호작용할 수 없습니다.",
+      "TRANSPORT": "이동하는 운송 수단 (배, 비행선, 승강기).",
+      "NOT_SELECTABLE": "대상 지정하거나 마우스를 올릴 수 없습니다.",
+      "NODESPAWN": "사용 후 사라지지 않습니다.",
+      "AI_OBSTACLE": "닫혀 있을 때 크리처 경로 탐색을 차단합니다.",
+      "FREEZE_ANIMATION": "오브젝트 애니메이션 상태를 고정합니다.",
+      "DAMAGED": "손상된 상태의 파괴 가능한 건물.",
+      "DESTROYED": "파괴된 상태의 파괴 가능한 건물.",
+      "TRIGGERED": "주문 또는 이벤트로 소환/발동됨."
+    },
+    "smartEventFlags": {
+      "NOT_REPEATABLE": "초기화 전까지 한 번만 실행됩니다.",
+      "DIFFICULTY_0": "일반 던전 / 10인 일반.",
+      "DIFFICULTY_1": "영웅 던전 / 25인 일반.",
+      "DIFFICULTY_2": "10인 영웅.",
+      "DIFFICULTY_3": "25인 영웅.",
+      "DEBUG_ONLY": "디버그 빌드에서만 실행됩니다.",
+      "DONT_RESET": "전투 시작/초기화 시 리셋되지 않습니다.",
+      "WHILE_CHARMED": "현혹 중에도 실행을 허용합니다."
+    },
+    "itemFlags3": {
+      "DONT_DESTROY_ON_QUEST_ACCEPT": "Item is not destroyed when accepting its associated quest.",
+      "ITEM_CAN_BE_UPGRADED": "Item supports item-level upgrades (Valor/Justice/Lesser Charm).",
+      "UPGRADE_FROM_ITEM_OVERRIDES_DROP_UPGRADE": "Item upgrade rule overrides the default drop upgrade.",
+      "ALWAYS_FFA_IN_LOOT": "Always free-for-all when dropped in group loot.",
+      "HIDE_UPGRADE_LEVELS_IF_NOT_UPGRADED": "Hides upgrade level indicator (0/2) until upgraded.",
+      "UPDATE_INTERACTIONS": "Refreshes player interactions when the item state changes.",
+      "UPDATE_DOESNT_LEAVE_PROGRESSIVE_WIN_HISTORY": "Updates do not record progressive win history.",
+      "IGNORE_ITEM_HISTORY_TRACKER": "Excluded from item acquisition history tracking.",
+      "IGNORE_ITEM_LEVEL_CAP_IN_PVP": "Not scaled down by PvP item-level caps.",
+      "DISPLAY_AS_HEIRLOOM": "Displays item tooltip and border styled as an Heirloom.",
+      "SKIP_USE_CHECK_ON_PICKUP": "Skips usability checks when picked up.",
+      "DONT_DISPLAY_IN_GUILD_NEWS": "Does not generate a guild news feed entry when looted.",
+      "PVP_TOURNAMENT_GEAR": "Marked as PvP tournament realm gear.",
+      "REQUIRES_STACK_CHANGE_LOG": "Logs stack count changes for auditing.",
+      "HIDE_NAME_SUFFIX": "Hides random property/suffix text from the item name.",
+      "PUSH_LOOT": "Pushed directly to the player as personal/push loot.",
+      "DONT_REPORT_LOOT_LOG_TO_PARTY": "Does not announce loot in party/raid chat log.",
+      "ALWAYS_ALLOW_DUAL_WIELD": "Can always be dual-wielded regardless of normal restrictions."
+    }
+  },
+  "search": {
+    "button": "검색",
+    "searching": "검색 중…",
+    "filters": "필터"
+  },
+  "entityTabs": {
+    "common": {
+      "loading": "로드 중…",
+      "retry": "다시 시도",
+      "add": "추가",
+      "adding": "추가 중…",
+      "addRow": "행 추가",
+      "duplicateRow": "행 복제",
+      "removeRow": "행 제거",
+      "unsavedChanges": "저장되지 않은 변경사항",
+      "saveChanges": "변경사항 저장",
+      "saving": "저장 중…",
+      "readonlyManagedByQuests": "읽기 전용 — 퀘스트에 의해 관리됩니다.",
+      "errorLoadingQuests": "퀘스트를 로드하지 못했습니다",
+      "errorLoadingLocales": "번역을 로드하지 못했습니다",
+      "errorQuerying": "쿼리 오류",
+      "questCount_one": "퀘스트 {{count}}개",
+      "questCount_other": "퀘스트 {{count}}개",
+      "localeLabel": "지역화",
+      "existingLocales": "기존 지역화: {{locales}}",
+      "untitled": "(제목 없음)",
+      "invalidRows": "유효하지 않은 행",
+      "unsavedDuplicatesNoRows": "저장되지 않은 복제 레코드에는 아직 데이터베이스 행이 없습니다.",
+      "tableQuest": "퀘스트",
+      "tableLogTitle": "LogTitle",
+      "tableLevel": "레벨",
+      "tableReward": "보상",
+      "questId": "퀘스트 ID",
+      "questIdPlaceholder": "예: 10212",
+      "invalidQuestId": "유효하지 않은 퀘스트 ID",
+      "invalidQuestIdDesc": "퀘스트 ID는 양의 정수여야 합니다.",
+      "alreadyInList": "이미 목록에 있음",
+      "questAlreadyLinked": "퀘스트 {{id}}은(는) 이미 연결되어 있습니다.",
+      "questNotFound": "퀘스트를 찾을 수 없음",
+      "questNotFoundDesc": "퀘스트 {{id}}이(가) quest_template에 존재하지 않습니다.",
+      "removeQuest": "퀘스트 {{id}} 제거",
+      "noQuestsLinkedAddHint": "연결된 퀘스트가 없습니다. 위에 퀘스트 ID를 입력하고 추가를 클릭하세요.",
+      "recordCount_one": "레코드 {{count}}개",
+      "recordCount_other": "레코드 {{count}}개",
+      "errorLoading": "로드하지 못했습니다",
+      "noRecords": "레코드가 없습니다.",
+      "refresh": "새로고침",
+      "dbQueryError": "데이터베이스를 조회할 수 없습니다",
+      "lootQuestNo": "0 - 아니요",
+      "lootQuestYes": "1 - 예",
+      "lootModeDefault": "1 - 기본값",
+      "lootModeValue": "{{value}} - 모드 {{value}}",
+      "errorLoadingTitle": "{{title}} 로드 실패",
+      "createRecord": "레코드 생성",
+      "actions": "작업",
+      "pendingReviewInQuery": "대기 중인 변경사항 — 쿼리 탭에서 검토 후 실행하세요",
+      "rowCount_one": "행 {{count}}개",
+      "rowCount_other": "행 {{count}}개",
+      "fixInvalidRowsDesc": "다음 행의 값을 수정하세요: {{rows}}.",
+      "load": "로드",
+      "conditions": "조건",
+      "selectCreatureTitle": "편집할 저장된 크리처를 선택하세요.",
+      "selectCreatureDesc": "저장되지 않은 복제 레코드에는 데이터베이스의 연결된 행이 없습니다."
+    },
+    "gameobject": {
+      "involved": {
+        "emptyTitle": "관련 퀘스트를 보려면 유효한 entry를 가진 gameobject를 설정하세요.",
+        "emptyDesc": "퀘스트 연결은 양식에 입력된 entry를 기준으로 조회됩니다.",
+        "noneLinked": "이 gameobject에 연결된 퀘스트가 없습니다.",
+        "tableAria": "{{label}} 퀘스트",
+        "tabs": {
+          "starts": "시작",
+          "ends": "완료",
+          "objective": "목표 대상",
+          "loot": "전리품"
+        }
+      },
+      "locales": {
+        "emptyTitle": "번역을 편집하려면 저장된 gameobject를 선택하세요.",
+        "emptyDesc": "저장되지 않은 복제 항목에는 gameobject_template_locale 항목이 없습니다.",
+        "description": "이 gameobject의 이름 및 시전 바 문구 번역."
+      },
+      "questAttachments": {
+        "emptyTitle": "{{table}}을(를) 편집하려면 저장된 gameobject를 선택하세요.",
+        "emptyDesc": "저장되지 않은 복제 항목에는 데이터베이스에 연결된 항목이 없습니다.",
+        "starterDesc": "이 gameobject가 시작하는 퀘스트 · gameobject_queststarter에 저장됩니다.",
+        "enderDesc": "이 gameobject에서 완료하는 퀘스트 · gameobject_questender에 저장됩니다.",
+        "loadError": "연결된 퀘스트를 로드하지 못했습니다"
+      },
+      "spawn": {
+        "description": "이 gameobject의 스폰 · gameobject에 저장됩니다 (트랜잭션 내 DELETE + INSERT).",
+        "emptyMessage": "이 gameobject의 스폰이 없습니다. \"행 추가\"를 사용하세요.",
+        "nullTitle": "스폰을 편집하려면 저장된 gameobject를 선택하세요.",
+        "nullDesc": "저장되지 않은 복제 항목에는 gameobject 행이 없습니다.",
+        "tableLabel": "gameobject 행",
+        "states": {
+          "active": "0 - 활성",
+          "ready": "1 - 준비",
+          "activeAlt": "2 - 대체 활성"
+        },
+        "fields": {
+          "spawnMask": "SpawnMask",
+          "phaseMask": "PhaseMask",
+          "rotation": "회전 {{n}}",
+          "animProgress": "Anim",
+          "state": "상태"
+        }
+      },
+      "templateAddon": {
+        "description": "진영, 추가 플래그, 골드 범위 및 아트킷 · gameobject_template_addon에 저장됩니다 (DELETE + INSERT).",
+        "nullTitle": "template_addon을 편집하려면 저장된 gameobject를 선택하세요.",
+        "nullDesc": "저장되지 않은 복제 항목에는 gameobject_template_addon 행이 없습니다.",
+        "tableLabel": "gameobject_template_addon 행"
+      }
+    },
+    "item": {
+      "enchantment": {
+        "invalidEntry": "유효하지 않은 entry",
+        "invalidEntryDesc": "마법부여 id는 0 이상의 정수여야 합니다.",
+        "helper": "RandomProperty/RandomSuffix에서 사용하는 id입니다. 아이템에 마법부여가 적용되지 않으면 비워 두세요. 0은 레코드 없음을 의미합니다.",
+        "description": "이 아이템에 부여될 수 있는 마법부여 (item_enchantment_template).",
+        "emptyMessage": "이 id에 대한 마법부여가 없습니다. \"행 추가\"를 사용하세요.",
+        "tableLabel": "item_enchantment_template 행",
+        "nullTitle": "item_enchantment_template을 로드하려면 위에서 Enchantment ID를 설정하세요.",
+        "nullDesc": "id는 일반적으로 아이템의 RandomProperty/RandomSuffix에서 가져옵니다 (0이 아닌 값)."
+      },
+      "involved": {
+        "unsupportedEngine": "이 엔진(SkyFire 5.4.8)에는 quest_template에 이 연결에 해당하는 컬럼이 없습니다.",
+        "noneLinked": "이 아이템과 관련된 퀘스트가 없습니다.",
+        "emptyTitle": "관련 퀘스트를 보려면 유효한 entry를 가진 아이템을 설정하세요.",
+        "emptyDesc": "퀘스트 연결은 아이템 양식에 입력된 entry를 기준으로 조회됩니다.",
+        "tableAria": "{{label}} 퀘스트",
+        "tabs": {
+          "starts": "시작",
+          "objective": "목표 대상",
+          "source": "출처",
+          "provided": "제공됨",
+          "reward": "보상"
+        }
+      },
+      "loot": {
+        "emptyMessage": "이 entry에 대한 {{table}} 행이 없습니다. \"행 추가\"를 사용하세요.",
+        "tableLabel": "{{table}} 행",
+        "nullTitle": "{{table}}을(를) 로드하려면 위에서 entry를 설정하세요.",
+        "nullDesc": "0 이상 허용: 입력한 entry에 전리품 행을 연결합니다."
+      },
+      "locales": {
+        "emptyTitle": "번역을 편집하려면 저장된 아이템을 선택하세요.",
+        "emptyDesc": "저장되지 않은 복제 아이템에는 item_template_locale 항목이 없습니다.",
+        "description": "이 아이템의 이름 및 설명 번역."
+      },
+      "lootedFrom": {
+        "title": "드롭 출처",
+        "description": "월드에서 이 아이템을 획득할 수 있는 곳 (creature/gameobject/item/fishing/pickpocket/skinning/disenchant/prospecting/milling).",
+        "emptyMessage": "드롭 출처를 보려면 유효한 entry를 가진 아이템(저장됨 또는 복제됨)을 설정하세요."
+      },
+      "soldBy": {
+        "title": "판매 상인",
+        "description": "이 아이템을 판매하는 NPC (npc_vendor JOIN creature_template).",
+        "emptyMessage": "어떤 NPC가 판매하는지 보려면 저장된 아이템을 선택하세요."
+      },
+      "sourcePopover": {
+        "creatureKind": "크리처",
+        "gameobjectKind": "GameObject",
+        "itemKind": "아이템",
+        "level": "레벨",
+        "rank": "등급",
+        "classLabel": "분류",
+        "itemLevel": "아이템 레벨",
+        "requiredLevel": "요구 레벨",
+        "sellPrice": "판매 가격",
+        "notFoundTitle": "{{entry}}을(를) 찾을 수 없음",
+        "notFoundDesc": "이 출처는 데이터베이스에 존재하지 않습니다.",
+        "viewSource": "출처 {{entry}} 보기"
+      }
+    },
+    "quest": {
+      "locales": {
+        "emptyTitle": "지역화를 편집하려면 저장된 퀘스트를 선택하세요.",
+        "emptyDesc": "지역화는 데이터베이스에 저장된 quest_template에 속합니다.",
+        "columnModeDesc": "locales_quest의 언어별 번역 텍스트.",
+        "rowModeDesc": "quest_template_locale + quest_request_items_locale + quest_offer_reward_locale의 지역화 텍스트."
+      },
+      "attachments": {
+        "kinds": {
+          "creature": "크리처",
+          "gameobject": "GameObject",
+          "item": "아이템"
+        },
+        "invalidEntry": "유효하지 않은 entry",
+        "invalidEntryDesc": "id는 양의 정수여야 합니다.",
+        "alreadyAttached": "{{kind}} entry {{entry}}은(는) 이미 이 퀘스트에 연결되어 있습니다.",
+        "notFound": "찾을 수 없음",
+        "notFoundDesc": "{{kind}} {{entry}}이(가) 데이터베이스에 존재하지 않습니다.",
+        "saved": "저장됨",
+        "savedDesc_one": "{{count}}개 행 영향받음 · {{table}} 동기화됨.",
+        "savedDesc_other": "{{count}}개 행 영향받음 · {{table}} 동기화됨.",
+        "saveError": "저장하지 못했습니다",
+        "startersTitle": "퀘스트 시작 대상",
+        "endersTitle": "퀘스트 완료 대상",
+        "startersDesc": "이 퀘스트를 제공/시작하는 대상: 크리처(creature_queststarter), gameobject(gameobject_queststarter), 그리고 startquest가 있는 아이템.",
+        "endersDesc": "이 퀘스트를 완료/종료하는 대상: 크리처(creature_questender) 및 gameobject(gameobject_questender).",
+        "emptyTitle": "{{title}}을(를) 편집하려면 저장된 퀘스트를 선택하세요.",
+        "emptyDesc": "저장되지 않은 복제 퀘스트에는 데이터베이스에 연결된 항목이 없습니다.",
+        "entryPlaceholder": "예: 294",
+        "unsavedBanner": "저장되지 않은 변경사항 — 적용하려면 \"변경사항 저장\"을 클릭하세요.",
+        "emptyKind": "{{kind}}에 연결된 항목이 없습니다. 위의 Entry 필드를 사용하고 \"추가\"를 클릭하세요.",
+        "remove": "제거",
+        "removeAttachment": "연결 제거",
+        "kindCount_one": "{{kind}} 레코드 {{count}}개",
+        "kindCount_other": "{{kind}} 레코드 {{count}}개"
+      },
+      "dialogueAddon": {
+        "emptyTitle": "대화 및 애드온을 편집하려면 저장된 퀘스트를 선택하세요.",
+        "emptyDesc": "저장되지 않은 복제 퀘스트에는 quest_request_items, quest_offer_reward 또는 quest_template_addon 행이 없습니다.",
+        "title": "퀘스트 대화 및 애드온",
+        "description": "선택한 퀘스트의 quest_request_items, quest_offer_reward, quest_template_addon을 직접 편집합니다.",
+        "loadError": "대화 및 애드온을 로드하지 못했습니다",
+        "requestItemsDesc": "플레이어가 진행 중인 퀘스트와 상호작용할 때 표시되는 텍스트와 감정표현.",
+        "offerRewardDesc": "퀘스트 완료 시 표시되는 최종 텍스트와 감정표현.",
+        "templateAddonDesc": "연계(Prev/Next/Exclusive), SpecialFlags, 보상 우편 및 추가 요구사항.",
+        "templateAddonUnsupported": "이 스키마에서는 quest_template_addon 테이블을 사용할 수 없습니다 (예: SkyFire 5.4.8은 이 컬럼들을 quest_template에 통합합니다).",
+        "removeRecord": "레코드 제거",
+        "createRecord": "레코드 생성",
+        "inlineNote": "On this engine the quest dialogue texts live inline on quest_template (Details, Objectives, OfferRewardText, RequestItemsText, EndText). Edit them on the Template tab."
+      },
+      "objectives": {
+        "description": "5.4.8+ 엔진의 퀘스트 목표 (0=Monster, 1=Item, 2=GameObject, 3=TalkTo, 4=Currency, 5=LearnSpell, 6=MinRep, 7=MaxRep, 8=Money, 9=PlayerKills, 10=AreaTrigger).",
+        "emptyMessage": "이 퀘스트에 대한 quest_objective 목표가 없습니다. \"행 추가\"를 사용하세요.",
+        "nullTitle": "목표를 편집하려면 저장된 퀘스트를 선택하세요.",
+        "nullDesc": "quest_objective 테이블은 questId로 목표를 연결합니다.",
+        "tableLabel": "quest_objective 행"
+      },
+      "smartAiLinks": {
+        "emptyTitle": "연결된 SmartAI 스크립트를 보려면 저장된 퀘스트를 선택하세요.",
+        "emptyDesc": "TrinityCore/AzerothCore에서 퀘스트 이벤트(19 ACCEPTED_QUEST / 20 REWARD_QUEST)는 smart_scripts의 크리처 또는 GameObject에 구성됩니다.",
+        "heading": "퀘스트 #{{id}}에 연결된 SmartAI",
+        "descBeforeTable": "TrinityCore / AzerothCore에서는 퀘스트가",
+        "descAfterTable": "에서 직접 실행되지 않습니다. 퀘스트 수락/보상 스크립트는 크리처(",
+        "descOrGameObjects": ") 또는 GameObject(",
+        "descUsing": ")에 있으며",
+        "descOr": "또는",
+        "entityType": "엔티티 유형",
+        "entryOrGuid": "Entry 또는 -GUID",
+        "entryOrGuidAria": "Entry 또는 GUID",
+        "entryPlaceholder": "예: 2309",
+        "openInSmartAi": "SmartAI 편집기에서 열기",
+        "loadingLinks": "연결된 스크립트 검색 중…",
+        "noLinks": "SmartAI(event_type 19 또는 20)를 통해 퀘스트 #{{id}}을(를) 참조하는 크리처 또는 GameObject가 없습니다.",
+        "editInSmartAi": "SmartAI에서 편집"
+      },
+      "poiCanvas": {
+        "interactiveHint": "평면을 클릭하여 꼭짓점을 추가하거나 점을 드래그하세요",
+        "previewHint": "영역 미리보기",
+        "starter": "시작",
+        "ender": "완료",
+        "objective": "목표",
+        "zoomOut": "축소",
+        "zoomIn": "확대",
+        "fit": "재설정",
+        "mapAria": "2D 퀘스트 POI 좌표 지도",
+        "addSpawnAria": "스폰 {{name}} 추가",
+        "selectVertexAria": "꼭짓점 #{{idx}} 선택"
+      },
+      "poi": {
+        "noSpawnsTitle": "스폰을 찾을 수 없음",
+        "noSpawnsDesc": "이 퀘스트는 아직 월드에 스폰된 시작/완료/목표 대상이 없습니다.",
+        "spawnsLoadedTitle_one": "스폰 {{count}}개 로드됨",
+        "spawnsLoadedTitle_other": "스폰 {{count}}개 로드됨",
+        "spawnsLoadedDesc": "지도 핀을 클릭하여 꼭짓점을 추가하거나 주변에 다각형을 생성하세요.",
+        "spawnsError": "스폰을 가져오지 못했습니다",
+        "emptyTitle": "퀘스트 POI를 편집하려면 저장된 퀘스트를 선택하세요.",
+        "emptyDesc": "저장되지 않은 복제 퀘스트에는 quest_poi 및 quest_poi_points 행이 없습니다.",
+        "title": "퀘스트 관심 지점 (POI)",
+        "description": "퀘스트 지도의 영역 및 다각형 (quest_poi + quest_poi_points).",
+        "loadingSpawns": "스폰 로드 중…",
+        "reloadSpawns": "스폰 다시 로드 ({{count}})",
+        "importSpawns": "스폰 가져오기",
+        "generateArea": "스폰으로 영역 생성",
+        "enlargedMap": "지도 확대",
+        "newPoi": "새 POI",
+        "noPois": "구성된 POI가 없습니다. \"새 POI\"를 사용하여 첫 번째 마커 또는 영역을 만드세요.",
+        "pointCount_one": "지점 {{count}}개",
+        "pointCount_other": "지점 {{count}}개",
+        "removePoiAria": "POI #{{id}} 제거",
+        "selectOrCreateTitle": "왼쪽에서 POI를 선택하거나 생성하세요.",
+        "selectOrCreateDesc": "각 quest_poi 행은 영역/목표를 정의하고 quest_poi_points에 해당 꼭짓점을 정의합니다.",
+        "duplicatePoi": "POI 복제",
+        "pointsDesc": "꼭짓점 순서(Idx2) 및 지도 좌표(X, Y).",
+        "reorderIdx2": "Idx2 재정렬",
+        "addPoint": "+ 지점",
+        "noPoints": "이 POI에 지점이 없습니다. 위 지도를 클릭하거나 \"+ 지점\"을 클릭하세요.",
+        "pointsTableAria": "quest_poi_points 행",
+        "removePointAria": "지점 {{idx}} 제거",
+        "modalTitle": "시각적 퀘스트 POI 편집기 #{{id}} (지도 {{mapId}})",
+        "modalDesc": "지도를 클릭하여 꼭짓점을 추가하거나, 스폰 핀을 클릭하여 좌표를 복사하거나, 기존 지점을 드래그하세요.",
+        "verticesCount": "꼭짓점 ({{count}})",
+        "removeVertexAria": "꼭짓점 {{idx}} 제거"
+      }
+    },
+    "creature": {
+      "defaultNullTitle": "{{title}}을(를) 편집하려면 저장된 크리처를 선택하세요.",
+      "linkedWaypoints": "연결된 웨이포인트 (waypoint_data):",
+      "editWaypointPath": "/waypoints에서 경로 #{{id}} 편집",
+      "addon": {
+        "description": "GUID별 스폰 오라/매개변수 · creature_addon에 저장됩니다 (트랜잭션 내 DELETE + INSERT). guid는 creature에 존재해야 합니다.",
+        "emptyMessage": "이 크리처에 대한 creature_addon 행이 없습니다. \"행 추가\"를 사용하세요.",
+        "tableLabel": "creature_addon 행"
+      },
+      "model": {
+        "description": "크리처 모델 · creature_template_model에 저장됩니다 (트랜잭션 내 DELETE + INSERT). Idx 0 = 기본 모델, Probability는 상대적 가중치(1 = 보통)입니다.",
+        "emptyMessage": "이 크리처에 대한 creature_template_model 모델이 없습니다. \"행 추가\"를 사용하세요.",
+        "tableLabel": "creature_template_model 행"
+      },
+      "equip": {
+        "description": "이 크리처가 스폰될 때 착용할 수 있는 장비 세트 · creature_equip_template에 저장됩니다 (트랜잭션 내 DELETE + INSERT).",
+        "emptyMessage": "이 크리처에 대한 creature_equip_template 장비 세트가 없습니다. \"행 추가\"를 사용하세요.",
+        "tableLabel": "creature_equip_template 행"
+      },
+      "formations": {
+        "description": "이 크리처 스폰에 연결된 대형 · creature_formations에 저장됩니다 (트랜잭션 내 DELETE + INSERT).",
+        "emptyMessage": "이 크리처 스폰에 대한 대형을 찾을 수 없습니다. \"행 추가\"를 사용하세요.",
+        "tableLabel": "creature_formations 행"
+      },
+      "involved": {
+        "noneLinked": "이 크리처와 관련된 퀘스트가 없습니다.",
+        "tableAria": "{{title}} 퀘스트",
+        "emptyTitle": "관련 퀘스트를 보려면 저장된 크리처를 선택하세요.",
+        "emptyDesc": "저장되지 않은 복제 레코드에는 연결된 퀘스트가 없습니다.",
+        "tabs": {
+          "starts": "시작",
+          "ends": "완료",
+          "objective": "목표 대상"
+        }
+      },
+      "locales": {
+        "emptyTitle": "번역을 편집하려면 저장된 크리처를 선택하세요.",
+        "emptyDesc": "저장되지 않은 복제 크리처에는 creature_template_locale 항목이 없습니다.",
+        "description": "이 크리처의 이름 및 칭호(subname) 번역."
+      },
+      "lootGroup": {
+        "loot": "전리품",
+        "pickpocket": "훔치기",
+        "skin": "무두질"
+      },
+      "lootStyle": {
+        "loot": {
+          "description": "크리처 전리품 드롭 · creature_loot_template에 저장됩니다 (트랜잭션 내 DELETE + INSERT).",
+          "empty": "이 크리처에 대한 creature_loot_template 드롭이 없습니다. \"행 추가\"를 사용하세요."
+        },
+        "pickpocket": {
+          "description": "훔치기 드롭 · pickpocketing_loot_template에 저장됩니다 (트랜잭션 내 DELETE + INSERT).",
+          "empty": "이 크리처에 대한 pickpocketing_loot_template 드롭이 없습니다. \"행 추가\"를 사용하세요."
+        },
+        "skin": {
+          "description": "무두질 드롭 · skinning_loot_template에 저장됩니다 (트랜잭션 내 DELETE + INSERT).",
+          "empty": "이 크리처에 대한 skinning_loot_template 드롭이 없습니다. \"행 추가\"를 사용하세요."
+        },
+        "tableLabel": "{{title}} 행",
+        "addDrop": "드롭 추가",
+        "removeDrop": "드롭 {{n}} 제거",
+        "reorderDrop": "드롭 {{n}}의 순서를 변경하려면 드래그하거나 ↑/↓를 누르세요",
+        "duplicateDrop": "드롭 복제",
+        "dropLabel": "드롭 #{{n}}",
+        "fields": {
+          "item": "아이템",
+          "reference": "참조",
+          "chance": "확률 (%)",
+          "minCount": "최소",
+          "maxCount": "최대",
+          "questRequired": "퀘스트 필수",
+          "lootMode": "전리품 모드",
+          "groupId": "그룹 ID",
+          "comment": "주석",
+          "commentPlaceholder": "선택적 메모…"
+        },
+        "lootModes": {
+          "dialogDescription": "이 아이템이 드롭될 수 있는 전투 모드의 비트마스크입니다 (여러 모드에서 드롭되는 경우 플래그를 조합하세요).",
+          "default": {
+            "label": "기본값 (LOOT_MODE_DEFAULT)",
+            "description": "모든 일반 전투에서 활성화되는 기본 드롭."
+          },
+          "hardMode1": {
+            "label": "하드 모드 1 (LOOT_MODE_HARD_MODE_1)",
+            "description": "하드 모드 1단계에서 활성화됩니다 (예: 울두아르 1수호자 또는 살타리온 1비룡)."
+          },
+          "hardMode2": {
+            "label": "하드 모드 2 (LOOT_MODE_HARD_MODE_2)",
+            "description": "하드 모드 2단계에서 활성화됩니다 (예: 2수호자 또는 2비룡)."
+          },
+          "hardMode3": {
+            "label": "하드 모드 3 (LOOT_MODE_HARD_MODE_3)",
+            "description": "하드 모드 3단계에서 활성화됩니다 (예: 3수호자 또는 3비룡)."
+          },
+          "hardMode4": {
+            "label": "하드 모드 4 (LOOT_MODE_HARD_MODE_4)",
+            "description": "하드 모드 4단계에서 활성화됩니다 (예: 울두아르 4수호자)."
+          },
+          "junkFish": {
+            "label": "낚시 잡동사니 (LOOT_MODE_JUNK_FISH)",
+            "description": "낚시 숙련도가 너무 낮을 때 낚이는 잡동사니 아이템에 사용됩니다."
+          }
+        }
+      },
+      "modelInfo": {
+        "invalidTitle": "유효하지 않은 모델 정보",
+        "description": "전역 모델 데이터(BoundingRadius/CombatReach/Gender) · creature_model_info에 저장됩니다. 이 행은 이 DisplayID를 사용하는 모든 크리처에 영향을 미칩니다.",
+        "displayIdPlaceholder": "예: 3059",
+        "loading": "creature_model_info 로드 중…",
+        "loadError": "creature_model_info를 로드하지 못했습니다",
+        "fields": {
+          "boundingRadius": "Bounding Radius",
+          "combatReach": "Combat Reach",
+          "gender": "Gender",
+          "displayIdOtherGender": "Display ID (Other Gender)"
+        }
+      },
+      "movement": {
+        "description": "이동 능력(지상/수영/비행/순찰) · creature_template_movement에 저장됩니다 (트랜잭션 내 DELETE + INSERT).",
+        "tableLabel": "creature_template_movement 행"
+      },
+      "reputation": {
+        "description": "이 크리처 처치 시 획득하는 평판 · creature_onkill_reputation에 저장됩니다 (트랜잭션 내 DELETE + INSERT).",
+        "tableLabel": "creature_onkill_reputation 행"
+      },
+      "script": {
+        "title": "스크립트",
+        "subtitle_one": "양식에서 생성된 SQL · 대기 중인 변경사항 {{count}}개",
+        "subtitle_other": "양식에서 생성된 SQL · 대기 중인 변경사항 {{count}}개",
+        "copyButton": "스크립트를 클립보드에 복사"
+      },
+      "spawnGroup": {
+        "spawns": "스폰",
+        "addon": "스폰 애드온",
+        "formations": "대형"
+      },
+      "spawn": {
+        "description": "이 크리처의 스폰 · creature에 저장됩니다 (트랜잭션 내 DELETE + INSERT).",
+        "emptyMessage": "이 크리처의 스폰이 없습니다. \"행 추가\"를 사용하세요.",
+        "tableLabel": "creature 행"
+      },
+      "spellclickVehicle": {
+        "emptyTitle": "SpellClick 및 탈것 액세서리를 편집하려면 크리처를 선택하세요.",
+        "emptyDesc": "npc_spellclick_spells 및 vehicle_template_accessory 테이블은 크리처 entry에 연결됩니다.",
+        "loading": "{{spellclickTable}} 및 {{vehicleTable}} 로드 중…",
+        "loadError": "spellclick 및 vehicle을 로드하지 못했습니다",
+        "spellclickDesc": "NPC를 우클릭할 때 발동하는 주문(탈것 탑승, 퀘스트 치유, 순간이동 및 버프).",
+        "addSpellclick": "spellclick 추가",
+        "refreshAria": "SpellClick 및 Vehicle 다시 로드",
+        "missingFlagBefore": "템플릿 탭의",
+        "missingFlagMiddle": "플래그(비트 24)가",
+        "missingFlagAfter": "에 설정되어 있지 않습니다. 게임 내에서 NPC가 녹색 클릭을 수락하도록 활성화하세요.",
+        "noSpellclick": "다음에 구성된 주문이 없습니다:",
+        "duplicateSpellclickAria": "spellclick 행 복제",
+        "removeSpellclickAria": "spellclick 행 제거",
+        "invalidSpellclick": "다음 행에 유효한 {{column}} (> 0)을 입력하세요: {{rows}}.",
+        "vehicleDesc": "이 탈것 크리처의 좌석(seat_id)에 자동으로 스폰되는 탑승자 및 포탑.",
+        "addAccessory": "액세서리 추가",
+        "missingVehicleBefore": "값이 템플릿 탭에서",
+        "missingVehicleAfter": "입니다. 월드에서 좌석을 활성화하려면 유효한 탈것 ID를 설정하세요.",
+        "noAccessories": "다음에 구성된 액세서리가 없습니다:",
+        "descriptionPlaceholder": "예: 포탑 사수 (좌석 0)",
+        "duplicateAccessoryAria": "탈것 액세서리 복제",
+        "removeAccessoryAria": "탈것 액세서리 제거",
+        "invalidVehicle": "다음 행에 유효한 {{column}} (> 0) 및 seat_id를 입력하세요: {{rows}}."
+      },
+      "templateAddon": {
+        "description": "추가 템플릿 데이터(경로, 탈것, bytes, 오라) · creature_template_addon에 저장됩니다 (트랜잭션 내 DELETE + INSERT).",
+        "tableLabel": "creature_template_addon 행"
+      },
+      "text": {
+        "description": "크리처 대사(SmartAI에서 사용) · creature_text에 저장됩니다 (트랜잭션 내 DELETE + INSERT).",
+        "emptyMessage": "이 크리처에 대한 creature_text 텍스트가 없습니다. \"행 추가\"를 사용하세요.",
+        "tableLabel": "creature_text 행"
+      },
+      "trainer": {
+        "legacyDesc": "이 기술 전문가가 가르치는 주문 목록 · npc_trainer에 저장됩니다 (트랜잭션 내 DELETE + INSERT). 음수 SpellID는 전문가 템플릿을 참조합니다.",
+        "legacyEmpty": "이 크리처에 대한 npc_trainer 주문이 구성되어 있지 않습니다. \"행 추가\"를 사용하세요.",
+        "legacyTableLabel": "npc_trainer 행",
+        "invalidId": "유효하지 않은 TrainerId",
+        "emptyTitle": "기술 전문가를 편집하려면 저장된 크리처를 선택하세요.",
+        "emptyDesc": "저장되지 않은 복제 레코드에는 데이터베이스 행이 없습니다.",
+        "description": "크리처에 기술 전문가(trainer.Id)를 할당합니다 — AC/TC · creature_default_trainer에 저장됩니다 (DELETE + INSERT).",
+        "loading": "creature_default_trainer 로드 중…",
+        "loadError": "creature_default_trainer를 로드하지 못했습니다",
+        "aboutAria": "TrainerId 정보",
+        "aboutHeading": "TrainerId 정보",
+        "knownTitle": "기술 전문가 {{id}} — {{label}}",
+        "noneAssigned": "할당된 기술 전문가 없음",
+        "unknownTitle": "TrainerId {{id}} — 알려진 클래식 기술 전문가가 아님",
+        "knownDesc": "기본 콘텐츠의 클래식 기술 전문가 중 하나입니다 — 크리처가 {{label}} 교관으로 동작합니다.",
+        "unknownDesc": "데이터베이스가 `trainer` / `trainer_spell` (AC/TC)에 사용자 지정 기술 전문가를 정의하는 경우 아래 목록 외의 값도 허용됩니다. 해당 테이블이 없으면 서버가 이 주문 목록을 확인할 수 없습니다.",
+        "classicExamples": "클래식 예시: 1 전사 · 3 성기사 · 7 사냥꾼 · 9 도적 · 11 사제 · 13 죽음의 기사 · 14 주술사 · 16 마법사 · 31 흑마법사 · 33 드루이드 · 36 탈것 및 비행.",
+        "placeholder": "예: 16",
+        "noTrainerStatus": "할당된 기술 전문가 없음",
+        "commonValuesHelp": "자주 사용하는 값: 1 — 전사 · 3 — 성기사 · 7 — 사냥꾼 · 9 — 도적 · 11 — 사제 · 13 — 죽음의 기사 · 14 — 주술사 · 16 — 마법사 · 31 — 흑마법사 · 33 — 드루이드 · 36 — 탈것 및 비행. 할당을 제거하려면 비워 두세요. 전체 기술 전문가 테이블은 `trainer`에 있습니다.",
+        "idLabel": "Trainer ID"
+      },
+      "vendor": {
+        "description": "이 크리처가 판매하는 아이템 · npc_vendor에 저장됩니다 (트랜잭션 내 DELETE + INSERT).",
+        "emptyMessage": "이 크리처에 대한 npc_vendor 아이템이 없습니다. \"행 추가\"를 사용하세요.",
+        "tableLabel": "npc_vendor 행",
+        "itemConditionsLabel": "아이템별 조건 (SourceType 23):",
+        "itemConditionsButton": "아이템 #{{id}} 조건"
+      },
+      "repeatable": {
+        "duplicate": "복제",
+        "removeItem": "#{{n}} 제거",
+        "reorderItem": "#{{n}}의 순서를 변경하려면 드래그하거나 ↑/↓를 누르세요",
+        "text": {
+          "add": "텍스트 추가",
+          "cardLabel": "텍스트 #{{n}}",
+          "fields": {
+            "groupId": "그룹",
+            "id": "ID",
+            "type": "유형",
+            "text": "텍스트",
+            "textPlaceholder": "크리처 대사…",
+            "language": "언어",
+            "probability": "확률 (%)",
+            "emote": "감정표현",
+            "duration": "지속시간 (ms)",
+            "sound": "사운드 (ID)",
+            "broadcastTextId": "Broadcast Text ID",
+            "textRange": "범위",
+            "comment": "주석",
+            "commentPlaceholder": "선택적 메모…"
+          }
+        },
+        "spawn": {
+          "add": "스폰 추가",
+          "cardLabel": "스폰 #{{n}}",
+          "fields": {
+            "guid": "GUID",
+            "map": "지도",
+            "zoneId": "지역",
+            "areaId": "구역",
+            "equipmentId": "장비 ID",
+            "posX": "위치 X",
+            "posY": "위치 Y",
+            "posZ": "위치 Z",
+            "orientation": "방향",
+            "respawn": "재생성 (초)",
+            "waypoint": "웨이포인트",
+            "curHealth": "현재 생명력",
+            "curMana": "현재 마나",
+            "movementType": "이동",
+            "scriptName": "ScriptName"
+          }
+        },
+        "addon": {
+          "add": "애드온 추가",
+          "addTemplate": "템플릿 애드온 구성",
+          "cardLabel": "애드온 #{{n}}",
+          "templateCardLabel": "템플릿 애드온",
+          "fields": {
+            "guid": "GUID (스폰)",
+            "pathId": "경로 (path_id)",
+            "mount": "탈것 (DisplayID)",
+            "mountCreatureId": "Mount Creature ID",
+            "standState": "Stand State",
+            "animTier": "Animation Tier",
+            "visFlags": "Visibility Flags",
+            "sheathState": "Sheath State",
+            "pvpFlags": "PvP Flags",
+            "bytes1": "Bytes1",
+            "bytes2": "Bytes2",
+            "emote": "감정표현",
+            "visRange": "가시 거리",
+            "auras": "오라",
+            "aurasPlaceholder": "공백으로 구분된 주문 ID (예: 12345 67890)"
+          }
+        },
+        "vendor": {
+          "add": "상인 아이템 추가",
+          "cardLabel": "아이템 #{{n}}",
+          "fields": {
+            "slot": "슬롯",
+            "item": "아이템",
+            "maxCount": "최대 재고",
+            "incrTime": "재입고 (초)",
+            "extendedCost": "추가 비용",
+            "type": "유형"
+          }
+        },
+        "equip": {
+          "add": "장비 세트 추가",
+          "cardLabel": "세트 #{{n}}",
+          "fields": {
+            "id": "세트 ID",
+            "mainHand": "주장비 (ItemID1)",
+            "offHand": "보조장비 (ItemID2)",
+            "ranged": "원거리 (ItemID3)",
+            "verifiedBuild": "VerifiedBuild"
+          }
+        },
+        "movement": {
+          "add": "이동 구성",
+          "cardLabel": "이동",
+          "fields": {
+            "ground": "지상",
+            "swim": "수영",
+            "flight": "비행",
+            "rooted": "고정됨",
+            "chase": "추적",
+            "random": "무작위",
+            "pauseTimer": "상호작용 일시정지 (ms)"
+          }
+        },
+        "reputation": {
+          "add": "평판 구성",
+          "cardLabel": "처치 시 평판",
+          "fields": {
+            "faction1": "진영 1",
+            "value1": "수치 1",
+            "maxStanding1": "최대 등급 1",
+            "isTeamAward1": "팀 보상 1",
+            "faction2": "진영 2",
+            "value2": "수치 2",
+            "maxStanding2": "최대 등급 2",
+            "isTeamAward2": "팀 보상 2",
+            "teamDependent": "팀 종속"
+          }
+        },
+        "model": {
+          "add": "모델 추가",
+          "cardLabel": "모델 #{{n}}",
+          "fields": {
+            "idx": "인덱스 (Idx)",
+            "displayId": "DisplayID",
+            "scale": "크기 배율",
+            "probability": "확률",
+            "verifiedBuild": "VerifiedBuild"
+          }
+        }
+      }
+    }
+  },
+  "extendedCost": {
+    "openPicker": "ExtendedCost 선택 (DBC)",
+    "pickerTitle": "ItemExtendedCost · 빌드 {{build}}",
+    "searchPlaceholder": "ID, 아이템 또는 화폐로 검색…",
+    "clear": "지우기 (0)",
+    "loading": "ItemExtendedCost 로드 중…",
+    "unavailable": "빌드 {{build}}용 item-extended-cost.dat을 찾을 수 없습니다. 설정 → 리소스에서 DBC 팩을 가져오세요.",
+    "noResults": "이 검색과 일치하는 ExtendedCost가 없습니다.",
+    "honor": "명예 {{count}}",
+    "arena": "투기장 {{count}}",
+    "rating": "평점 {{rating}}+",
+    "none": "없음",
+    "useCustomId": "ID #{{id}} 사용",
+    "filters": {
+      "all": "전체",
+      "items": "아이템",
+      "honor": "명예",
+      "arena": "투기장",
+      "currencies": "화폐"
+    }
+  },
+  "questEditor": {
+    "repeatable": {
+      "requiredItems": {
+        "title": "필수 아이템",
+        "add": "필수 아이템 추가"
+      },
+      "itemDrops": {
+        "title": "아이템 드롭",
+        "add": "아이템 드롭 추가"
+      },
+      "rewardItems": {
+        "title": "보상 아이템",
+        "add": "보상 아이템 추가"
+      },
+      "rewardChoiceItems": {
+        "title": "선택 보상 아이템",
+        "add": "선택 아이템 추가"
+      },
+      "requiredNpcOrGo": {
+        "title": "필수 크리처 / GameObject",
+        "add": "크리처 또는 gameobject 추가"
+      },
+      "rewardFactions": {
+        "title": "보상 진영",
+        "add": "보상 진영 추가"
+      }
+    },
+    "sections": {
+      "basic": "기본",
+      "flags": "플래그 및 연계",
+      "texts": "텍스트",
+      "objectives": "목표",
+      "rewards": "보상"
+    },
+    "tabs": {
+      "Template": "템플릿",
+      "Objectives": "목표",
+      "Dialogue & Addon": "대화 및 애드온",
+      "Locales Quest": "퀘스트 번역",
+      "Starters & Enders": "시작 및 완료 NPC",
+      "POI": "POI",
+      "SmartAI": "SmartAI",
+      "Query": "쿼리"
+    },
+    "meta": {
+      "type": "유형",
+      "minLevel": "최소 레벨",
+      "rewardMoney": "보상 골드"
+    },
+    "conditions": "조건"
+  },
+  "factionField": {
+    "selectLabel": "진영 선택",
+    "none": "없음 (0)",
+    "searchPlaceholder": "이름 또는 ID로 진영 검색…",
+    "useCustomId": "진영 #{{id}} 사용",
+    "noResults": "진영을 찾을 수 없습니다."
+  },
+  "gameObjectEditor": {
+    "data": {
+      "description": "아래에 표시되는 데이터 필드는 선택한 GameObject 유형에 따라 달라집니다 (예: 상자는 Data0–Data2에 LockID와 LootID를 사용합니다).",
+      "showUnused": "사용하지 않는 Data 필드 {{count}}개 표시",
+      "hideUnused": "사용하지 않는 Data 필드 {{count}}개 숨기기"
+    }
+  },
+  "creatureEditor": {
+    "repeatable": {
+      "questItems": {
+        "add": "퀘스트 아이템 추가"
+      }
+    },
+    "sections": {
+      "basic": "기본",
+      "classification": "분류",
+      "loot": "전리품",
+      "resistance": "저항력",
+      "questItems": "퀘스트 아이템",
+      "flags": "플래그",
+      "modifiers": "배율",
+      "behaviour": "행동 및 스크립트",
+      "trainer": "기술 전문가",
+      "spells": "주문"
+    },
+    "tabs": {
+      "Template": "템플릿",
+      "Addon": "애드온",
+      "Model": "모델",
+      "Model Info": "모델 정보",
+      "Movement": "이동",
+      "Reputation": "평판",
+      "Equip": "장비",
+      "Vendor": "상인",
+      "Trainer": "기술 전문가",
+      "Loot": "전리품",
+      "Spawn": "스폰",
+      "Involved in": "관련 항목",
+      "Locales": "번역",
+      "Text": "텍스트",
+      "SpellClick / Vehicle": "주문 클릭 / 탈것",
+      "Query": "쿼리"
+    },
+    "meta": {
+      "subname": "칭호",
+      "level": "레벨",
+      "aiName": "AIName"
+    }
+  },
+  "moneyField": {
+    "gold": "골드",
+    "silver": "실버",
+    "copper": "코퍼",
+    "rawCopper": "코퍼 합계",
+    "clear": "지우기 (0)",
+    "negative": "음수 (−)",
+    "positive": "양수 (+)"
+  },
+  "aiChat": {
+    "button": "AI Chat",
+    "title": "AI Assistant",
+    "assistantName": "Assistant",
+    "providerLabel": "Provider",
+    "configureProviderHint": "No AI provider configured yet. Add a local CLI or API key in Settings -> AI Models.",
+    "openSettings": "Open AI Settings",
+    "clearChat": "Clear conversation",
+    "emptyTitle": "Ask or request changes to this record",
+    "emptyDescription": "You can ask questions about fields or ask the AI to edit, rebalance, or rewrite values. Proposed changes are shown as a diff before applying.",
+    "inputPlaceholder": "Ask something or describe the changes you want...",
+    "inputHint": "Enter to send · Shift+Enter for new line",
+    "send": "Send",
+    "thinking": "Thinking...",
+    "noProvider": "Select or configure an AI provider first.",
+    "beforePreview": "Before",
+    "afterPreview": "After (Preview)",
+    "fieldChanges": "Proposed changes ({{count}})",
+    "applySelected": "Apply ({{count}})",
+    "appliedBadge": "Applied",
+    "appliedChanges": "Applied {{count}} AI field changes to the form.",
+    "suggestions": {
+      "item": {
+        "0": "Explain the current stats and flags of this item",
+        "1": "Improve the name and flavor description",
+        "2": "Adjust stats and item level cleanly"
+      },
+      "creature": {
+        "0": "Explain this creature flags and combat modifiers",
+        "1": "Turn this NPC into a tougher dungeon boss",
+        "2": "Improve name and subname for lore consistency"
+      },
+      "gameobject": {
+        "0": "Explain this GameObject type and data fields",
+        "1": "Rename and adjust object scale",
+        "2": "Suggest appropriate caption and icon"
+      },
+      "quest": {
+        "0": "Rewrite the quest title and description with richer lore",
+        "1": "Review level, rewards, and flags for consistency",
+        "2": "Make the objective log description clearer"
+      },
+      "gossip": {
+        "0": "Search gossip menus by text or ID",
+        "1": "Create dialogue options (vendor, teleport, submenu) for this menu",
+        "2": "Write more immersive NPC dialogue text"
+      },
+      "waypoints": {
+        "0": "Search a waypoint path by PathID or comment",
+        "1": "Explain move_type, delay, and orientation fields",
+        "2": "Generate SQL for a patrol path with delays"
+      },
+      "conditions": {
+        "0": "Search conditions by SourceType or Entry",
+        "1": "Create a condition requiring a completed quest and minimum level",
+        "2": "Explain how ElseGroup and NegativeCondition work"
+      },
+      "smartai": {
+        "0": "이 SmartAI 스크립트의 이벤트, 액션, 대상을 설명해 주세요",
+        "1": "대사와 주문이 포함된 전투 SmartAI 스크립트를 만들어 주세요",
+        "2": "오류가 없도록 주석과 매개변수를 검토해 주세요"
+      }
+    },
+    "noRecordSelected": "No record open (ask AI to search)",
+    "searchingDb": "Searching database...",
+    "openedRecord": "Opened record #{{id}} in editor",
+    "noSearchResults": "No matching records found in database.",
+    "searchResultsLabel": "Found ({{count}}) — click to open:",
+    "entityLabels": {
+      "item": "Item",
+      "creature": "Creature",
+      "gameobject": "GameObject",
+      "quest": "Quest",
+      "gossip": "Gossip",
+      "waypoints": "Waypoints",
+      "conditions": "Conditions",
+      "smartai": "SmartAI"
+    },
+    "proposedSql": "Proposed SQL ({{count}})",
+    "executedBadge": "Executed",
+    "copySql": "Copy SQL",
+    "executeSql": "Execute SQL"
+  },
+  "gameobjectEditor": {
+    "sections": {
+      "basic": "기본",
+      "cast": "시전 및 스크립트",
+      "addon": "애드온 및 퀘스트 아이템",
+      "data": "오브젝트 데이터"
+    },
+    "tabs": {
+      "Template": "템플릿",
+      "Template Addon": "템플릿 애드온",
+      "Locales": "번역",
+      "Quest Starter": "퀘스트 시작",
+      "Quest Ender": "퀘스트 완료",
+      "Loot": "전리품",
+      "Spawn": "스폰",
+      "Involved in": "관련 항목",
+      "SmartAI": "SmartAI",
+      "Query": "쿼리"
+    },
+    "meta": {
+      "type": "유형",
+      "displayId": "DisplayID",
+      "size": "크기",
+      "iconName": "아이콘"
+    },
+    "loot": {
+      "title": "오브젝트 전리품",
+      "description": "상자, 채집 노드, 낚시터 전리품 (gameobject_loot_template · 상자의 Data1 또는 오브젝트 entry)."
+    }
+  },
+  "smartAiUi": {
+    "refresh": "SmartAI 목록 새로고침",
+    "searchPlaceholder": "entry, -GUID 또는 주석 검색...",
+    "searchLabel": "SmartAI 스크립트 검색",
+    "eventId": "Event ID",
+    "eventIdFilter": "Event ID로 필터",
+    "actionId": "Action ID",
+    "actionIdFilter": "Action ID로 필터",
+    "sourceTypeLabel": "SmartAI 소스 유형",
+    "entryOrGuid": "Entry 또는 -GUID",
+    "entryOrGuidLabel": "스크립트 Entry 또는 GUID",
+    "title": "SmartAI 탐색기",
+    "openCreateScript": "스크립트 열기 / 만들기",
+    "open": "열기",
+    "connectHint": "smart_scripts 목록을 보려면 데이터베이스에 연결하세요.",
+    "loading": "스크립트 불러오는 중…",
+    "empty": "현재 필터에 맞는 스크립트가 없습니다.",
+    "stepSingular": "단계",
+    "stepPlural": "단계",
+    "editorTitle": "SmartAI 편집기",
+    "backTo": "{{type}} #{{entry}}(으)로 돌아가기",
+    "goTo": "{{target}}(으)로 이동",
+    "creatures": "크리처",
+    "gameobjects": "게임오브젝트",
+    "emptyTitle": "왼쪽에서 스크립트를 선택하거나 Entry / -GUID를 입력하세요.",
+    "emptyDesc": "Creatures (0), GameObjects (1), AreaTriggers (2), Timed ActionLists (9)를 한곳에서 편집할 수 있습니다."
+  },
+  "conditionsUi": {
+    "refresh": "조건 다시 불러오기",
+    "filterSourceType": "SourceType으로 필터",
+    "searchPlaceholder": "ID, 그룹, 주석 검색…",
+    "searchLabel": "조건 검색",
+    "conditionTypePlaceholder": "ConditionType 필터 (예: 8, 9)…",
+    "conditionTypeLabel": "ConditionType으로 필터",
+    "scopeSourceType": "범위 SourceType",
+    "title": "조건",
+    "openCreateScope": "범위 열기 / 만들기",
+    "openScope": "범위 열기",
+    "connectHint": "{{table}} 목록을 보려면 데이터베이스에 연결하세요.",
+    "loading": "조건 불러오는 중…",
+    "empty": "현재 필터에 맞는 조건이 없습니다.",
+    "ruleSingular": "규칙",
+    "rulePlural": "규칙",
+    "groupLabel": "그룹",
+    "entryLabel": "Entry",
+    "idLabel": "ID"
+  },
+  "gossipUi": {
+    "refreshNpcText": "npc_text 목록 다시 불러오기",
+    "searchNpcTextPlaceholder": "ID 또는 텍스트 검색…",
+    "searchNpcTextLabel": "npc_text 검색",
+    "openIdPlaceholder": "ID 열기…",
+    "openNpcTextLabel": "ID로 npc_text 열기",
+    "refreshMenus": "메뉴 다시 불러오기",
+    "searchMenuPlaceholder": "MenuID, 텍스트 또는 크리처 검색…",
+    "searchMenuLabel": "gossip 메뉴 검색",
+    "openMenuIdPlaceholder": "MenuID 열기…",
+    "openMenuLabel": "MenuID 직접 열기",
+    "title": "가십 & 대화",
+    "menusTab": "메뉴 & 옵션",
+    "npcTextTab": "NPC 텍스트 ({{table}})",
+    "broadcastTab": "브로드캐스트 텍스트 ({{table}})",
+    "broadcastOff": "브로드캐스트 텍스트 (꺼짐)",
+    "new": "새로 만들기",
+    "open": "열기",
+    "connectNpcText": "목록을 보려면 데이터베이스에 연결하세요.",
+    "loading": "불러오는 중…",
+    "emptyNpcText": "텍스트를 찾을 수 없습니다.",
+    "emptyValue": "(비어 있음)",
+    "selectNpcTextHint": "왼쪽에서 {{table}} 항목을 선택하거나 \"새로 만들기\"를 클릭하세요.",
+    "connectMenus": "가십 메뉴를 보려면 데이터베이스에 연결하세요.",
+    "loadingMenus": "메뉴 불러오는 중…",
+    "emptyMenus": "메뉴를 찾을 수 없습니다.",
+    "backToMenu": "메뉴 #{{id}}(으)로 돌아가기",
+    "menuLabel": "메뉴 #{{id}}"
+  },
+  "waypointsUi": {
+    "refresh": "웨이포인트 경로 다시 불러오기",
+    "searchSpawnPlaceholder": "PathID 또는 크리처 검색…",
+    "searchCommentPlaceholder": "PathID 또는 주석 검색…",
+    "searchLabel": "웨이포인트 경로 검색",
+    "openPathPlaceholder": "PathID 열기…",
+    "openPathLabel": "PathID 직접 열기",
+    "title": "웨이포인트 & 경로",
+    "spawnPaths": "스폰 경로 ({{table}})",
+    "smartPaths": "SmartAI 경로 ({{table}})",
+    "new": "새로 만들기",
+    "open": "열기",
+    "connectHint": "경로 목록을 보려면 데이터베이스에 연결하세요.",
+    "loading": "경로 불러오는 중…",
+    "empty": "경로를 찾을 수 없습니다.",
+    "pathLabel": "경로 #{{id}}",
+    "pointsRefs": "{{points}} pts · {{refs}} ref"
+  },
+  "trainerTab": {
+    "spellId": "Spell ID",
+    "moneyCost": "Money Cost",
+    "reqLevel": "Required Level",
+    "reqSkillLine": "Required Skill Line",
+    "reqSkillRank": "Required Skill Rank"
+  },
+  "questLocaleTab": {
+    "title": "Title",
+    "details": "Details",
+    "objectives": "Objectives",
+    "endText": "End Text",
+    "completedText": "Completed Text",
+    "rewardText": "Reward Text",
+    "completionText": "Completion Text"
+  },
+  "smartAiEditor": {
+    "unsavedChanges": "Unsaved changes",
+    "ensureAiNameAria": "Ensure {{aiName}}",
+    "setAiName": "Set",
+    "openFullEditor": "Open in SmartAI Editor",
+    "loading": "Loading SmartAI scripts…",
+    "emptyTitle": "No scripts in smart_scripts for {{type}} #{{entry}}.",
+    "emptyDesc": "Add the first SmartAI step to configure events, actions, and targets.",
+    "addFirstStep": "Add SmartAI step",
+    "stepsCount": "Steps ({{count}})",
+    "newStep": "New step",
+    "duplicateStepAria": "Duplicate step #{{id}}",
+    "removeStepAria": "Remove step #{{id}}",
+    "editingStep": "Editing step #{{id}}",
+    "showAllParamsAria": "Show all parameters",
+    "showAllParams": "Show all params (1–6)",
+    "sectionControl": "Identification & Control",
+    "linkLabel": "Link (next ID)",
+    "phaseMask": "Phase Mask",
+    "chance": "Chance (%)",
+    "eventFlags": "Event Flags",
+    "comment": "Comment",
+    "commentPlaceholder": "Ex: Defias Pillager - On Aggro - Cast Fireball",
+    "generateComment": "Generate comment",
+    "sectionEvent": "Event (Trigger)",
+    "eventType": "Event Type",
+    "sectionAction": "Action",
+    "actionType": "Action Type",
+    "editActionList": "Edit ActionList #{{id}}",
+    "editWaypoint": "Edit Waypoint #{{id}}",
+    "conditionsStep": "Conditions (Step #{{id}})",
+    "sectionTarget": "Target",
+    "targetType": "Target Type",
+    "addRow": "Add row",
+    "pendingQueryHint": "Pending changes — open Query to review and execute",
+    "stepSingular": "step",
+    "stepPlural": "steps",
+    "nullTitle": "Select a {{type}} record to edit SmartAI.",
+    "nullDesc": "Unsaved records or entries without an ID have no scripts in smart_scripts.",
+    "sources": {
+      "0": "Creature scripts (entry > 0 for creature_template, or < 0 for spawn GUID).",
+      "1": "GameObject scripts (entry > 0 for gameobject_template, or < 0 for spawn GUID).",
+      "2": "Scripts triggered when entering/leaving AreaTriggers (linked via areatrigger_scripts).",
+      "9": "Reusable timed sequences invoked via CALL_TIMED_ACTIONLIST (80/87)."
+    }
+  }
+}

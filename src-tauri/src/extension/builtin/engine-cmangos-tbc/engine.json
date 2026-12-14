@@ -1,0 +1,798 @@
+{
+  "specVersion": 1,
+  "id": "cmangos-tbc",
+  "label": "CMaNGOS TBC (8606)",
+  "shortLabel": "CMaNGOS TBC",
+  "description": "CMaNGOS TBC (2.4.3, build 8606)",
+  "build": "8606",
+  "default": false,
+  "hasPreQuest": true,
+  "tables": {
+    "item_template": {
+      "verifiedColumn": null,
+      "scriptName": {
+        "mode": "column",
+        "expression": "`i`.`ScriptName`"
+      },
+      "scriptOnly": "`i`.`ScriptName` <> ''",
+      "selectColumns": [
+        "entry",
+        "class",
+        "subclass",
+        "name",
+        "displayid",
+        "Quality",
+        "InventoryType",
+        "ItemLevel",
+        "RequiredLevel",
+        "BuyCount",
+        "BuyPrice",
+        "SellPrice",
+        "Flags",
+        "bonding",
+        "Material",
+        "stackable",
+        "maxcount",
+        "ContainerSlots",
+        "itemset",
+        "RandomProperty",
+        "RandomSuffix",
+        "delay",
+        "RangedModRange",
+        "description"
+      ],
+      "formDropKeys": [],
+      "formDropPatterns": [],
+      "formAliases": {
+        "wdbverified": "verifiedbuild",
+        "extraflags": "flagsextra"
+      },
+      "writeExcludedKeys": [
+        "verifiedbuild",
+        "flags3",
+        "flagscustom",
+        "soundoverridesubclass",
+        "currencysubstitutionid",
+        "currencysubstitutioncount",
+        "unk430_1",
+        "unk430_2",
+        "statscalingfactor",
+        "holidayid",
+        "itemlimitcategory",
+        "statscount",
+        "scalingstatdistribution",
+        "scalingstatvalue"
+      ],
+      "writeAliases": {
+        "flagsextra": "ExtraFlags",
+        "requireddisenchantskill": "RequiredDisenchantSkill",
+        "armordamagemodifier": "ArmorDamageModifier"
+      }
+    },
+    "quest_template": {
+      "verifiedColumn": null,
+      "listing": {
+        "id": "entry",
+        "logTitle": "Title",
+        "questLevel": "QuestLevel",
+        "minLevel": "MinLevel",
+        "questType": "Type",
+        "sortId": "ZoneOrSort",
+        "rewardMoney": "RewOrReqMoney",
+        "nextQuest": "NextQuestId"
+      },
+      "formAliases": {
+        "entry": "id",
+        "title": "logtitle",
+        "type": "questtype",
+        "zoneorsort": "questsortid",
+        "suggestedplayers": "suggestedgroupnum",
+        "srcitemid": "startitem",
+        "limittime": "timeallowed",
+        "questflags": "flags",
+        "requiredraces": "allowableraces",
+        "requiredclasses": "allowableclasses",
+        "details": "questdescription",
+        "objectives": "logdescription",
+        "endtext": "areadescription",
+        "prevquestid": "prevquestid",
+        "nextquestid": "nextquestid",
+        "reworreqmoney": "rewardmoney",
+        "rewspell": "rewardspell",
+        "repobjectivefaction": "requiredfactionid1",
+        "repobjectivevalue": "requiredfactionvalue1",
+        "reqitemid1": "requireditemid1",
+        "reqitemcount1": "requireditemcount1",
+        "reqcreatureorgoid1": "requirednpcorgo1",
+        "reqcreatureorgocount1": "requirednpcorgocount1",
+        "reqsourceid1": "itemdrop1",
+        "reqsourcecount1": "itemdropquantity1",
+        "rewitemid1": "rewarditem1",
+        "rewitemcount1": "rewardamount1",
+        "reqitemid2": "requireditemid2",
+        "reqitemcount2": "requireditemcount2",
+        "reqcreatureorgoid2": "requirednpcorgo2",
+        "reqcreatureorgocount2": "requirednpcorgocount2",
+        "reqsourceid2": "itemdrop2",
+        "reqsourcecount2": "itemdropquantity2",
+        "rewitemid2": "rewarditem2",
+        "rewitemcount2": "rewardamount2",
+        "reqitemid3": "requireditemid3",
+        "reqitemcount3": "requireditemcount3",
+        "reqcreatureorgoid3": "requirednpcorgo3",
+        "reqcreatureorgocount3": "requirednpcorgocount3",
+        "reqsourceid3": "itemdrop3",
+        "reqsourcecount3": "itemdropquantity3",
+        "rewitemid3": "rewarditem3",
+        "rewitemcount3": "rewardamount3",
+        "reqitemid4": "requireditemid4",
+        "reqitemcount4": "requireditemcount4",
+        "reqcreatureorgoid4": "requirednpcorgo4",
+        "reqcreatureorgocount4": "requirednpcorgocount4",
+        "reqsourceid4": "itemdrop4",
+        "reqsourcecount4": "itemdropquantity4",
+        "rewitemid4": "rewarditem4",
+        "rewitemcount4": "rewardamount4",
+        "rewchoiceitemid1": "rewardchoiceitemid1",
+        "rewchoiceitemcount1": "rewardchoiceitemquantity1",
+        "rewchoiceitemid2": "rewardchoiceitemid2",
+        "rewchoiceitemcount2": "rewardchoiceitemquantity2",
+        "rewchoiceitemid3": "rewardchoiceitemid3",
+        "rewchoiceitemcount3": "rewardchoiceitemquantity3",
+        "rewchoiceitemid4": "rewardchoiceitemid4",
+        "rewchoiceitemcount4": "rewardchoiceitemquantity4",
+        "rewchoiceitemid5": "rewardchoiceitemid5",
+        "rewchoiceitemcount5": "rewardchoiceitemquantity5",
+        "rewchoiceitemid6": "rewardchoiceitemid6",
+        "rewchoiceitemcount6": "rewardchoiceitemquantity6",
+        "rewrepfaction1": "rewardfactionid1",
+        "rewrepvalue1": "rewardfactionvalue1",
+        "rewrepfaction2": "rewardfactionid2",
+        "rewrepvalue2": "rewardfactionvalue2",
+        "rewrepfaction3": "rewardfactionid3",
+        "rewrepvalue3": "rewardfactionvalue3",
+        "rewrepfaction4": "rewardfactionid4",
+        "rewrepvalue4": "rewardfactionvalue4",
+        "rewrepfaction5": "rewardfactionid5",
+        "rewrepvalue5": "rewardfactionvalue5",
+        "wdbverified": "verifiedbuild"
+      },
+      "formDropKeys": [],
+      "formObjectiveTextPattern": null,
+      "writeExcludedKeys": [
+        "verifiedbuild",
+        "zoneorsort",
+        "rewardnextquest",
+        "rewardmoneydifficulty",
+        "rewardtitle",
+        "rewardkillhonor",
+        "requiredfactionid2",
+        "requiredfactionvalue2",
+        "rewardfactionoverride1",
+        "rewardfactionoverride2",
+        "rewardfactionoverride3",
+        "rewardfactionoverride4",
+        "rewardfactionoverride5",
+        "questcompletionlog",
+        "requireditemid5",
+        "requireditemid6",
+        "requireditemcount5",
+        "requireditemcount6",
+        "rewardtalents",
+        "rewardarenapoints",
+        "rewardxpdifficulty",
+        "rewardhonor",
+        "requiredplayerkills"
+      ],
+      "writeAliases": {
+        "id": "entry",
+        "logtitle": "Title",
+        "questtype": "Type",
+        "questsortid": "ZoneOrSort",
+        "suggestedgroupnum": "SuggestedPlayers",
+        "startitem": "SrcItemId",
+        "timeallowed": "LimitTime",
+        "flags": "QuestFlags",
+        "allowableraces": "RequiredRaces",
+        "allowableclasses": "RequiredClasses",
+        "questdescription": "Details",
+        "logdescription": "Objectives",
+        "areadescription": "EndText",
+        "prevquestid": "PrevQuestId",
+        "nextquestid": "NextQuestId",
+        "rewardmoney": "RewOrReqMoney",
+        "rewardspell": "RewSpell",
+        "requiredfactionid1": "RepObjectiveFaction",
+        "requiredfactionvalue1": "RepObjectiveValue",
+        "requireditemid1": "ReqItemId1",
+        "requireditemcount1": "ReqItemCount1",
+        "requirednpcorgo1": "ReqCreatureOrGOId1",
+        "requirednpcorgocount1": "ReqCreatureOrGOCount1",
+        "itemdrop1": "ReqSourceId1",
+        "itemdropquantity1": "ReqSourceCount1",
+        "rewarditem1": "RewItemId1",
+        "rewardamount1": "RewItemCount1",
+        "requireditemid2": "ReqItemId2",
+        "requireditemcount2": "ReqItemCount2",
+        "requirednpcorgo2": "ReqCreatureOrGOId2",
+        "requirednpcorgocount2": "ReqCreatureOrGOCount2",
+        "itemdrop2": "ReqSourceId2",
+        "itemdropquantity2": "ReqSourceCount2",
+        "rewarditem2": "RewItemId2",
+        "rewardamount2": "RewItemCount2",
+        "requireditemid3": "ReqItemId3",
+        "requireditemcount3": "ReqItemCount3",
+        "requirednpcorgo3": "ReqCreatureOrGOId3",
+        "requirednpcorgocount3": "ReqCreatureOrGOCount3",
+        "itemdrop3": "ReqSourceId3",
+        "itemdropquantity3": "ReqSourceCount3",
+        "rewarditem3": "RewItemId3",
+        "rewardamount3": "RewItemCount3",
+        "requireditemid4": "ReqItemId4",
+        "requireditemcount4": "ReqItemCount4",
+        "requirednpcorgo4": "ReqCreatureOrGOId4",
+        "requirednpcorgocount4": "ReqCreatureOrGOCount4",
+        "itemdrop4": "ReqSourceId4",
+        "itemdropquantity4": "ReqSourceCount4",
+        "rewarditem4": "RewItemId4",
+        "rewardamount4": "RewItemCount4",
+        "rewardchoiceitemid1": "RewChoiceItemId1",
+        "rewardchoiceitemquantity1": "RewChoiceItemCount1",
+        "rewardchoiceitemid2": "RewChoiceItemId2",
+        "rewardchoiceitemquantity2": "RewChoiceItemCount2",
+        "rewardchoiceitemid3": "RewChoiceItemId3",
+        "rewardchoiceitemquantity3": "RewChoiceItemCount3",
+        "rewardchoiceitemid4": "RewChoiceItemId4",
+        "rewardchoiceitemquantity4": "RewChoiceItemCount4",
+        "rewardchoiceitemid5": "RewChoiceItemId5",
+        "rewardchoiceitemquantity5": "RewChoiceItemCount5",
+        "rewardchoiceitemid6": "RewChoiceItemId6",
+        "rewardchoiceitemquantity6": "RewChoiceItemCount6",
+        "rewardfactionid1": "RewRepFaction1",
+        "rewardfactionvalue1": "RewRepValue1",
+        "rewardfactionid2": "RewRepFaction2",
+        "rewardfactionvalue2": "RewRepValue2",
+        "rewardfactionid3": "RewRepFaction3",
+        "rewardfactionvalue3": "RewRepValue3",
+        "rewardfactionid4": "RewRepFaction4",
+        "rewardfactionvalue4": "RewRepValue4",
+        "rewardfactionid5": "RewRepFaction5",
+        "rewardfactionvalue5": "RewRepValue5"
+      }
+    },
+    "creature_template": {
+      "verifiedColumn": null,
+      "faction": "single",
+      "scriptName": {
+        "mode": "column",
+        "expression": "`i`.`ScriptName`"
+      },
+      "scriptOnly": "`i`.`ScriptName` IS NOT NULL AND `i`.`ScriptName` <> ''",
+      "aiOnly": "`i`.`AIName` IS NOT NULL AND `i`.`AIName` <> ''",
+      "selectColumns": [
+        "entry",
+        "name",
+        "subname",
+        "minlevel",
+        "maxlevel",
+        "faction",
+        "type",
+        "rank",
+        "family",
+        "type_flags",
+        "unit_class",
+        "unit_flags",
+        "unit_flags2",
+        "dynamicflags",
+        "lootid",
+        "pickpocketloot",
+        "skinloot",
+        "petspelldataid",
+        "vehicleid",
+        "iconname",
+        "gossip_menu_id",
+        "npcflag",
+        "mingold",
+        "maxgold",
+        "ainame",
+        "movementtype",
+        "hoverheight",
+        "racialleader",
+        "movementid",
+        "regenhealth",
+        "flags_extra",
+        "scriptname",
+        "exp",
+        "difficulty_entry_1",
+        "difficulty_entry_2",
+        "difficulty_entry_3",
+        "killcredit1",
+        "killcredit2",
+        "modelid1",
+        "modelid2",
+        "modelid3",
+        "modelid4",
+        "scale"
+      ],
+      "formAliases": {
+        "creaturetype": "type",
+        "npcflags": "npcflag",
+        "gossipmenuid": "gossip_menu_id",
+        "extraflags": "flags_extra",
+        "creaturetypeflags": "type_flags",
+        "unitclass": "unit_class",
+        "unitflags": "unit_flags",
+        "dynamicflags": "dynamicflags",
+        "inhabittype": "inhabit_type",
+        "regeneratestats": "regenhealth",
+        "experiencemultiplier": "exp",
+        "healthmultiplier": "healthmodifier",
+        "powermultiplier": "manamodifier",
+        "armormultiplier": "armormodifier",
+        "damagemultiplier": "damagemodifier",
+        "minlootgold": "mingold",
+        "maxlootgold": "maxgold",
+        "pickpocketlootid": "pickpocketloot",
+        "skinninglootid": "skinloot",
+        "mechanicimmunemask": "mechanic_immune_mask",
+        "schoolimmunemask": "spell_school_immune_mask",
+        "speedwalk": "speed_walk",
+        "speedrun": "speed_run",
+        "detection": "detection_range",
+        "damageschool": "dmgschool",
+        "meleebaseattacktime": "baseattacktime",
+        "rangedbaseattacktime": "rangeattacktime",
+        "trainertype": "trainer_type",
+        "trainerclass": "trainer_class",
+        "trainerrace": "trainer_race",
+        "displayid1": "modelid1",
+        "displayid2": "modelid2",
+        "displayid3": "modelid3",
+        "displayid4": "modelid4",
+        "resistanceholy": "resistance1",
+        "resistancefire": "resistance2",
+        "resistancenature": "resistance3",
+        "resistancefrost": "resistance4",
+        "resistanceshadow": "resistance5",
+        "resistancearcane": "resistance6",
+        "heroicentry": "difficulty_entry_1",
+        "wdbverified": "verifiedbuild"
+      },
+      "writeExcludedKeys": [
+        "verifiedbuild",
+        "creatureimmunitiesid",
+        "basevariance",
+        "rangevariance",
+        "type_flags2",
+        "speed_swim",
+        "speed_flight",
+        "spell1",
+        "spell2",
+        "spell3",
+        "spell4",
+        "spell5",
+        "spell6",
+        "spell7",
+        "spell8",
+        "difficulty_entry_2",
+        "difficulty_entry_3",
+        "hoverheight",
+        "vehicleid",
+        "unit_flags2",
+        "movementid",
+        "questitem1",
+        "questitem2",
+        "questitem3",
+        "questitem4",
+        "questitem5",
+        "questitem6"
+      ],
+      "writeAliases": {
+        "type": "CreatureType",
+        "npcflag": "NpcFlags",
+        "gossip_menu_id": "GossipMenuId",
+        "flags_extra": "ExtraFlags",
+        "type_flags": "CreatureTypeFlags",
+        "unit_class": "UnitClass",
+        "unit_flags": "UnitFlags",
+        "dynamicflags": "DynamicFlags",
+        "inhabit_type": "InhabitType",
+        "regenhealth": "RegenerateStats",
+        "exp": "ExperienceMultiplier",
+        "healthmodifier": "HealthMultiplier",
+        "manamodifier": "PowerMultiplier",
+        "armormodifier": "ArmorMultiplier",
+        "damagemodifier": "DamageMultiplier",
+        "mingold": "MinLootGold",
+        "maxgold": "MaxLootGold",
+        "pickpocketloot": "PickpocketLootId",
+        "skinloot": "SkinningLootId",
+        "mechanic_immune_mask": "MechanicImmuneMask",
+        "spell_school_immune_mask": "SchoolImmuneMask",
+        "speed_walk": "SpeedWalk",
+        "speed_run": "SpeedRun",
+        "detection_range": "Detection",
+        "dmgschool": "DamageSchool",
+        "baseattacktime": "MeleeBaseAttackTime",
+        "rangeattacktime": "RangedBaseAttackTime",
+        "trainer_type": "TrainerType",
+        "trainer_class": "TrainerClass",
+        "trainer_race": "TrainerRace",
+        "modelid1": "DisplayId1",
+        "modelid2": "DisplayId2",
+        "modelid3": "DisplayId3",
+        "modelid4": "DisplayId4",
+        "resistance1": "ResistanceHoly",
+        "resistance2": "ResistanceFire",
+        "resistance3": "ResistanceNature",
+        "resistance4": "ResistanceFrost",
+        "resistance5": "ResistanceShadow",
+        "resistance6": "ResistanceArcane",
+        "difficulty_entry_1": "HeroicEntry"
+      }
+    },
+    "gameobject_template": {
+      "verifiedColumn": null,
+      "listing": {
+        "entry": "entry",
+        "name": "name",
+        "type": "type",
+        "displayId": "displayId",
+        "size": "size",
+        "aiName": "ScriptName",
+        "scriptName": "ScriptName"
+      },
+      "scriptName": {
+        "mode": "column",
+        "expression": "`i`.`ScriptName`"
+      },
+      "scriptOnly": "`i`.`ScriptName` IS NOT NULL AND `i`.`ScriptName` <> ''",
+      "formAliases": {
+        "wdbverified": "verifiedbuild"
+      },
+      "writeExcludedKeys": [
+        "verifiedbuild",
+        "castbarcaption",
+        "unk1",
+        "unkint32",
+        "questitem1",
+        "questitem2",
+        "questitem3",
+        "questitem4",
+        "questitem5",
+        "questitem6"
+      ]
+    },
+    "item_enchantment_template": {
+      "tableName": "item_enchantment_template",
+      "entryColumn": "entry",
+      "enchColumn": "ench",
+      "chanceColumn": "chance"
+    },
+    "creature": {
+      "table": "creature",
+      "entryColumn": "id",
+      "hasDifficultySlots": false
+    },
+    "gossip_menu": {
+      "table": "gossip_menu",
+      "menuIdColumn": "entry",
+      "textIdColumn": "text_id",
+      "verifiedColumn": null
+    },
+    "gossip_menu_option": {
+      "table": "gossip_menu_option",
+      "menuIdColumn": "menu_id",
+      "optionIdColumn": "id",
+      "optionIconColumn": "option_icon",
+      "optionTextColumn": "option_text",
+      "optionBroadcastTextIdColumn": "option_broadcast_text",
+      "optionTypeColumn": "option_id",
+      "optionNpcFlagColumn": "npc_option_npcflag",
+      "actionMenuIdColumn": "action_menu_id",
+      "actionPoiIdColumn": "action_poi_id",
+      "boxCodedColumn": "box_coded",
+      "boxMoneyColumn": "box_money",
+      "boxTextColumn": "box_text",
+      "boxBroadcastTextIdColumn": "box_broadcast_text",
+      "verifiedColumn": null
+    },
+    "npc_text": {
+      "table": "npc_text",
+      "idColumn": "ID",
+      "textPrefix": "text",
+      "probabilityPrefix": "Prob",
+      "broadcastTextIdPrefix": null,
+      "languagePrefix": "lang",
+      "verifiedColumn": null,
+      "slotCount": 8
+    },
+    "waypoint_data": {
+      "table": "waypoint_path",
+      "idColumn": "PathId",
+      "pointColumn": "Point",
+      "xColumn": "PositionX",
+      "yColumn": "PositionY",
+      "zColumn": "PositionZ",
+      "orientationColumn": "Orientation",
+      "delayColumn": "WaitTime",
+      "moveTypeColumn": null,
+      "actionColumn": "ScriptId",
+      "actionChanceColumn": null,
+      "wpguidColumn": null
+    }
+  },
+  "features": {
+    "spells": {
+      "table": "spell_dbc",
+      "idColumn": "ID",
+      "nameColumn": "Name_Lang_enUS",
+      "descriptionColumn": "Description_Lang_enUS"
+    },
+    "trainer": {
+      "mode": "npc_trainer",
+      "table": "npc_trainer"
+    },
+    "questPoi": {
+      "supportsObjectiveSpawns": false
+    },
+    "broadcastText": {
+      "supported": false
+    },
+    "gossip": {
+      "supportsSubMenus": true,
+      "supportsBroadcastText": false
+    },
+    "localesMode": "column",
+    "lootHasComment": true,
+    "vendorHasType": false,
+    "questDialogueInline": true,
+    "questObjectivesTable": false,
+    "questHasRewardBonusMoney": false,
+    "creatureModelMode": "inline",
+    "creatureEquipFormat": "legacy",
+    "creatureAddonHasVisibility": false,
+    "creatureMovementTable": false,
+    "gameobjectInlineAddon": true,
+    "gameobjectDataFieldCount": 24,
+    "itemAddonTable": false,
+    "gameobjectSpawn": {
+      "hasZoneArea": false,
+      "hasScriptName": false,
+      "hasVerifiedBuild": false,
+      "respawnMode": "minmax",
+      "hasPhaseMask": false,
+      "hasAnimState": false
+    },
+    "creatureSpawn": {
+      "hasZoneArea": false,
+      "hasScriptName": false,
+      "respawnMode": "minmax",
+      "hasEquipmentId": false,
+      "hasSpawnState": false,
+      "hasSpawnMask": true,
+      "hasPhaseMask": false,
+      "hasPhaseId": false,
+      "hasSpawnDist": true,
+      "hasWanderDistance": false,
+      "hasNpcFlags": false,
+      "hasModelId": false
+    }
+  },
+  "definitions": {
+    "bitmasks": {
+      "creatureFlagsExtra": {
+        "flags": [
+          {
+            "bit": 0,
+            "name": "INSTANCE_BIND",
+            "label": "Instance Bind"
+          },
+          {
+            "bit": 1,
+            "name": "NO_AGGRO_ON_SIGHT",
+            "label": "No Aggro On Sight"
+          },
+          {
+            "bit": 2,
+            "name": "NO_PARRY",
+            "label": "No Parry"
+          },
+          {
+            "bit": 3,
+            "name": "NO_PARRY_HASTEN",
+            "label": "No Parry Hasten"
+          },
+          {
+            "bit": 4,
+            "name": "NO_BLOCK",
+            "label": "No Block"
+          },
+          {
+            "bit": 5,
+            "name": "RUN_DURING_WANDER",
+            "label": "Run During Wander"
+          },
+          {
+            "bit": 6,
+            "name": "SPECIAL",
+            "label": "Special"
+          },
+          {
+            "bit": 7,
+            "name": "INVISIBLE",
+            "label": "Invisible"
+          },
+          {
+            "bit": 8,
+            "name": "UNUSED3",
+            "label": "Unused 3"
+          },
+          {
+            "bit": 9,
+            "name": "AGGRO_ZONE",
+            "label": "Aggro Zone"
+          },
+          {
+            "bit": 10,
+            "name": "GUARD",
+            "label": "Guard"
+          },
+          {
+            "bit": 11,
+            "name": "NO_CALL_ASSIST",
+            "label": "No Call Assist"
+          },
+          {
+            "bit": 12,
+            "name": "ACTIVE",
+            "label": "Active"
+          },
+          {
+            "bit": 13,
+            "name": "MMAP_FORCE_ENABLE",
+            "label": "MMAP Force Enable"
+          },
+          {
+            "bit": 14,
+            "name": "MMAP_FORCE_DISABLE",
+            "label": "MMAP Force Disable"
+          },
+          {
+            "bit": 15,
+            "name": "WALK_IN_WATER",
+            "label": "Walk In Water"
+          },
+          {
+            "bit": 16,
+            "name": "CIVILIAN",
+            "label": "Civilian"
+          },
+          {
+            "bit": 17,
+            "name": "NO_MELEE",
+            "label": "No Melee"
+          },
+          {
+            "bit": 19,
+            "name": "FORCE_ATTACKING_CAPABILITY",
+            "label": "Force Attacking Capability"
+          },
+          {
+            "bit": 20,
+            "name": "DYNGUID",
+            "label": "Dyn GUID"
+          },
+          {
+            "bit": 21,
+            "name": "COUNT_SPAWNS",
+            "label": "Count Spawns"
+          },
+          {
+            "bit": 23,
+            "name": "DUAL_WIELD_FORCED",
+            "label": "Dual Wield Forced"
+          }
+        ]
+      },
+      "gameobjectFlags": {
+        "flags": [
+          {
+            "bit": 0,
+            "name": "IN_USE",
+            "label": "In Use"
+          },
+          {
+            "bit": 1,
+            "name": "LOCKED",
+            "label": "Locked"
+          },
+          {
+            "bit": 2,
+            "name": "INTERACT_COND",
+            "label": "Interact Condition"
+          },
+          {
+            "bit": 3,
+            "name": "TRANSPORT",
+            "label": "Transport"
+          },
+          {
+            "bit": 4,
+            "name": "NOT_SELECTABLE",
+            "label": "Not Selectable"
+          },
+          {
+            "bit": 5,
+            "name": "NODESPAWN",
+            "label": "No Despawn"
+          },
+          {
+            "bit": 6,
+            "name": "AI_OBSTACLE",
+            "label": "AI Obstacle"
+          },
+          {
+            "bit": 7,
+            "name": "FREEZE_ANIMATION",
+            "label": "Freeze Animation"
+          },
+          {
+            "bit": 9,
+            "name": "DAMAGED",
+            "label": "Damaged"
+          },
+          {
+            "bit": 10,
+            "name": "DESTROYED",
+            "label": "Destroyed"
+          }
+        ]
+      },
+      "smartEventFlags": {
+        "flags": [
+          {
+            "bit": 0,
+            "name": "NOT_REPEATABLE",
+            "label": "Not Repeatable"
+          },
+          {
+            "bit": 1,
+            "name": "DIFFICULTY_0",
+            "label": "Difficulty 0 (Unused)"
+          },
+          {
+            "bit": 2,
+            "name": "DIFFICULTY_1",
+            "label": "Difficulty 1 (Unused)"
+          },
+          {
+            "bit": 3,
+            "name": "DIFFICULTY_2",
+            "label": "Difficulty 2 (Unused)"
+          },
+          {
+            "bit": 4,
+            "name": "DIFFICULTY_3",
+            "label": "Difficulty 3 (Unused)"
+          },
+          {
+            "bit": 7,
+            "name": "DEBUG_ONLY",
+            "label": "Debug Only"
+          },
+          {
+            "bit": 8,
+            "name": "DONT_RESET",
+            "label": "Dont Reset"
+          },
+          {
+            "bit": 9,
+            "name": "WHILE_CHARMED",
+            "label": "While Charmed"
+          }
+        ]
+      }
+    }
+  }
+}

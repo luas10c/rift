@@ -1,0 +1,206 @@
+id = "rift.theme-midnight"
+identifier = "midnight"
+publisher = "rift"
+name = "Midnight Theme"
+verified = true
+version = "0.0.1"
+description = "Midnight dark theme for Rift."
+
+# Midnight — softer, layered dark ramp. Decorative hairlines stay subtle
+# (like VS Code), while all text tokens clear WCAG AAA (7:1) against their
+# intended surfaces and accent stays vivid but readable.
+[[colors.workbench]]
+background = "#1b1b24"
+foreground = "#ebe9e1"
+
+[[colors.button]]
+primaryBackground = "#a9a6ff"
+primaryForeground = "#12122e"
+primaryHoverBackground = "#c4bdff"
+primaryActiveBackground = "#a9a6ff"
+primaryBorderColor = "#00000000"
+
+secondaryBackground = "#22222b"
+secondaryForeground = "#d3cfc7"
+secondaryHoverBackground = "#30303a"
+secondaryActiveBackground = "#2a2a33"
+secondaryBorderColor = "#2e2e38"
+
+outlineForeground = "#bdbab0"
+outlineHoverBackground = "#30303a"
+outlineActiveBackground = "#2a2a33"
+outlineBorderColor = "#2e2e38"
+outlineHoverBorderColor = "#a9a6ff"
+
+ghostForeground = "#bdbab0"
+ghostHoverBackground = "#30303a"
+ghostActiveBackground = "#2a2a33"
+
+[[colors.checkbox]]
+background = "#2a2a33"
+foreground = "#ebe9e1"
+checkedBackground = "#a9a6ff"
+checkedForeground = "#12122e"
+border = "#50505e"
+checkedBorder = "#a9a6ff"
+
+[[colors.switch]]
+background = "#2a2a33"
+foreground = "#ebe9e1"
+borderColor = "#50505e"
+thumbBackground = "#bdbab0"
+activeBackground = "#a9a6ff"
+activeForeground = "#12122e"
+activeBorderColor = "#a9a6ff"
+activeThumbBackground = "#12122e"
+
+[[colors.radio]]
+background = "#2a2a33"
+foreground = "#ebe9e1"
+borderColor = "#50505e"
+activeBackground = "#a9a6ff"
+activeForeground = "#12122e"
+activeBorderColor = "#a9a6ff"
+
+[[colors.input]]
+background = "#2a2a33"
+foreground = "#ebe9e1"
+placeholder = "#bdbab0"
+borderColor = "#2e2e38"
+focusBorderColor = "#a9a6ff"
+borderRadius = "6px"
+
+[[colors.selection]]
+background = "#a9a6ff"
+foreground = "#12122e"
+borderColor = "#a9a6ff"
+
+[[colors.scrollbar]]
+track = "#2a2a33"
+thumb = "#50505e"
+thumbHover = "#c4bdff"
+thumbActive = "#a9a6ff"
+
+[[colors.statusBar]]
+background = "#1b1b24"
+foreground = "#bdbab0"
+borderColor = "#2e2e38"
+
+[[colors.code]]
+background = "#22222b"
+foreground = "#ebe9e1"
+comment = "#bdbab0"
+string = "#4ade80"
+number = "#ffd166"
+keyword = "#b3b0ff"
+operator = "#d3cfc7"
+punctuation = "#bdbab0"
+property = "#d8b4fe"
+constant = "#fca85c"
+
+[[colors.editor]]
+background = "#1b1b24"
+foreground = "#ebe9e1"
+
+[[colors.toaster]]
+background = "#22222b"
+foreground = "#ebe9e1"
+border = "#2e2e38"
+
+[[colors.tokenColors]]
+scope = "comment"
+settings.foreground = "#bdbab0"
+settings.fontStyle = "italic"
+
+[[colors.tokenColors]]
+scope = "keyword"
+settings.foreground = "#b3b0ff"
+settings.fontStyle = "bold"
+
+[[colors.tokenColors]]
+scope = ["entity.name.function", "entity.name.method", "support.function"]
+settings.foreground = "#8bbeff"
+
+[[colors.tokenColors]]
+scope = ["constant.numeric", "number"]
+settings.foreground = "#ffd166"
+
+[[colors.tokenColors]]
+scope = "string"
+settings.foreground = "#4ade80"
+
+[[colors.tokenColors]]
+scope = ["variable.other.property", "entity.name.tag", "meta.property-name"]
+settings.foreground = "#d8b4fe"
+
+[[colors.tokenColors]]
+scope = "constant"
+settings.foreground = "#fca85c"
+
+[[colors.tokenColors]]
+scope = "keyword.operator"
+settings.foreground = "#d3cfc7"
+
+[[colors.tokenColors]]
+scope = "punctuation"
+settings.foreground = "#bdbab0"
+
+[colors.tokens]
+color-background = "#1b1b24"
+color-primary-dark = "#22222b"
+color-text-secondary = "#bdbab0"
+color-text-subtle = "#50505e"
+color-primary = "#a9a6ff"
+color-primary-alt = "#c4bdff"
+color-text-muted = "#bdbab0"
+color-accent = "#a9a6ff"
+color-accent-hover = "#c4bdff"
+color-card = "#22222b"
+color-card-background = "#22222b"
+card-background = "#22222b"
+color-surface = "#22222b"
+color-workbench-background = "#1b1b24"
+color-workbench-foreground = "#ebe9e1"
+color-text-prominent = "#ebe9e1"
+color-button-primary-background = "#a9a6ff"
+color-button-primary-foreground = "#12122e"
+color-button-primary-hover-background = "#c4bdff"
+color-button-primary-active-background = "#a9a6ff"
+color-button-secondary-background = "#22222b"
+color-button-secondary-foreground = "#d3cfc7"
+color-button-secondary-hover-background = "#30303a"
+color-button-secondary-border-color = "#2e2e38"
+color-checkbox-checked-background = "#a9a6ff"
+color-switch-active-background = "#a9a6ff"
+color-input-background = "#2a2a33"
+color-input-foreground = "#ebe9e1"
+color-input-placeholder = "#bdbab0"
+color-input-border-color = "#2e2e38"
+color-input-focus-border-color = "#a9a6ff"
+color-selection-background = "#a9a6ff"
+color-scrollbar-track = "#2a2a33"
+color-scrollbar-thumb = "#50505e"
+color-statusbar-background = "#1b1b24"
+color-statusbar-foreground = "#bdbab0"
+color-statusbar-border-color = "#2e2e38"
+color-code-background = "#22222b"
+color-code-foreground = "#ebe9e1"
+color-code-comment = "#bdbab0"
+color-code-string = "#4ade80"
+color-code-number = "#ffd166"
+color-code-keyword = "#b3b0ff"
+color-code-operator = "#d3cfc7"
+color-code-punctuation = "#bdbab0"
+color-code-property = "#d8b4fe"
+color-code-constant = "#fca85c"
+color-code-function = "#8bbeff"
+color-code-modifier = "#c4b5fd"
+color-code-tag = "#d8b4fe"
+field-border-radius = "6px"
+input-border-radius = "6px"
+color-input-border-radius = "6px"
+editor-background = "#1b1b24"
+editor-foreground = "#ebe9e1"
+toaster-background = "#22222b"
+toaster-foreground = "#ebe9e1"
+toaster-border = "#2e2e38"

@@ -1,0 +1,5198 @@
+{
+  "common": {
+    "portraits": {
+      "creature": "NPC 頭像",
+      "quest": "任務頭像",
+      "gameobject": "遊戲物件頭像"
+    },
+    "lineAffected_one": "已影響 {{count}} 筆資料 · {{mode}}。",
+    "lineAffected_other": "已影響 {{count}} 筆資料 · {{mode}}。",
+    "cancel": "取消",
+    "fileDropzone": {
+      "prompt": "將檔案拖曳至此處，或點擊瀏覽",
+      "replace": "點擊以取代檔案",
+      "clear": "清除 {{label}}"
+    },
+    "unsavedChanges": {
+      "title": "捨棄變更？",
+      "description": "對此項目所做的變更將會被捨棄。",
+      "continueEditing": "繼續編輯",
+      "saveDraft": "儲存草稿",
+      "discardChanges": "捨棄變更",
+      "discard": "捨棄變更",
+      "restoreDraft": "還原草稿",
+      "pendingChanges_one": "{{count}} 項待處理變更",
+      "pendingChanges_other": "{{count}} 項待處理變更",
+      "unsavedDraft": "未儲存的草稿",
+      "savedDraft": "已儲存的草稿",
+      "autosaving": "正在儲存…",
+      "autosavedAt": "草稿已於 {{time}} 儲存",
+      "autosaveError": "草稿儲存錯誤",
+      "inlineBannerLabel": "草稿復原",
+      "inlineDraftAvailable": "此項目有來自 {{time}} 的未儲存變更。",
+      "conflictWarning": "此草稿儲存後，伺服器上的記錄已有所變更。",
+      "restoreAction": "還原",
+      "restoreAnyway": "仍要還原",
+      "discardAction": "捨棄",
+      "discardAllAction": "全部捨棄",
+      "recoveryDialogTitle": "發現待處理的草稿",
+      "recoveryDialogDescription": "先前的未儲存編輯已保留在磁碟上。請選擇還原或捨棄。",
+      "noPendingDrafts": "沒有待處理的草稿。",
+      "recoveryToastTitle_one": "發現 {{count}} 份待處理的草稿",
+      "recoveryToastTitle_other": "發現 {{count}} 份待處理的草稿",
+      "recoveryToastDescription": "點擊以檢視、還原或捨棄待處理的編輯。",
+      "reviewDraftsAction": "檢視",
+      "corruptRecoveredTitle": "草稿資料庫已復原",
+      "orphanConnection": "已移除的連線（孤立）",
+      "otherConnectionHint": "（其他連線）",
+      "newEntryBadge": "新項目",
+      "untitledDraft": "未命名草稿",
+      "confirmDiscardOneTitle": "捨棄草稿？",
+      "confirmDiscardAllTitle": "捨棄所有草稿？",
+      "confirmDiscardDescription": "這將永久移除已儲存的草稿。",
+      "entityTypes": {
+        "item": "物品",
+        "creature": "生物",
+        "quest": "任務",
+        "gameobject": "遊戲物件"
+      },
+      "savedDraftDescription": "您可以離開此頁面，稍後從檔案總管繼續編輯。"
+    },
+    "fieldHelpLabel": "欄位資訊：{{field}}",
+    "loading": "載入中…",
+    "close": "關閉",
+    "code": "程式碼",
+    "codeWithLang": "{{lang}} 程式碼",
+    "colorPicker": {
+      "saturation": "色彩飽和度",
+      "saturationValue": "飽和度 {{value}}%",
+      "value": "色彩明度",
+      "brightness": "色彩亮度",
+      "brightnessValue": "亮度 {{value}}%",
+      "format": "色彩格式",
+      "code": "色彩代碼"
+    },
+    "referenceEntry": {
+      "emptyPrompt": "輸入參照編號以在此預覽戰利品群組。",
+      "loading": "正在載入參照…",
+      "errorTitle": "無法查詢資料庫",
+      "errorHint": "請確認此資料庫中存在 reference_loot_template 資料表。",
+      "retry": "重試",
+      "notFoundTitle": "找不到參照 {{entry}}",
+      "notFoundBefore": "找不到",
+      "notFoundAfter": "中此編號的資料。",
+      "refresh": "重新整理",
+      "refreshAria": "重新整理參照",
+      "heading": "參照",
+      "itemCount_one": "{{count}} 個物品",
+      "itemCount_other": "{{count}} 個物品",
+      "viewDetails": "檢視參照詳細資訊",
+      "viewReference": "檢視參照 {{value}}"
+    },
+    "save": "儲存",
+    "add": "新增",
+    "edit": "編輯",
+    "delete": "刪除",
+    "remove": "移除",
+    "refresh": "重新整理",
+    "test": "測試",
+    "testing": "測試中...",
+    "active": "使用中",
+    "copied": "已複製"
+  },
+  "form": {
+    "incrementValue": "增加數值",
+    "decrementValue": "減少數值",
+    "selectOption": "選擇",
+    "options": "選項",
+    "searchOptions": "搜尋…",
+    "noResults": "無結果",
+    "changed": "已變更",
+    "revertField": "還原為原始值",
+    "originalValue": "原始值：{{value}}",
+    "none": "無",
+    "loadingRecord": "正在載入記錄…",
+    "idLoading": "正在查詢…",
+    "idNotFound": "找不到",
+    "idError": "查詢失敗",
+    "pickId": "查詢 {{label}}",
+    "addRow": "新增",
+    "removeRow": "移除第 {{index}} 列",
+    "showColumnNames": "顯示欄位名稱",
+    "collapseSearchPanel": "收合搜尋面板",
+    "expandSearchPanel": "展開搜尋面板",
+    "collapseResults": "收合結果",
+    "expandResults": "展開結果",
+    "listView": "清單檢視",
+    "tableView": "完整表格",
+    "columns": "欄位",
+    "hideColumn": "隱藏欄位",
+    "addColumn": "新增欄位",
+    "collapsePanel": "收合面板",
+    "expandPanel": "展開面板",
+    "expandEditorPanel": "展開編輯器面板",
+    "reorderRow": "拖曳以重新排序第 {{index}} 列（或使用 ↑/↓ 鍵）"
+  },
+  "sqlQuery": {
+    "title": "合併 SQL 查詢",
+    "modifiedTables_one": "{{count}} 個已修改的資料表",
+    "modifiedTables_other": "{{count}} 個已修改的資料表",
+    "commands_one": "{{count}} 個命令",
+    "commands_other": "{{count}} 個命令",
+    "noPending": "此實體的分頁中沒有待處理的變更。",
+    "modeBatch": "批次（UPDATE）",
+    "modeFull": "完整（DELETE + INSERT）",
+    "modeSwitch": "在完整與批次 SQL 模式間切換",
+    "copySql": "複製 SQL",
+    "executing": "正在執行…",
+    "executeAll": "全部執行",
+    "executeSql": "執行 SQL",
+    "allTables": "全部（{{count}}）",
+    "noQueryTitle": "沒有待處理的查詢",
+    "noQueryDescription": "在此實體的任意分頁中變更欄位——所有查詢都會依資料表分組顯示於此，方便您一併檢視、複製或執行。",
+    "viewerDescription": "由表單變更產生的 SQL",
+    "fullSql": "完整 SQL",
+    "close": "關閉",
+    "executeAria": "在資料庫中執行",
+    "viewerTitle": "查詢"
+  },
+  "confirm": {
+    "deleteTitle": "執行 DELETE 陳述式？",
+    "deleteDescription": "這將會執行 DELETE 陳述式（{{label}}）。在插入新版本之前，原有資料列將會被刪除。",
+    "executeAnyway": "仍要執行"
+  },
+  "commandPalette": {
+    "placeholder": "搜尋或執行命令…",
+    "noResults": "找不到命令",
+    "openPalette": "開啟命令選擇區",
+    "groups": {
+      "navigation": "導覽",
+      "application": "應用程式",
+      "connection": "連線"
+    }
+  },
+  "itemEditor": {
+    "sections": {
+      "basic": "基本",
+      "requirements": "需求",
+      "stats": "屬性",
+      "damage": "傷害",
+      "resistances": "抗性",
+      "spells": "法術",
+      "sockets": "插槽",
+      "misc": "雜項"
+    },
+    "sectionIndex": "區段",
+    "addStat": "新增屬性",
+    "addSpell": "新增法術",
+    "addSocket": "新增插槽",
+    "addDamage": "新增傷害",
+    "newItem": "新增物品",
+    "closeTab": "關閉分頁 {{label}}",
+    "openDocuments": "已開啟的文件",
+    "preview": "預覽",
+    "sql": "SQL",
+    "inspector": "屬性檢視器",
+    "collapseInspector": "收合檢視器",
+    "reviewSql": "檢視 SQL",
+    "execute": "執行",
+    "executing": "正在執行…",
+    "noChanges": "沒有變更",
+    "connectionLostDrafts": "無法連線 — 已停用執行；變更會自動儲存為草稿。",
+    "lootDescriptions": {
+      "item": "開啟／使用此物品時掉落的物品（item_loot_template · Entry = item）。",
+      "disenchant": "分解此物品時獲得的物品（disenchant_loot_template · Entry = 物品的 DisenchantID）。",
+      "prospecting": "選礦此礦石時獲得的物品（prospecting_loot_template · Entry = 礦石物品 entry）。",
+      "milling": "研磨此草藥時獲得的物品（milling_loot_template · Entry = 草藥物品 entry）。",
+      "reference": "依參照共用的物品（reference_loot_template · Entry = reference id）。"
+    },
+    "derivedWeaponDamageHint": "MoP 5.4.8 依物品等級、品質與攻擊速度計算武器傷害（item_template 中沒有 dmg_min1/dmg_max1 欄位）。",
+    "weaponDpsLabel": "每秒傷害",
+    "weaponSpeedLabel": "速度 (秒)",
+    "tabs": {
+      "Template": "範本",
+      "Item Loot": "物品掉落",
+      "Disenchant Loot": "分解掉落",
+      "Prospecting Loot": "勘探掉落",
+      "Milling Loot": "研磨掉落",
+      "Reference Loot": "參照掉落",
+      "Enchantment": "附魔",
+      "Looted From": "掉落來源",
+      "Sold By": "販售商人",
+      "Involved in": "關聯項目",
+      "Locales": "本地化"
+    },
+    "meta": {
+      "class": "類別",
+      "inventoryType": "裝備部位",
+      "itemLevel": "物品等級",
+      "requiredLevel": "需要等級",
+      "quality": "品質"
+    },
+    "lootTitles": {
+      "item": "物品掉落",
+      "disenchant": "分解掉落",
+      "prospecting": "選礦掉落",
+      "milling": "研磨掉落",
+      "reference": "參照掉落"
+    }
+  },
+  "bitmask": {
+    "all": "全部（{{count}}）",
+    "selectedFilter": "已選取（{{count}}）",
+    "openEditor": "開啟旗標編輯器",
+    "closeEditor": "關閉旗標編輯器",
+    "editTitle": "編輯旗標",
+    "searchFlags": "搜尋旗標",
+    "searchPlaceholder": "依名稱、描述、位元、十進位或十六進位搜尋…",
+    "selectAll": "全選",
+    "invert": "反選",
+    "clear": "清除",
+    "unknownBits": "未對應 {{value}}",
+    "unknownBitsTitle": "超出已知旗標的位元。切換時會予以保留；只有「清除」會將遮罩歸零。",
+    "flagsGroup": "旗標清單",
+    "noSelected": "未選取任何旗標",
+    "noFlagsFound": "找不到旗標",
+    "noSelectedHint": "返回「全部」以啟用旗標。",
+    "noFoundHint": "請嘗試其他關鍵字、位元編號、十進位或十六進位。",
+    "clearSearch": "清除搜尋",
+    "done": "完成",
+    "more": "另有 {{count}} 個",
+    "none": "無",
+    "value": "數值",
+    "flagTitle": "{{label}} — 十進位：{{decimal}} · 十六進位：{{hex}}"
+  },
+  "templateFields": {
+    "aiName": "AI Name",
+    "allowableClasses": "允許職業",
+    "allowableRaces": "允許種族",
+    "ammoType": "彈藥類型",
+    "arcaneResistance": "秘法抗性",
+    "area": "區域",
+    "areadescription": "區域描述",
+    "armor": "護甲",
+    "armorDamageModifier": "護甲傷害修正",
+    "armormodifier": "護甲修正",
+    "bagFamily": "背包類別",
+    "baseattacktime": "基礎攻擊間隔",
+    "basevariance": "基礎波動",
+    "block": "格擋",
+    "bonding": "綁定",
+    "buyCount": "購買數量",
+    "buyPrice": "購買價格",
+    "castbarcaption": "Castbar Caption",
+    "category": "類別",
+    "categoryCooldown": "類別冷卻",
+    "charges": "使用次數",
+    "class": "類別",
+    "containerSlots": "容器格數",
+    "cooldown": "冷卻時間",
+    "creatureimmunitiesid": "Immunities ID",
+    "damageType1": "傷害類型 1",
+    "damageType2": "傷害類型 2",
+    "damagemodifier": "傷害修正",
+    "delay": "攻擊間隔",
+    "detectionRange": "Detection Range",
+    "difficultyEntry1": "難度條目 1",
+    "difficultyEntry2": "難度條目 2",
+    "difficultyEntry3": "難度條目 3",
+    "disenchantId": "分解 ID",
+    "displayId": "顯示 ID",
+    "dmgschool": "Damage School",
+    "duration": "持續時間",
+    "dynamicflags": "動態標誌",
+    "exclusivegroup": "Exclusive Group",
+    "exp": "資料片",
+    "experiencemodifier": "經驗值修正",
+    "faction": "陣營",
+    "family": "族系",
+    "fireResistance": "火焰抗性",
+    "flags": "旗標",
+    "flagsCustom": "自訂旗標",
+    "flagsExtra": "額外旗標",
+    "flags3": "標誌 3",
+    "statScalingFactor": "屬性縮放係數",
+    "currencySubstitutionId": "替代貨幣 ID",
+    "currencySubstitutionCount": "替代貨幣數量",
+    "foodType": "食物類型",
+    "frostResistance": "冰霜抗性",
+    "gemProperties": "寶石屬性",
+    "gossipMenuId": "對話選單 ID",
+    "healthmodifier": "生命值修正",
+    "holidayId": "節日 ID",
+    "holyResistance": "神聖抗性",
+    "hoverheight": "懸浮高度",
+    "iconname": "圖示",
+    "id": "ID",
+    "inhabitType": "Inhabit Type",
+    "inventoryType": "裝備部位",
+    "itemLevel": "物品等級",
+    "itemLimitCategory": "物品限制類別",
+    "itemSet": "套裝",
+    "itemdropquantityn": "Item Drop Quantity {{n}}",
+    "killcredit1": "Kill Credit 1",
+    "killcredit2": "Kill Credit 2",
+    "language": "語言",
+    "logdescription": "日誌描述",
+    "logtitle": "日誌標題",
+    "lootid": "Loot ID",
+    "manamodifier": "法力值修正",
+    "map": "地圖",
+    "material": "材質",
+    "maxCount": "最大數量",
+    "maxDamage1": "最大傷害 1",
+    "maxDamage2": "最大傷害 2",
+    "maxDurability": "最大耐久度",
+    "maxMoneyLoot": "最大金錢戰利品",
+    "maxgold": "最多金幣",
+    "maxlevel": "最高等級",
+    "mechanicImmuneMask": "機制免疫",
+    "minDamage1": "最小傷害 1",
+    "minDamage2": "最小傷害 2",
+    "minMoneyLoot": "最小金錢戰利品",
+    "mingold": "最少金幣",
+    "minlevel": "最低等級",
+    "modelid1": "Model ID 1",
+    "modelid2": "Model ID 2",
+    "modelid3": "Model ID 3",
+    "modelid4": "Model ID 4",
+    "movementid": "移動 ID",
+    "movementtype": "移動類型",
+    "name": "名稱",
+    "natureResistance": "自然抗性",
+    "nextquestid": "Next Quest ID",
+    "npcflag": "NPC 標誌",
+    "objectivetextn": "目標文字 {{n}}",
+    "pageMaterial": "頁面材質",
+    "pageText": "頁面文字",
+    "petspelldataid": "寵物法術 ID",
+    "pickpocketloot": "Pickpocket Loot",
+    "ppmRate": "PPM 機率",
+    "prequestid": "Previous Quest ID",
+    "quality": "品質",
+    "questcompletionlog": "完成日誌",
+    "questdescription": "任務描述",
+    "questinfoid": "任務資訊 ID",
+    "questlevel": "任務等級",
+    "questsortid": "區域 / 分類",
+    "questtype": "任務類型",
+    "randomProperty": "隨機屬性",
+    "randomSuffix": "隨機後綴",
+    "rangeattacktime": "遠程攻擊間隔",
+    "rangedModRange": "遠程射程修正",
+    "rangevariance": "遠程波動",
+    "rank": "等級類型",
+    "regenhealth": "生命回復",
+    "requiredCityRank": "需求城市階級",
+    "requiredDisenchantSkill": "需求分解技能",
+    "requiredHonorRank": "需求榮譽階級",
+    "requiredLevel": "需求等級",
+    "requiredReputationFaction": "需求聲望陣營",
+    "requiredReputationRank": "需求聲望等級",
+    "requiredSkill": "需求技能",
+    "requiredSkillRank": "需求技能等級",
+    "requiredSpell": "需求法術",
+    "requiredfactionidn": "Required Faction {{n}}",
+    "requiredfactionvaluen": "Required Faction Value {{n}}",
+    "requireditemcountn": "Required Item Count {{n}}",
+    "requirednpcorgocountn": "需要 NPC/GO 數量 {{n}}",
+    "requirednpcorgon": "需要 NPC/GO {{n}}",
+    "requiredplayerkills": "需要擊殺玩家",
+    "resistance1": "Holy Resistance",
+    "resistance2": "Fire Resistance",
+    "resistance3": "Nature Resistance",
+    "resistance4": "Frost Resistance",
+    "resistance5": "Shadow Resistance",
+    "resistance6": "Arcane Resistance",
+    "rewardamountn": "獎勵數量 {{n}}",
+    "rewardarenapoints": "競技場點數",
+    "rewardchoiceitemquantityn": "可選獎勵數量 {{n}}",
+    "rewardfactionid": "獎勵聲望陣營 ID",
+    "rewardfactionoverride": "聲望覆蓋值",
+    "rewardfactionvalue": "聲望值",
+    "rewardhonor": "獎勵榮譽",
+    "rewardkillhonor": "擊殺榮譽",
+    "rewardmoneydifficulty": "金錢難度",
+    "rewardnextquest": "後續任務",
+    "rewardspell": "獎勵法術",
+    "rewardtalents": "獎勵天賦",
+    "rewardtitle": "獎勵頭銜",
+    "rewardxpdifficulty": "經驗難度",
+    "scale": "縮放",
+    "scalingStatDistribution": "縮放屬性分配",
+    "scalingStatValue": "縮放屬性數值",
+    "scriptName": "Script Name",
+    "sellPrice": "出售價格",
+    "shadowResistance": "暗影抗性",
+    "sheathType": "武器收起位置",
+    "size": "大小",
+    "skinloot": "Skinning Loot",
+    "socketBonus": "插槽獎勵",
+    "socketNColor": "插槽 {{n}} 顏色",
+    "socketNContent": "插槽 {{n}} 內容",
+    "soundOverrideSubclass": "音效覆寫子類別",
+    "specialflags": "Special Flags",
+    "speedFlight": "Flight Speed",
+    "speedRun": "奔跑速度",
+    "speedSwim": "Swim Speed",
+    "speedWalk": "行走速度",
+    "spell1": "法術 1",
+    "spell2": "法術 2",
+    "spell3": "法術 3",
+    "spell4": "法術 4",
+    "spell5": "法術 5",
+    "spell6": "法術 6",
+    "spell7": "法術 7",
+    "spell8": "法術 8",
+    "spellNId": "法術 {{n}} ID",
+    "stackable": "可堆疊數量",
+    "startQuest": "觸發任務",
+    "statNType": "屬性 {{n}} 類型",
+    "statNValue": "屬性 {{n}} 數值",
+    "statsCount": "屬性數量",
+    "subclass": "子類別",
+    "suggestedgroupnum": "建議人數",
+    "timeallowed": "允許時間",
+    "totemCategory": "圖騰類別",
+    "trainerClass": "Trainer Class",
+    "trainerRace": "Trainer Race",
+    "trainerType": "Trainer Type",
+    "trigger": "觸發條件",
+    "type": "類型",
+    "typeFlags": "類型標誌",
+    "unitClass": "職業",
+    "unitFlags": "單位標誌",
+    "unitFlags2": "單位標誌 2",
+    "unk1": "Unknown 1",
+    "unkint32": "Unknown Int32",
+    "vehicleid": "Vehicle ID",
+    "verifiedBuild": "驗證版本",
+    "zoneorsort": "區域或分類",
+    "statAllocation": "屬性分配",
+    "statSocketCostMultiplier": "插槽係數",
+    "unk430_1": "Unk 430 (1)",
+    "unk430_2": "Unk 430 (2)",
+    "lockId": "鎖 ID",
+    "racialleader": "種族領袖",
+    "startitem": "起始物品",
+    "requireditemidn": "Required Item {{n}}",
+    "requiredFactions": "Required Factions",
+    "itemdropn": "Item Drop {{n}}",
+    "rewardmoney": "獎勵金錢",
+    "rewarditemn": "獎勵物品 {{n}}",
+    "rewardchoiceitemidn": "可選獎勵物品 {{n}}"
+  },
+  "contextMenu": {
+    "copy": "複製",
+    "cut": "剪下",
+    "paste": "貼上",
+    "selectAll": "全選"
+  },
+  "titlebar": {
+    "brand": "Rift",
+    "screens": {
+      "home": "首頁",
+      "newConnection": "新增連線",
+      "connections": "連線",
+      "extensions": "擴充功能",
+      "settings": "設定",
+      "creatures": "生物",
+      "items": "物品",
+      "quests": "任務",
+      "gameobjects": "遊戲物件",
+      "smartai": "SmartAI",
+      "gossip": "對話選單",
+      "waypoints": "路徑點",
+      "conditions": "條件"
+    },
+    "menu": {
+      "file": "檔案",
+      "view": "檢視",
+      "help": "說明",
+      "newConnection": "新增連線",
+      "quit": "結束",
+      "extensions": "擴充功能",
+      "creatures": "生物",
+      "items": "物品",
+      "quests": "任務",
+      "gameObjects": "遊戲物件",
+      "fullscreen": "全螢幕",
+      "smartai": "SmartAI",
+      "gossip": "對話選單",
+      "waypoints": "路徑點",
+      "conditions": "條件"
+    },
+    "about": {
+      "title": "關於 Rift",
+      "description": "適用於 World of Warcraft 伺服器的現代化編輯器（AzerothCore、TrinityCore 等）。",
+      "logoAlt": "Rift 標誌",
+      "closeAriaLabel": "關閉",
+      "version": "版本",
+      "commit": "提交",
+      "date": "日期",
+      "tauri": "Tauri",
+      "os": "作業系統",
+      "webview": "Webview",
+      "github": "GitHub",
+      "openGithubError": "無法開啟 GitHub",
+      "copy": "複製",
+      "copiedBtn": "已複製！",
+      "copied": "已將資訊複製到剪貼簿！",
+      "copyError": "複製到剪貼簿失敗。",
+      "close": "確定"
+    },
+    "menubarLabel": "主選單"
+  },
+  "windowControls": {
+    "minimize": "最小化視窗",
+    "maximize": "最大化視窗",
+    "restore": "還原視窗",
+    "close": "關閉視窗"
+  },
+  "activityBar": {
+    "explorer": "總管",
+    "connections": "連線",
+    "history": "查詢記錄",
+    "extensions": "擴充功能",
+    "manage": "管理",
+    "manageWithHint": "管理（設定）",
+    "settingsMenuLabel": "設定選單",
+    "toolbarLabel": "活動列",
+    "settings": "設定",
+    "shortcuts": "鍵盤快速鍵",
+    "themes": "佈景主題色彩",
+    "checkForUpdates": "檢查更新…",
+    "about": "關於 Rift"
+  },
+  "themePicker": {
+    "title": "佈景主題色彩",
+    "description": "選擇介面的色彩主題。",
+    "searchPlaceholder": "選擇佈景主題色彩…",
+    "searchLabel": "篩選色彩主題",
+    "listLabel": "可用的主題",
+    "empty": "找不到主題。",
+    "current": "目前使用",
+    "browseMore": "在擴充功能中瀏覽更多主題…",
+    "hintNavigate": "瀏覽",
+    "hintApply": "套用",
+    "hintCancel": "取消",
+    "applyError": "套用主題失敗。"
+  },
+  "statusBar": {
+    "loadingExtensions": "正在載入擴充功能…",
+    "connected": "已連線：",
+    "notConnected": "未連線",
+    "production": "正式環境",
+    "markProduction": "標記為正式環境",
+    "markDevelopment": "標記為開發環境",
+    "connectionTitle": "使用中的連線：{{name}}",
+    "noConnectionTitle": "沒有使用中的連線",
+    "disconnect": "中斷連線",
+    "disconnecting": "正在中斷連線…",
+    "disconnectTitle": "中斷使用中的連線",
+    "newConnection": "新增連線",
+    "newConnectionTitle": "建立新的連線",
+    "disconnectedToast": "已中斷連線",
+    "disconnectedDescription": "資料庫工作階段已關閉。",
+    "disconnectError": "中斷連線時發生錯誤",
+    "discord": {
+      "connected": "已連線至 Discord",
+      "paused": "已暫停重新連線至 Discord",
+      "reconnecting": "正在重新連線至 Discord…",
+      "reconnectingIn": "將於 {{seconds}} 秒後重新連線至 Discord"
+    },
+    "updateReady": "重新啟動以更新（{{version}}）",
+    "updateReadyTitle": "更新 v{{version}} 已就緒，可供套用",
+    "switchConnection": "切換連線…",
+    "connectionSelectorAria": "使用中的連線：{{name}}。點擊以管理",
+    "connectionMenuLabel": "連線選單",
+    "reconnectingLabel": "正在重新連線：",
+    "lostLabel": "連線已中斷："
+  },
+  "boot": {
+    "restoringConnection": "正在還原連線…"
+  },
+  "filtersDrawer": {
+    "title": "篩選",
+    "description": "調整條件以精簡表格內容。",
+    "clear": "清除篩選",
+    "noActive": "沒有使用中的篩選條件",
+    "oneActive": "1 個使用中的篩選條件",
+    "manyActive": "{{count}} 個使用中的篩選條件",
+    "close": "關閉篩選",
+    "contentLabel": "篩選內容",
+    "handleLabel": "拖曳或點擊以關閉篩選"
+  },
+  "donation": {
+    "eyebrow": "支持本專案",
+    "title": "一杯咖啡讓 Rift 持續運作",
+    "description": "Rift 是免費且由單一開發者利用業餘時間打造的專案。如果它曾幫您省下數小時挖掘伺服器資料庫的時間，請開發者喝杯咖啡是個表達感謝的簡單方式——也能讓後續功能持續推出。",
+    "note": "您可以在 Buy Me a Coffee 頁面自行決定金額——一杯或多杯皆可。",
+    "donateButton": "在 Buy Me a Coffee 贊助",
+    "notNow": "暫時不要",
+    "githubAriaLabel": "開啟專案的 GitHub",
+    "followUs": "追蹤我們",
+    "discordAriaLabel": "開啟 Rift Discord 伺服器",
+    "joinCommunity": "加入社群",
+    "errorToast": "無法開啟贊助頁面"
+  },
+  "settings": {
+    "title": "設定",
+    "subtitle": "調整 Rift 的外觀與行為。變更會立即套用並儲存至 `config.toml`。",
+    "contentLabel": "設定",
+    "navLabel": "設定區段",
+    "navGroups": {
+      "general": "一般",
+      "workspace": "工作區",
+      "system": "系統"
+    },
+    "navSearchEmpty": "找不到區段",
+    "sections": {
+      "language": {
+        "title": "語言",
+        "description": "選擇介面語言。變更會立即套用。",
+        "rowTitle": "介面語言",
+        "rowDescription": "選單、畫面、訊息與說明文字。",
+        "portuguese": "Português",
+        "english": "English",
+        "picker": {
+          "searchPlaceholder": "搜尋語言…",
+          "searchLabel": "搜尋語言",
+          "empty": "找不到語言"
+        }
+      },
+      "theme": {
+        "title": "色彩主題",
+        "description": "選擇介面色彩主題並檢視總管預覽。",
+        "legend": "色彩主題"
+      },
+      "typography": {
+        "title": "字型與排版",
+        "description": "選擇介面與程式碼的文字大小。介面縮放會影響整個視窗；等寬字體縮放則會影響 SQL 編輯器與程式碼區塊。",
+        "uiFontScale": {
+          "title": "介面字型大小",
+          "description": "選單、表格、面板與表單。",
+          "legend": "介面字型大小"
+        },
+        "monoFontScale": {
+          "title": "等寬字體大小",
+          "description": "SQL 編輯器（QueryEditor）、UPDATE 預覽與程式碼區塊。",
+          "legend": "等寬字體大小"
+        },
+        "showColumnNames": {
+          "title": "顯示欄位名稱",
+          "description": "在編輯器中，於每個易讀欄位標籤旁以等寬字體顯示資料庫欄位名稱。"
+        },
+        "uiPreview": "敏捷的棕色狐狸跳過懶狗 — 0123456789"
+      },
+      "connections": {
+        "title": "連線",
+        "description": "與伺服器資料庫的連線行為。"
+      },
+      "updates": {
+        "title": "更新",
+        "description": "設定應用程式更新的檢查、下載與套用方式。",
+        "modeLabel": "更新模式",
+        "modeHint": "選擇 Rift 自動檢查新版本的時機。",
+        "modeLegend": "更新模式",
+        "modes": {
+          "default": "預設",
+          "start": "啟動時",
+          "manual": "手動",
+          "none": "關閉"
+        },
+        "showReleaseNotesLabel": "顯示版本資訊",
+        "showReleaseNotesHint": "在更新對話方塊中顯示新版本的變更記錄。",
+        "autoDownloadLabel": "自動下載更新",
+        "autoDownloadHint": "勾選：在背景下載更新，並於重新啟動時套用。取消勾選：收到通知後由您自行決定何時下載。",
+        "channelLabel": "更新頻道",
+        "channelStable": "穩定版",
+        "channelBeta": "測試版",
+        "currentVersion": "目前版本：v{{version}}",
+        "lastChecked": "上次檢查：{{date}}",
+        "neverChecked": "從未檢查",
+        "checkUpdates": "檢查更新",
+        "restartToUpdate": "重新啟動以更新",
+        "openDialog": "檢視更新",
+        "stateUpToDate": "已是最新",
+        "stateChecking": "正在檢查…",
+        "stateAvailable": "有可用版本 {{version}}",
+        "stateDownloading": "正在下載 {{percent}}%",
+        "stateDownloadingIndeterminate": "正在下載…",
+        "stateReady": "就緒 — 重新啟動以套用",
+        "stateApplying": "正在套用更新…",
+        "stateError": "錯誤：{{message}}",
+        "toastUpToDate": "您目前使用的是最新版本",
+        "toastReadyTitle": "更新 v{{version}} 已就緒",
+        "toastReadyDescription": "重新啟動應用程式以套用更新。",
+        "toastLater": "稍後",
+        "advanced": "進階",
+        "autoDownloadShort": "自動下載",
+        "stateNotChecked": "尚未檢查"
+      },
+      "history": {
+        "title": "查詢記錄",
+        "subtitle": "設定 SQLite 查詢記錄、保留原則與匯出選項。",
+        "description": "管理儲存在 history.db 中的本機 SQL 執行記錄。",
+        "retentionTitle": "保留原則",
+        "dataTitle": "本機資料",
+        "enabledLabel": "記錄查詢歷史",
+        "enabledHint": "勾選：對伺服器資料庫執行的每筆 SQL 查詢都會儲存在本機（不含認證資訊）。",
+        "recordReadQueriesLabel": "記錄介面搜尋與讀取 SELECT",
+        "recordReadQueriesHint": "取消勾選時，將略過自動搜尋與載入實體的 SELECT；錯誤、寫入與手動執行的查詢仍會保留。",
+        "maskSensitiveLabel": "遮罩敏感帳號數值",
+        "maskSensitiveHint": "在儲存 SQL 前，遮罩 password、sha_pass_hash、salt 與 verifier 等字面值。",
+        "maxRecordsLabel": "最大記錄數",
+        "maxAgeDaysLabel": "最長保留天數",
+        "maxSqlKbLabel": "最大 SQL 大小（KB）",
+        "invalidMaxRecords": "最大記錄數必須介於 100 至 1,000,000 之間。",
+        "invalidMaxAgeDays": "最長保留天數必須介於 1 至 3,650 天之間。",
+        "invalidMaxSqlKb": "最大 SQL 大小必須介於 1 KB 至 1,024 KB 之間。",
+        "maxRecordsHint": "介於 100 至 1,000,000",
+        "maxAgeDaysHint": "介於 1 至 3,650 天",
+        "maxSqlKbHint": "介於 1 至 1,024 KB",
+        "saveRetention": "儲存保留設定",
+        "unsavedChanges": "未儲存的變更",
+        "saved": "查詢記錄設定已儲存。",
+        "statsSummary": "{{total}} 筆記錄（{{favorites}} 筆我的最愛）· {{size}}",
+        "statsTotalLabel": "記錄",
+        "statsFavoritesLabel": "我的最愛",
+        "statsSizeLabel": "大小",
+        "exportJson": "匯出 JSON",
+        "exportCsv": "匯出 CSV",
+        "exportSuccess": "已匯出 {{count}} 筆查詢記錄。",
+        "clearButton": "清除記錄",
+        "copyPathLabel": "複製資料庫路徑",
+        "copyPathSuccess": "已複製路徑",
+        "confirmClearTitle": "清除查詢記錄？",
+        "confirmClearDescription": "從 history.db 中移除所有已記錄的 SQL 執行歷史。此操作無法復原。",
+        "keepFavoritesLabel": "保留已加星號的我的最愛",
+        "confirmClearAction": "清除",
+        "clearedSuccess": "查詢記錄已清除。"
+      },
+      "scrollbar": {
+        "title": "捲軸",
+        "description": "選擇捲軸在可捲動區域中顯示的時機。",
+        "rowTitle": "捲軸顯示方式",
+        "rowDescription": "「自動」會在捲動或滑鼠懸停時顯示；「捲動」僅在捲動時顯示；「永遠」則保持顯示。",
+        "legend": "捲軸顯示模式",
+        "options": {
+          "auto": "自動",
+          "scroll": "捲動",
+          "always": "永遠"
+        }
+      },
+      "discord": {
+        "title": "Discord 狀態顯示",
+        "description": "控制 Rift 在您的 Discord 活動狀態中顯示的詳細程度。",
+        "rowTitle": "活動詳細程度",
+        "rowDescription": "「基本」顯示目前編輯器與引擎；「詳細」另包含實體名稱與 ID；「精簡」僅顯示正在使用 Rift。",
+        "legend": "Discord 活動詳細程度",
+        "options": {
+          "basic": "基本",
+          "detailed": "詳細",
+          "minimal": "精簡"
+        }
+      },
+      "resources": {
+        "title": "資源",
+        "description": "管理本地產生的資源包與圖示快取。",
+        "stateMissing": "未安裝",
+        "installedBadge": "已安裝",
+        "versionBuild": "版本 {{version}} · 用戶端 {{build}}",
+        "iconsAndMappings": "{{icons}} 個圖示 · {{mappings}} 個 DBC 對應 · {{size}}",
+        "previousVersion": "回退版本：{{path}}",
+        "lastChecked": "上次檢查：{{date}}",
+        "availableUpdate": "有可用更新：{{version}} ({{build}} · {{size}})",
+        "upToDate": "資源已是最新。",
+        "repoLabel": "GitHub 儲存庫 (owner/repo)",
+        "repoPlaceholder": "owner/rift-resources",
+        "channelLabel": "發佈頻道",
+        "channelStable": "穩定版",
+        "channelBeta": "測試版 / 預先發佈",
+        "autoUpdateLabel": "啟動時檢查更新",
+        "autoUpdateHint": "在背景執行，不會阻塞介面。",
+        "saveConfig": "儲存設定",
+        "configSaved": "資源設定已儲存。",
+        "tokenLabel": "GitHub 權杖（私人儲存庫選填）",
+        "tokenPlaceholder": "ghp_... 安全儲存在系統鑰匙圈中",
+        "tokenConfigured": "權杖已儲存至鑰匙圈",
+        "saveToken": "儲存權杖",
+        "clearToken": "移除權杖",
+        "checkUpdates": "檢查更新",
+        "downloadResources": "下載資源",
+        "updateNow": "更新 ({{version}})",
+        "verifyIntegrity": "驗證完整性",
+        "verifyPassed": "完整性驗證通過：{{icons}} 個圖示與 {{mappings}} 個對應完好無損。",
+        "verifyFailed": "完整性驗證失敗",
+        "clearAndRedownload": "清除並重新下載",
+        "clearAll": "清除資源",
+        "cancel": "取消",
+        "delete": "移除",
+        "confirmAction": "確認",
+        "confirmRedownloadTitle": "清除並重新下載資源？",
+        "confirmRedownloadDescription": "這將下載 {{version}} ({{size}}) 並在取代本機檔案前驗證校驗碼。先前的回退快取將被移除。",
+        "confirmClearAllTitle": "清除所有已安裝的資源？",
+        "confirmClearAllDescription": "本機資源資料夾中所有已下載的圖示與 ItemDisplayInfo 對應將被移除。在重新下載前，物品提示將回退顯示問號圖示。",
+        "offlineRedownloadBlocked": "無法連線至 GitHub Releases。已安全保留現有資源，因為清除並重新下載需要有效的網路連線。",
+        "orphansTitle": "孤立的資源目錄",
+        "orphansDescription": "這些資料夾位於磁碟上，但在 resources.toml 中沒有使用中的索引項目。",
+        "removeOrphan": "移除",
+        "progressChecking": "正在檢查 GitHub Release 清單…",
+        "progressDownloading": "正在下載資源檔案…",
+        "progressExtracting": "正在驗證並解壓縮圖示…",
+        "progressVerifying": "正在驗證校驗碼與檔案…",
+        "progressCompleted": "資源已就緒。",
+        "progressError": "操作失敗。",
+        "warningsTitle": "核對提示",
+        "packsTitle": "本地資源包",
+        "packsDescription": "從用戶端檔案擷取的資源，包含圖示與在地化提示資訊。",
+        "sourceLabel": "圖片來源",
+        "packStateMissing": "未匯入 DBC",
+        "packStateImported": "已匯入 DBC",
+        "packStateDownloading": "正在下載…",
+        "packStateReady": "就緒",
+        "packStats": "{{mappings}} 個對應 · {{downloaded}} / {{distinct}} 個圖示 · {{size}}",
+        "packProgress": "{{done}} / {{total}} 個圖示 ({{percent}}%)",
+        "packProgressFailed": "{{failed}} 個失敗",
+        "importDbc": "匯入 ItemDisplayInfo.dbc",
+        "reimportDbc": "重新匯入 DBC",
+        "downloadIcons": "下載圖示",
+        "retryMissingIcons": "下載缺失項目",
+        "cancelDownload": "取消下載",
+        "deletePack": "刪除資源包",
+        "importSuccess": "DBC 匯入成功：{{mapped}} 個對應與 {{distinct}} 個唯一圖示。",
+        "downloadSuccess": "下載完成：已下載 {{downloaded}} 個，跳過 {{skipped}} 個，失敗 {{failed}} 個。",
+        "downloadCancelled": "已取消下載（已下載 {{downloaded}} 個，跳過 {{skipped}} 個）。",
+        "packDeleted": "已移除圖示包。",
+        "clearCache": "清除快取",
+        "clearAllCacheLabel": "清除全部快取",
+        "cacheCleared": "圖示快取已清除。您可以隨時重新下載。",
+        "confirmClearCacheTitle": "清除圖示快取？",
+        "confirmClearCacheDescription": "{{label}} 的快取圖示圖片將從磁碟刪除，但會保留已匯入的 DBC 對應以便重新下載。",
+        "confirmDeletePackTitle": "刪除圖示包？",
+        "confirmDeletePackDescription": "{{label}} 的已匯入 DBC 對應與所有已下載圖示將從磁碟移除。",
+        "dbcLabel": "ItemDisplayInfo.dbc 檔案",
+        "dbcDropzoneHint": "將 ItemDisplayInfo.dbc 拖曳至此處或點擊瀏覽",
+        "dbcDropzoneReplace": "點擊或拖入另一個 .dbc 以更新對應",
+        "dbcDropzoneDescription": "位於 WoW 用戶端內的 DBFilesClient/ItemDisplayInfo.dbc",
+        "metricMappings": "DBC 對應",
+        "metricCachedIcons": "已快取圖示",
+        "metricCacheSize": "磁碟佔用",
+        "tooltipDbcTitle": "提示資訊 DBC（法術 / 插槽獎勵 / 套裝）",
+        "tooltipDbcReady": "{{spells}} 個法術 · {{enchantments}} 個獎勵 · {{sets}} 個套裝",
+        "tooltipDbcMissing": "匯入 Spell.dbc、SpellItemEnchantment.dbc 與 ItemSet.dbc（或您的 DBFilesClient 資料夾）",
+        "tooltipDbcImport": "匯入提示資訊 DBC",
+        "tooltipDbcSuccess": "提示資訊 DBC 匯入成功：{{spells}} 個法術，{{enchantments}} 個獎勵，{{sets}} 個套裝。",
+        "importDbcFile": "匯入 {{file}}",
+        "dbcFileDropzoneHint": "將 {{file}} 拖曳至此處或點擊瀏覽",
+        "dbcFileDropzoneDescription": "位於 WoW 用戶端內的 DBFilesClient/{{file}}",
+        "dbcFileRecords": "已載入 {{count}} 筆記錄 ({{file}})",
+        "dbcFileImportSuccess": "{{file}} 已匯入（{{count}} 筆記錄）。",
+        "dbcFileCleared": "已從快取中清除 {{file}}。",
+        "dbcLocalesDetected": "DBC 語言區域：{{locales}}",
+        "dbcLocaleMismatchWarning": "產生的資源僅包含 {{locales}}。法術文字將按原樣顯示；請使用介面語言（enUS、ptBR、esES/esMX 或 ruRU）重新產生資源以檢視該語言的描述。",
+        "downloadTitle": "下載資源",
+        "downloadDescription": "選擇要下載的 WoW 用戶端版本。法術、套裝與物品附魔將一併包含。",
+        "selectedCount": "已選 {{selected}} / {{total}}",
+        "selectAll": "全選",
+        "clearSelection": "清除",
+        "buildInstalled": "已安裝",
+        "buildNotDownloaded": "未下載",
+        "toggleBuildAria": "選擇版本 {{build}} 進行下載",
+        "includedResources": "包含的資源",
+        "requiredForNow": "目前必需",
+        "downloadFooterReady": "已選版本：{{builds}}",
+        "downloadFooterEmpty": "請至少選擇一個版本以下載資源。",
+        "downloadSelected": "下載所選",
+        "downloadSelectionSummary": "已選擇下載的版本：{{builds}}",
+        "packActionsAria": "{{label}} 的操作",
+        "confirmClearAllCacheDescription": "所有已安裝資源包的快取圖示圖片都將從磁碟刪除，同時保留已匯入的 DBC 對應。",
+        "builds": {
+          "tbc": "燃燒的遠征",
+          "wotlk": "巫妖王之怒",
+          "mop": "潘達利亞之謎"
+        },
+        "resourceItems": {
+          "icons": "圖示",
+          "iconsSubtitle": "物品、法術與介面",
+          "spells": "法術",
+          "itemSets": "套裝",
+          "itemEnchantments": "物品附魔"
+        },
+        "activeBuildBadge": "使用中",
+        "installedSummary": "已安裝 {{installed}} / {{total}}",
+        "installedSummaryWithSize": "已安裝 {{installed}} / {{total}} · {{size}}",
+        "noneInstalled": "未安裝任何資源包",
+        "buildStatusPartial": "不完整",
+        "buildStatusUpdateAvailable": "有可用更新",
+        "buildStatusDownloading": "下載中",
+        "buildStatusError": "錯誤",
+        "iconsProgress": "{{done}} / {{total}} ({{percent}}%)",
+        "iconsExtraBadge": "+{{count}} 額外",
+        "iconsExtraTooltip": "快取中發現的額外圖示（例如法術圖示或物品對應之外的檔案）。",
+        "compatibleEngines": "相容：{{engines}}",
+        "contentSectionTitle": "資源包內容",
+        "storageSectionTitle": "儲存與中繼資料",
+        "resourcesStatusTitle": "包內資源",
+        "resourceDbcData": "DBC 資料（提示資訊）",
+        "resourceDbcReady": "{{count}} 筆記錄",
+        "resourceDbcMissing": "未安裝",
+        "updatedAtLabel": "更新於 {{date}}",
+        "packageBuildVersion": "資源包建置 {{build}}",
+        "diskUsageBreakdown": "圖示快取：{{icons}} · DBC 資料：{{dbc}}",
+        "clearCacheWithSize": "清除快取（釋放 {{size}}）",
+        "clearCacheTooltip": "僅從磁碟刪除快取的圖示圖片。保留 DBC 對應，圖示可隨時重新下載。",
+        "deletePackTooltip": "從磁碟徹底移除此版本資源包（快取的圖示與 DBC 資料）。",
+        "confirmClearCacheDescriptionWithSize": "{{label}} 的快取圖示圖片將從磁碟刪除（釋放 {{size}}）。保留 DBC 對應，您可以隨時重新下載。",
+        "confirmClearAllCacheDescriptionWithSize": "所有已安裝資源包的快取圖示圖片都將從磁碟刪除（釋放 {{size}}），同時保留已匯入的 DBC 對應。",
+        "confirmDeletePackDescriptionWithSize": "整個 {{label}} 資源包（DBC 對應與所有已下載圖示）將從磁碟移除，釋放 {{size}}。",
+        "downloadAgain": "重新下載",
+        "retryDownload": "重試",
+        "updateResources": "更新",
+        "checkingUpdates": "正在檢查…",
+        "downloadSpeedEta": "{{speed}}/s · 約剩餘 {{eta}}",
+        "downloadSpeedOnly": "{{speed}}/s",
+        "emptyVersionHint": "此版本尚無已下載的資源。下載資源包以啟用離線圖示與提示資訊。",
+        "confirmClearCacheAction": "清除快取"
+      },
+      "ai": {
+        "title": "AI Models",
+        "description": "Connect local AI CLIs (Codex, Claude, Gemini, Antigravity) or HTTP APIs to edit and generate items."
+      }
+    },
+    "backToLauncher": "返回連線",
+    "offlineAvailabilityNote": "本機偏好設定、語言、擴充功能、資源與更新皆可離線使用。在建立連線之前，伺服器操作將保持停用狀態。",
+    "ai": {
+      "enable": {
+        "title": "Enable AI assistance",
+        "description": "Enable AI model integration in editors."
+      },
+      "timeout": {
+        "title": "Request timeout",
+        "description": "Maximum wait time for local CLI or HTTP API responses."
+      },
+      "detectedClis": {
+        "title": "Detected local CLIs",
+        "description": "Automatically found on your machine. Uses your existing CLI login with no API key required.",
+        "found": "Found",
+        "notFound": "Not found",
+        "configured": "Activate"
+      },
+      "providers": {
+        "title": "Configured providers",
+        "description": "Manage CLI and HTTP API profiles. API keys are stored securely in your OS keychain.",
+        "add": "Add provider",
+        "empty": "No AI providers configured yet. Add a detected CLI above or click Add provider to connect an API.",
+        "setActive": "Set active",
+        "remove": "Remove provider",
+        "apiKeyStored": "API key stored in keychain",
+        "noApiKey": "No API key",
+        "defaultConfig": "Default configuration",
+        "testFailed": "Test failed"
+      },
+      "dialog": {
+        "addTitle": "Add AI Provider",
+        "editTitle": "Edit AI Provider",
+        "description": "Configure a local CLI agent or HTTP API endpoint.",
+        "kind": "Provider type",
+        "name": "Display name",
+        "model": "Model (optional for CLIs)",
+        "binaryPath": "Binary path (optional)",
+        "extraArgs": "Extra CLI arguments",
+        "baseUrl": "Base URL (optional)",
+        "apiKey": "API Key (stored in OS keychain)",
+        "autoDetectedPath": "Auto-detected from PATH",
+        "apiKeyKeepPlaceholder": "•••••••• (saved in keychain — leave blank to keep)"
+      },
+      "validation": {
+        "nameRequired": "Provider display name is required.",
+        "binaryRequired": "Custom CLI requires a binary path.",
+        "modelRequired": "Model name is required for OpenAI-compatible providers."
+      },
+      "addedProvider": "Added AI provider \"{{name}}\".",
+      "activatedProvider": "Activated AI provider \"{{name}}\".",
+      "savedProvider": "Saved AI provider \"{{name}}\".",
+      "removedProvider": "Removed AI provider \"{{name}}\".",
+      "testFailedToast": "Failed to test {{name}}"
+    }
+  },
+  "discordPresence": {
+    "usingRift": "正在使用 Rift",
+    "noDatabase": "無資料庫連線",
+    "theme": "主題：{{theme}}",
+    "creatingEntity": "正在建立新的 {{entity}}",
+    "editingEntityNamed": "正在編輯 {{entity}}：{{name}} (#{{id}})",
+    "editingEntityById": "正在編輯 {{entity}} #{{id}}",
+    "states": {
+      "idle": "閒置中",
+      "databaseConnected": "資料庫已連線"
+    },
+    "sections": {
+      "creatures": "正在編輯生物",
+      "items": "正在編輯物品",
+      "quests": "正在編輯任務",
+      "gameobjects": "正在編輯遊戲物件",
+      "smartai": "正在編輯 SmartAI",
+      "gossip": "正在編輯對話選單",
+      "waypoints": "正在編輯路徑點",
+      "conditions": "正在編輯條件",
+      "explorer": "正在瀏覽總管",
+      "history": "正在檢視查詢記錄",
+      "extensions": "正在管理擴充功能",
+      "settings": "正在設定偏好選項",
+      "default": "正在編輯資料庫與遊戲資料"
+    },
+    "entities": {
+      "creature": "生物",
+      "item": "物品",
+      "quest": "任務",
+      "gameobject": "遊戲物件",
+      "smartai": "SmartAI",
+      "gossip": "對話選單",
+      "waypoint": "路徑點",
+      "condition": "條件",
+      "default": "實體"
+    }
+  },
+  "history": {
+    "sources": {
+      "editor": "編輯器",
+      "items": "物品",
+      "creatures": "生物",
+      "quests": "任務",
+      "gameobjects": "遊戲物件",
+      "smartai": "SmartAI",
+      "gossip": "對話選單",
+      "waypoints": "路徑點",
+      "conditions": "條件",
+      "search": "搜尋",
+      "tooltip": "提示資訊",
+      "history": "查詢記錄"
+    },
+    "stats": {
+      "queries": "查詢數",
+      "writes": "寫入數",
+      "errors": "錯誤數"
+    },
+    "title": "查詢記錄",
+    "subtitle": "檢視、篩選、複製、加入我的最愛或重新執行跨連線執行的 SQL 查詢。",
+    "listLabel": "已記錄的 SQL 查詢",
+    "refresh": "重新整理記錄",
+    "loading": "正在載入查詢記錄…",
+    "loadingMore": "正在載入更多…",
+    "loadMore": "載入更多",
+    "empty": "沒有符合目前篩選條件的查詢。",
+    "emptyDescription": "執行查詢或調整篩選條件以在此檢視記錄。",
+    "rowsCount": "{{count}} 筆資料列",
+    "batchSelected": "已選取 {{count}} 筆",
+    "selectAll": "全選",
+    "clearSelection": "清除選取",
+    "deleteSelected": "刪除所選",
+    "clearAll": "全部清除",
+    "clearAllSuccess": "已刪除所有查詢記錄。",
+    "selectItem": "選取查詢 #{{id}}",
+    "favoriteAction": "加入我的最愛",
+    "unfavoriteAction": "從我的最愛移除",
+    "filters": {
+      "title": "篩選",
+      "clear": "清除",
+      "searchPlaceholder": "搜尋 SQL 或錯誤文字…",
+      "connectionLabel": "依連線篩選",
+      "allConnections": "所有連線",
+      "statusLabel": "依狀態篩選",
+      "allStatuses": "所有狀態",
+      "statusOk": "成功（ok）",
+      "statusError": "錯誤",
+      "periodLabel": "依時間範圍篩選",
+      "periodAll": "所有時間",
+      "period24h": "過去 24 小時",
+      "period7d": "過去 7 天",
+      "period30d": "過去 30 天",
+      "sourceLabel": "依來源篩選",
+      "allSources": "所有來源",
+      "favoritesOnly": "我的最愛",
+      "writesOnly": "僅限寫入"
+    },
+    "actions": {
+      "whereTimeline": "檢視此 WHERE 的時間軸",
+      "rerun": "重新執行查詢",
+      "openEditor": "在 SQL 編輯器中開啟",
+      "openEditorShort": "編輯器",
+      "copy": "複製 SQL",
+      "delete": "刪除項目",
+      "toggleDetails": "切換 SQL 詳細資訊"
+    },
+    "timeline": {
+      "today": "今天",
+      "yesterday": "昨天",
+      "eventsCount": "{{count}} 個事件",
+      "scopedTitle": "相同 WHERE 的時間軸",
+      "clearScope": "返回完整時間軸",
+      "changesLabel": "已變更的欄位",
+      "whereClause": "WHERE {{clause}}"
+    },
+    "details": {
+      "executedAt": "執行時間",
+      "host": "主機",
+      "truncatedNotice": "因超過大小上限，SQL 已被截斷"
+    },
+    "writeConfirm": {
+      "title": "確認執行寫入查詢",
+      "description": "此 SQL 會修改連線「{{connection}}」上的資料。執行前請先檢視陳述式：",
+      "confirm": "執行 SQL"
+    },
+    "deleteConfirm": {
+      "title": "刪除記錄項目？",
+      "description": "此查詢將從您的本機記錄中永久移除。",
+      "confirm": "刪除項目"
+    },
+    "clearAllConfirm": {
+      "title": "刪除所有查詢記錄？",
+      "description": "歷史記錄中的所有查詢（包含我的最愛）都將永久刪除。此操作無法復原。",
+      "confirm": "全部刪除"
+    },
+    "connectionPrompt": {
+      "title": "選擇目標連線",
+      "missingDescription": "原始連線「{{original}}」已不存在。請選擇其他連線以執行此查詢：",
+      "differentDescription": "此查詢原本是在「{{original}}」上執行的，而目前使用中的連線是「{{active}}」。請選擇一個連線：",
+      "selectTarget": "目標連線",
+      "continue": "繼續"
+    },
+    "sqlEditorModal": {
+      "title": "SQL 查詢編輯器",
+      "description": "在複製或執行之前，檢視或調整 SQL 陳述式。",
+      "sqlLabel": "SQL 陳述式"
+    },
+    "resultModal": {
+      "title": "查詢結果"
+    },
+    "corruptRecoveredTitle": "查詢記錄資料庫已復原"
+  },
+  "updaterDialog": {
+    "title": "有可用更新",
+    "versionComparison": "有可用的新版本 v{{newVersion}}（目前版本：v{{currentVersion}}）。",
+    "releaseNotes": "版本資訊",
+    "noReleaseNotes": "此版本未提供版本資訊。",
+    "downloadNow": "立即下載",
+    "remindLater": "稍後提醒我",
+    "closeKeepDownloading": "在背景繼續",
+    "restartNow": "立即重新啟動",
+    "restartLater": "稍後重新啟動",
+    "readyMessage": "更新 v{{version}} 已下載並驗證完成。請重新啟動以套用。",
+    "retry": "重試",
+    "close": "關閉"
+  },
+  "sql": {
+    "copy": {
+      "title": "SQL 已複製",
+      "description": "陳述式已複製到剪貼簿。",
+      "errorTitle": "無法複製",
+      "errorDescription": "剪貼簿目前無法使用。"
+    },
+    "execute": {
+      "successTitle": "執行成功",
+      "noConnectionTitle": "無資料庫連線",
+      "noConnectionDescription": "請先在「新增連線」中建立連線再執行。",
+      "errorTitle": "執行失敗"
+    }
+  },
+  "extensions": {
+    "title": "擴充功能",
+    "found_one": "找到 {{count}} 項",
+    "found_other": "找到 {{count}} 項",
+    "tabs": {
+      "all": "全部",
+      "installed": "已安裝",
+      "builtin": "內建",
+      "themes": "佈景主題",
+      "features": "功能",
+      "marketplace": "市集",
+      "engines": "引擎"
+    },
+    "searchPlaceholder": "搜尋擴充功能…",
+    "searchLabel": "搜尋擴充功能",
+    "filterLabel": "篩選擴充功能",
+    "verified": "已驗證的擴充功能",
+    "verifiedPublisher": "已驗證的發行者",
+    "selectExtension": "選擇擴充功能 {{name}}",
+    "selectHint": "選擇擴充功能",
+    "selectHintDescription": "在左側清單中選擇一個擴充功能，以閱讀其 README 並檢視詳細資訊。",
+    "installedBadge": "已安裝",
+    "installing": "正在安裝…",
+    "install": "安裝",
+    "reinstall": "重新安裝",
+    "enable": "啟用",
+    "disable": "停用",
+    "loadingMarketplace": "正在載入市集…",
+    "loadingReadme": "正在載入 README.md…",
+    "empty": {
+      "marketplaceTitle": "市集為空",
+      "marketplaceDescription": "遠端目錄中沒有可用的擴充功能。",
+      "noResultsTitle": "找不到擴充功能",
+      "noResultsDescription": "請嘗試其他關鍵字或篩選條件。"
+    },
+    "marketplace": {
+      "eyebrow": "市集",
+      "subtitle": "遠端擴充功能目錄",
+      "infoTitle": "安裝社群擴充功能",
+      "cta": "主題擴充功能為單一 <code>*.theme.toml</code> 檔案。功能擴充功能包含在應用程式中透過 <code>activate(rift)</code> API 執行的 <code>extension.js</code>。安裝時會在寫入檔案前驗證索引提供的 SHA-256 校驗碼。",
+      "installedDescription": "已從市集安裝 {{name}}。",
+      "installFailedDescription": "無法安裝 {{name}}。"
+    },
+    "docs": {
+      "eyebrow": "說明文件",
+      "document": "{{name}} · README.md"
+    },
+    "readme": {
+      "notFound": "找不到 README.md",
+      "notFoundDescription": "此擴充功能未附帶 README.md 檔案。"
+    },
+    "info": {
+      "eyebrow": "資訊",
+      "noneSelected": "未選擇擴充功能",
+      "emptyTitle": "擴充功能資訊",
+      "emptyDescription": "在清單中選擇一個項目以檢視中繼資料、操作與佈景主題。"
+    },
+    "details": {
+      "capabilities": "功能特性",
+      "title": "詳細資訊",
+      "identifier": "識別碼",
+      "version": "版本",
+      "category": "分類",
+      "type": "類型",
+      "builtin": "內建",
+      "community": "社群"
+    },
+    "themes": {
+      "contributed": "提供的佈景主題（{{count}}）",
+      "extensionDisabled": "擴充功能已停用",
+      "extensionDisabledNotice": "此擴充功能已停用。請先啟用它才能套用其佈景主題。",
+      "apply": "套用主題"
+    },
+    "toasts": {
+      "installed": "擴充功能已安裝",
+      "installFailed": "安裝失敗",
+      "enabled": "擴充功能已啟用",
+      "disabled": "擴充功能已停用",
+      "enabledDescription": "已啟用 {{name}}。",
+      "disabledDescription": "已停用 {{name}}。",
+      "actionFailed": "操作失敗",
+      "actionFailedDescription": "無法變更 {{name}} 的狀態。",
+      "themeReverted": "主題已還原",
+      "themeRevertedDescription": "因為「{{name}}」已停用，主題已切換回「Minimal」。",
+      "applyThemeFailed": "無法套用主題",
+      "themeApplied": "主題已套用",
+      "themeAppliedDescription": "已成功套用主題「{{name}}」。",
+      "applyThemeError": "套用主題失敗",
+      "applyThemeErrorDescription": "無法套用主題 {{name}}。",
+      "disabledThemeDescription": "無法套用主題「{{label}}」，因為擴充功能「{{name}}」已停用。"
+    },
+    "kind": {
+      "theme": "佈景主題",
+      "feature": "功能",
+      "engine": "引擎"
+    },
+    "engineError": "啟用失敗",
+    "engineConflict": "與相同 ID 的內建引擎衝突。",
+    "engineDescription": "引擎支援：{{engines}}",
+    "engineInvalid": "引擎規格無效。",
+    "sortLabel": "排序：",
+    "copyId": "複製 ID",
+    "sort": {
+      "name": "名稱",
+      "publisher": "發行者",
+      "version": "版本"
+    },
+    "enabled": "已啟用",
+    "disabled": "已停用",
+    "uninstall": "解除安裝",
+    "uninstalling": "正在解除安裝…",
+    "uninstalled": "擴充功能已解除安裝",
+    "uninstallFailed": "解除安裝擴充功能失敗",
+    "copied": "已複製 ID",
+    "refresh": "重新整理",
+    "viewList": "清單檢視",
+    "viewGrid": "格狀檢視",
+    "sortDirection": "切換排序方向",
+    "uninstallMenuLabel": "{{name}} 的解除安裝選項",
+    "installSpecificVersion": {
+      "action": "安裝特定版本…",
+      "title": "安裝特定版本 — {{name}}",
+      "description": "選擇要安裝的 {{name}} 版本。",
+      "noVersions": "{{name}} 沒有其他可用版本。目前已安裝最新版本（{{version}}）。",
+      "current": "已安裝",
+      "currentTag": "（目前）",
+      "install": "安裝",
+      "installing": "正在安裝…",
+      "successTitle": "版本已安裝",
+      "successDescription": "已安裝 {{name}} {{version}}。",
+      "failedTitle": "安裝版本失敗",
+      "failedDescription": "無法安裝 {{name}}。",
+      "preRelease": "預先發佈",
+      "searchPlaceholder": "選擇要安裝的版本",
+      "listLabel": "可用的版本",
+      "loading": "正在載入版本…",
+      "loadError": "無法載入版本。",
+      "retry": "重試",
+      "empty": "找不到版本"
+    },
+    "sidebar": {
+      "searchPlaceholder": "在市集中搜尋擴充功能",
+      "clearSearch": "清除結果",
+      "filter": "篩選",
+      "installed": "已安裝",
+      "update": "更新",
+      "filterMenu": {
+        "featured": "精選",
+        "mcpServers": "MCP 伺服器",
+        "agentPlugins": "代理外掛程式",
+        "mostPopular": "最受歡迎",
+        "recentlyPublished": "最近發佈",
+        "recommended": "推薦",
+        "category": "分類",
+        "installed": "已安裝",
+        "updates": "更新",
+        "builtIn": "內建",
+        "enabled": "已啟用",
+        "disabled": "已停用",
+        "workspaceUnsupported": "工作區不支援",
+        "sortBy": "排序方式"
+      },
+      "moreActions": "檢視與更多操作…",
+      "empty": "找不到擴充功能"
+    },
+    "detail": {
+      "rating": "評分 {{rating}}",
+      "disable": "停用",
+      "enable": "啟用",
+      "moreOptions": "更多選項",
+      "autoUpdate": "自動更新",
+      "gearMenu": "擴充功能設定",
+      "autoUpdateAllFromPublisher": "全部自動更新（來自此發行者）",
+      "copy": "複製",
+      "copyExtensionId": "複製擴充功能 ID",
+      "copyLink": "複製連結",
+      "settings": "設定",
+      "tabDetails": "詳細資訊",
+      "tabFeatures": "功能",
+      "tabChangelog": "變更記錄",
+      "noReadme": "沒有 README。",
+      "noFeatures": "未宣告任何功能。",
+      "noChangelog": "沒有變更記錄。",
+      "backToTop": "回到頂端",
+      "installation": "安裝資訊",
+      "identifier": "識別碼",
+      "version": "版本",
+      "lastUpdated": "上次更新",
+      "size": "大小",
+      "marketplace": "市集",
+      "published": "發佈時間",
+      "lastReleased": "最後發佈",
+      "categories": "分類",
+      "resources": "資源",
+      "repository": "儲存庫",
+      "issues": "問題回報",
+      "license": "授權條款",
+      "update": "更新"
+    },
+    "uninstallDescription": "確定要解除安裝 {{name}} 嗎？這將會移除擴充功能檔案。",
+    "uninstalledDescription": "擴充功能 {{name}} 已被移除。"
+  },
+  "connections": {
+    "title": "連線",
+    "newConnection": "新增連線",
+    "searchPlaceholder": "依名稱、主機或使用者搜尋…",
+    "searchLabel": "搜尋連線",
+    "filtersButton": "篩選",
+    "filtersDrawerDescription": "精簡清單中顯示的連線。",
+    "connectionTypeLabel": "連線類型",
+    "sortByLabel": "排序方式",
+    "filterTypeLabel": "連線類型篩選",
+    "filters": {
+      "all": "全部",
+      "ssh": "SSH",
+      "ssl": "SSL / TLS",
+      "direct": "直接連線"
+    },
+    "showing": "顯示 {{shown}} / {{total}}",
+    "clearFilters": "清除篩選",
+    "loading": "正在載入連線…",
+    "loadErrorTitle": "載入連線失敗。",
+    "loadErrorHint": "請檢查本機儲存空間後重試。",
+    "retry": "重試",
+    "empty": {
+      "noneTitle": "沒有已儲存的連線。",
+      "noneHint": "建立您的第一個連線以開始使用 Rift。",
+      "filteredTitle": "找不到連線。",
+      "filteredHint": "請調整您的搜尋或篩選條件。"
+    },
+    "createConnection": "建立連線",
+    "sortLabel": "排序方式：",
+    "sort": {
+      "name": "名稱",
+      "host": "主機",
+      "engine": "引擎"
+    },
+    "exportTooltip": "匯出連線（TOML）",
+    "importTooltip": "匯入連線（TOML）",
+    "moreActions": "更多操作",
+    "importAction": "匯入連線",
+    "exportAction": "匯出連線",
+    "connected": "已連線",
+    "saved": {
+      "connect": "連線",
+      "connectAria": "連線至 {{name}}",
+      "duplicate": "複製",
+      "delete": "刪除",
+      "sshConfigured": "已設定 SSH 通道",
+      "sslEnabled": "已啟用 SSL/TLS"
+    },
+    "header": {
+      "newConnection": "新增連線",
+      "editingHint": "正在編輯現有設定",
+      "newHint": "設定 MySQL 資料庫、SSH 通道與 SSL/TLS",
+      "nova": "新增",
+      "editing": "編輯中",
+      "unsaved": "未儲存",
+      "newButton": "新增"
+    },
+    "stepConnection": {
+      "title": "連線",
+      "description": "伺服器識別與 MySQL 認證資訊。"
+    },
+    "validation": {
+      "invalidPort": "無效的連接埠",
+      "portInteger": "連接埠必須為整數",
+      "portRange": "連接埠必須介於 1 至 65535 之間",
+      "nameRequired": "請輸入名稱",
+      "hostRequired": "請輸入主機位址",
+      "usernameRequired": "請輸入使用者名稱",
+      "invalidColor": "無效的色彩",
+      "engineRequired": "請選擇引擎",
+      "sshHostRequired": "請輸入 SSH 主機",
+      "sshUsernameRequired": "請輸入 SSH 使用者名稱",
+      "sshPrivateKeyRequired": "請輸入私鑰路徑"
+    },
+    "colors": {
+      "emerald": "翡翠綠",
+      "skyBlue": "天藍色",
+      "indigo": "靛藍色",
+      "purple": "紫色",
+      "rose": "粉紅色",
+      "orange": "橘色",
+      "amber": "琥珀色",
+      "slate": "岩灰色"
+    },
+    "connection": {
+      "title": "連線",
+      "description": "MySQL 伺服器識別與認證資訊。",
+      "nameLabel": "連線名稱 *",
+      "namePlaceholder": "例如：AzerothCore 開發環境（本機）",
+      "colorLabel": "色彩標籤",
+      "colorButton": "標籤",
+      "hostLabel": "主機／位址 *",
+      "hostPlaceholder": "127.0.0.1 或 localhost",
+      "portLabel": "連接埠 *",
+      "userLabel": "使用者 *",
+      "userPlaceholder": "root",
+      "passwordLabel": "密碼",
+      "passwordPlaceholder": "資料庫密碼",
+      "passwordPlaceholderEdit": "（未變更 — 輸入以取代）",
+      "databaseLabel": "預設資料庫（選填）",
+      "databasePlaceholder": "例如：acore_world",
+      "engineLabel": "引擎 *",
+      "engineInfoAria": "關於引擎",
+      "engineHint": "決定查詢的資料表／欄位（例如 item_template 在 TC/AC/SF 之間有所差異）。"
+    },
+    "ssh": {
+      "title": "SSH 通道",
+      "description": "透過安全的 SSH 連線轉送 MySQL 流量。",
+      "enableLabel": "啟用 SSH 通道",
+      "hostLabel": "SSH 主機 *",
+      "hostPlaceholder": "ssh.myserver.com 或 192.168.1.50",
+      "portLabel": "SSH 連接埠",
+      "userLabel": "SSH 使用者 *",
+      "userPlaceholder": "ubuntu 或 root",
+      "authMethodLabel": "驗證方式",
+      "authKey": "私鑰（檔案）",
+      "authPassword": "SSH 密碼",
+      "keyLabel": "私鑰路徑",
+      "keyHint": "拖曳金鑰檔案至此或點擊選擇",
+      "keyDescription": "格式：pem、key 或無副檔名的檔案",
+      "passphraseLabel": "金鑰密碼／密碼片語（選填）",
+      "passphrasePlaceholder": "若金鑰沒有密碼片語請留空",
+      "sshPasswordLabel": "SSH 密碼",
+      "sshPasswordPlaceholder": "SSH 使用者密碼"
+    },
+    "ssl": {
+      "title": "SSL / TLS",
+      "description": "使用 TLS/SSL 憑證的端對端加密連線。",
+      "enableLabel": "啟用 SSL / TLS 加密",
+      "caLabel": "CA 憑證（PEM）",
+      "caHint": "拖曳 ca.pem 至此或點擊選擇",
+      "caDescription": "留空 = 使用系統憑證",
+      "clientCertLabel": "用戶端憑證（client-cert.pem）",
+      "clientCertHint": "拖曳 client-cert.pem 至此或點擊選擇",
+      "clientCertDescription": "用於雙向 mTLS 驗證",
+      "clientKeyLabel": "用戶端私鑰（client-key.pem）",
+      "clientKeyHint": "拖曳 client-key.pem 至此或點擊選擇",
+      "clientKeyDescription": "用於雙向 mTLS 驗證",
+      "acceptInvalid": "接受自簽或無效的憑證（不安全 — 僅限本機開發環境）"
+    },
+    "test": {
+      "button": "測試連線",
+      "testing": "正在測試…",
+      "successToast": "連線成功！",
+      "successDescription": "已建立並驗證至 {{host}}:{{port}} 的連線。",
+      "failedToast": "連線失敗",
+      "hostRequiredToast": "需要主機位址",
+      "hostRequiredDescription": "請輸入 MySQL 主機位址。",
+      "okStatus": "已連線 · {{ms}} ms · {{version}}",
+      "engineDetected": "偵測到的引擎：{{engine}}",
+      "engineMismatch": "看起來像是 {{detected}} — 是否切換引擎？",
+      "useDetectedEngine": "使用偵測到的引擎",
+      "failedStatus": "失敗：{{message}}"
+    },
+    "save": {
+      "button": "儲存連線",
+      "saving": "正在儲存…",
+      "savedToast": "連線已儲存",
+      "saveErrorToast": "儲存失敗",
+      "saveConnect": "儲存並連線",
+      "connecting": "正在連線…",
+      "connectedToast": "連線成功！",
+      "connectedDescription": "已與「{{name}}」建立使用中的工作階段。",
+      "connectErrorToast": "連線失敗",
+      "savedDescription": "連線「{{name}}」已成功儲存。"
+    },
+    "delete": {
+      "title": "刪除連線",
+      "description": "確定要刪除連線「{{name}}」嗎？已儲存的鑰匙圈認證資訊也將永久移除。",
+      "button": "刪除",
+      "cancel": "取消",
+      "deletedToast": "連線已刪除",
+      "deletedDescription": "連線「{{name}}」已被移除。",
+      "errorToast": "刪除失敗"
+    },
+    "duplicate": {
+      "toast": "連線已複製",
+      "description": "設定已複製至「{{name}}」。請輸入密碼並儲存。",
+      "copySuffix": "複本"
+    },
+    "dirty": {
+      "title": "未儲存的變更",
+      "description": "表單有未儲存的變更。確定要捨棄並繼續嗎？",
+      "discard": "捨棄",
+      "cancel": "取消"
+    },
+    "overwrite": {
+      "title": "覆寫連線",
+      "description": "名為「{{name}}」的連線已存在。確定要覆寫已儲存的設定嗎？",
+      "button": "覆寫",
+      "cancel": "取消"
+    },
+    "preview": {
+      "title": "預覽",
+      "aria": "連線預覽",
+      "untitled": "新增連線",
+      "dirty": "未儲存的變更",
+      "clean": "所有變更已儲存",
+      "urlLabel": "連線字串",
+      "copy": "複製 URL",
+      "copied": "已複製！",
+      "credentialsLabel": "認證資訊儲存",
+      "keychainNote": "密碼儲存在您的作業系統鑰匙圈中，不會顯示或包含在匯出檔案內。",
+      "shortcutsLabel": "快速鍵",
+      "shortcutSaveConnect": "儲存並連線",
+      "shortcutSave": "儲存",
+      "editingNote": "您正在編輯已儲存的連線。儲存後將保留原始名稱。",
+      "shortcutConnectSelected": "連線至選取項目",
+      "shortcutNew": "新增連線",
+      "shortcutSwitchWorkspace": "切換連線（工作區）"
+    },
+    "errorSummary": {
+      "title": "請修正 {{count}} 個醒目提示的欄位",
+      "subtitle": "請更正上方標記的欄位以繼續。"
+    },
+    "import": {
+      "tooltip": "匯入連線（TOML）",
+      "title": "匯入連線",
+      "successToast": "已匯入 {{imported}} 個連線",
+      "partialDescription": "已略過 {{skipped}} 個已存在的連線；{{invalid}} 個無效檔案。",
+      "errorToast": "匯入失敗",
+      "invalidFile": "無效的檔案。預期格式：包含 [[connections]] 資料表的 TOML 檔案。"
+    },
+    "export": {
+      "tooltip": "匯出連線（TOML）",
+      "title": "匯出連線",
+      "successToast": "已匯出 {{count}} 個連線",
+      "description": "不包含密碼（保留於鑰匙圈中）。",
+      "errorToast": "匯出失敗"
+    },
+    "lastUsedBadge": "上次使用",
+    "connectingTo": "正在連線至 {{name}}…",
+    "errorCategory": {
+      "timeout": "連線逾時",
+      "credentials": "驗證／認證資訊失敗",
+      "ssh": "SSH 通道／主機金鑰錯誤",
+      "ssl": "SSL/TLS 連線錯誤",
+      "network": "網路錯誤／無法連線至主機",
+      "cancelled": "已取消連線",
+      "unknown": "連線失敗"
+    },
+    "switch": {
+      "toastTitle": "工作階段已關閉",
+      "toastDescription": "請選擇或編輯其他連線以繼續。"
+    },
+    "reconnect": {
+      "errorToast": "重新連線失敗"
+    },
+    "lostBanner": {
+      "title": "連線已中斷",
+      "description": "正在嘗試還原連線。您的編輯與草稿已保留。",
+      "reconnectingTitle": "連線已中斷 — 正在重新連線（{{attempt}}/{{max}}）…",
+      "exhaustedHint": "自動重新連線失敗。請重試重新連線或中斷連線。",
+      "reconnect": "重新連線",
+      "disconnect": "中斷連線"
+    },
+    "pendingQueries": {
+      "title": "有執行中的查詢",
+      "description": "此連線上有 {{count}} 個執行中的查詢。確定要取消並中斷連線嗎？",
+      "confirm": "取消查詢並中斷連線"
+    },
+    "engineSelect": {
+      "title": "引擎",
+      "missingWarningTitle": "擴充功能已停用或未安裝",
+      "missingWarningDesc": "此連線所使用的引擎「{{engine}}」已停用或未安裝。",
+      "emptyTitle": "沒有使用中的引擎",
+      "emptyAction": "管理擴充功能",
+      "manage": "管理擴充功能…",
+      "extension": "擴充功能",
+      "default": "預設"
+    },
+    "settings": {
+      "title": "連線偏好設定",
+      "description": "選擇 Rift 是否在啟動時自動重新連線。",
+      "autoConnectTitle": "啟動時自動連線",
+      "autoConnectDescription": "應用程式開啟時立即連線至選定的已儲存連線。",
+      "autoConnectTarget": "自動連線的目標",
+      "autoConnectTargetDescription": "Rift 啟動時自動開啟的連線。",
+      "selectConnection": "選擇連線",
+      "noSavedConnections": "沒有已儲存的連線"
+    }
+  },
+  "spellTooltip": {
+    "loading": "正在載入法術…",
+    "notFound": "在 DBC/資料庫中找不到法術 #{{id}}",
+    "lookupError": "無法查詢法術",
+    "meleeRange": "近戰範圍",
+    "rangeMinMax": "{{min}}–{{max}} 碼距離",
+    "rangeMax": "{{max}} 碼距離",
+    "instant": "瞬發",
+    "castTime": "施法時間 {{seconds}} 秒",
+    "cooldown": "冷卻時間 {{duration}}",
+    "duration": "持續時間",
+    "radius": "半徑",
+    "radiusValue": "{{value}} 碼",
+    "units": {
+      "sec": "{{value}} 秒",
+      "min": "{{value}} 分鐘",
+      "hr": "{{value}} 小時"
+    },
+    "power": {
+      "mana": "法力",
+      "rage": "怒氣",
+      "focus": "集中值",
+      "energy": "能量",
+      "runicPower": "符能"
+    }
+  },
+  "itemTooltip": {
+    "loading": "正在載入物品…",
+    "notFound": "在 item_template 中找不到物品 #{{id}}",
+    "lookupError": "無法在資料庫中查詢物品",
+    "heroic": "英雄",
+    "heroicWarforged": "英雄雷霆／戰鑄",
+    "itemLevel": "物品等級 {{level}}",
+    "bonding": {
+      "1": "拾取後綁定",
+      "2": "裝備後綁定",
+      "3": "使用後綁定",
+      "4": "任務物品",
+      "5": "任務物品",
+      "account": "帳號綁定"
+    },
+    "unique": {
+      "unique": "唯一",
+      "uniqueEquipped": "裝備唯一"
+    },
+    "containerSlots": "{{count}} 格容器",
+    "slots": {
+      "1": "頭部",
+      "2": "頸部",
+      "3": "肩部",
+      "4": "襯衣",
+      "5": "胸部",
+      "6": "腰部",
+      "7": "腿部",
+      "8": "腳",
+      "9": "手腕",
+      "10": "手",
+      "11": "手指",
+      "12": "飾品",
+      "13": "單手",
+      "14": "盾牌",
+      "15": "遠程",
+      "16": "背部",
+      "17": "雙手",
+      "18": "背包",
+      "19": "外袍",
+      "20": "胸部",
+      "21": "主手",
+      "22": "副手",
+      "23": "副手物品",
+      "24": "彈藥",
+      "25": "投擲武器",
+      "26": "遠程",
+      "27": "箭袋",
+      "28": "聖物"
+    },
+    "subclasses": {
+      "0": {
+        "0": "消耗品",
+        "1": "藥水",
+        "2": "藥劑",
+        "3": "精鍊",
+        "4": "卷軸",
+        "5": "食物與飲料",
+        "6": "物品強化",
+        "7": "繃帶",
+        "8": "其他"
+      },
+      "1": {
+        "0": "背包",
+        "1": "靈魂袋",
+        "2": "草藥包",
+        "3": "附魔包",
+        "4": "工程學材料包",
+        "5": "寶石包",
+        "6": "採礦包",
+        "7": "製皮包",
+        "8": "銘文學材料包"
+      },
+      "2": {
+        "0": "單手斧",
+        "1": "雙手斧",
+        "2": "弓",
+        "3": "槍械",
+        "4": "單手錘",
+        "5": "雙手錘",
+        "6": "長柄武器",
+        "7": "單手劍",
+        "8": "雙手劍",
+        "10": "法杖",
+        "11": "單手奇特武器",
+        "12": "雙手奇特武器",
+        "13": "拳套",
+        "14": "雜項",
+        "15": "匕首",
+        "16": "投擲武器",
+        "17": "矛",
+        "18": "弩",
+        "19": "魔杖",
+        "20": "釣魚竿"
+      },
+      "3": {
+        "0": "紅色",
+        "1": "藍色",
+        "2": "黃色",
+        "3": "紫色",
+        "4": "綠色",
+        "5": "橘色",
+        "6": "變換",
+        "7": "簡易",
+        "8": "稜彩"
+      },
+      "4": {
+        "0": "雜項",
+        "1": "布甲",
+        "2": "皮甲",
+        "3": "鎖甲",
+        "4": "鎧甲",
+        "6": "盾牌",
+        "7": "聖契",
+        "8": "塑像",
+        "9": "圖騰",
+        "10": "魔印"
+      },
+      "5": {
+        "0": "施法材料"
+      },
+      "6": {
+        "2": "箭",
+        "3": "子彈"
+      },
+      "7": {
+        "0": "商品",
+        "1": "零件",
+        "2": "爆炸物",
+        "3": "裝置",
+        "4": "珠寶設計",
+        "5": "布料",
+        "6": "皮革",
+        "7": "金屬與礦石",
+        "8": "肉類",
+        "9": "草藥",
+        "10": "元素",
+        "11": "其他",
+        "12": "附魔",
+        "13": "材料",
+        "14": "護甲附魔",
+        "15": "武器附魔"
+      },
+      "9": {
+        "0": "書籍",
+        "1": "製皮",
+        "2": "裁縫",
+        "3": "工程學",
+        "4": "鍛造",
+        "5": "烹飪",
+        "6": "鍊金術",
+        "7": "急救",
+        "8": "附魔",
+        "9": "釣魚",
+        "10": "珠寶設計",
+        "11": "銘文學"
+      },
+      "11": {
+        "2": "箭袋",
+        "3": "彈藥袋"
+      },
+      "12": {
+        "0": "任務"
+      },
+      "13": {
+        "0": "鑰匙",
+        "1": "開鎖工具"
+      },
+      "14": {
+        "0": "永久"
+      },
+      "15": {
+        "0": "垃圾",
+        "1": "施法材料",
+        "2": "寵物",
+        "3": "節慶",
+        "4": "其他",
+        "5": "坐騎"
+      },
+      "17": {
+        "0": "戰寵"
+      }
+    },
+    "schools": {
+      "0": "物理",
+      "1": "神聖",
+      "2": "火焰",
+      "3": "自然",
+      "4": "冰霜",
+      "5": "暗影",
+      "6": "秘法"
+    },
+    "weapon": {
+      "damage": "{{min}} - {{max}} 傷害",
+      "damageSchool": "{{min}} - {{max}} {{school}}傷害",
+      "secondaryDamage": "+{{min}} - {{max}} {{school}}傷害",
+      "speed": "速度 {{speed}}",
+      "dps": "（每秒傷害 {{dps}}）"
+    },
+    "armor": "{{value}} 護甲",
+    "block": "{{value}} 格擋",
+    "primaryStatFormat": "{{signed}} {{stat}}",
+    "primaryStats": {
+      "0": "法力",
+      "1": "生命力",
+      "3": "敏捷",
+      "4": "力量",
+      "5": "智力",
+      "6": "精神",
+      "7": "耐力"
+    },
+    "resistanceFormat": "+{{value}} {{school}}抗性",
+    "resistanceSchools": {
+      "holy_res": "神聖",
+      "fire_res": "火焰",
+      "nature_res": "自然",
+      "frost_res": "冰霜",
+      "shadow_res": "暗影",
+      "arcane_res": "秘法"
+    },
+    "ratings": {
+      "12": "裝備：提高 {{value}} 點防禦等級。",
+      "13": "裝備：提高 {{value}} 點閃躲等級。",
+      "14": "裝備：提高 {{value}} 點招架等級。",
+      "15": "裝備：提高 {{value}} 點盾牌格擋等級。",
+      "31": "裝備：提高 {{value}} 點命中等級。",
+      "32": "裝備：提高 {{value}} 點致命一擊等級。",
+      "35": "裝備：提高 {{value}} 點韌性等級。",
+      "36": "裝備：提高 {{value}} 點加速等級。",
+      "37": "裝備：提高 {{value}} 點熟練等級。",
+      "38": "裝備：攻擊強度提高 {{value}} 點。",
+      "40": "裝備：在獵豹、熊、巨熊和梟獸形態下的攻擊強度提高 {{value}} 點。",
+      "43": "裝備：每 5 秒恢復 {{value}} 點法力。",
+      "44": "裝備：提高 {{value}} 點護甲穿透等級。",
+      "45": "裝備：法術能量提高 {{value}} 點。",
+      "46": "裝備：每 5 秒恢復 {{value}} 點生命力。",
+      "47": "裝備：法術穿透力提高 {{value}} 點。",
+      "48": "裝備：使你的盾牌格擋值提高 {{value}} 點。",
+      "49": "裝備：提高 {{value}} 點精通等級。"
+    },
+    "sockets": {
+      "meta": "變換插槽",
+      "red": "紅色插槽",
+      "yellow": "黃色插槽",
+      "blue": "藍色插槽",
+      "prismatic": "稜彩插槽"
+    },
+    "socketBonus": "插槽獎勵：{{bonus}}",
+    "socketBonusId": "（獎勵 #{{id}}）",
+    "durability": "耐久度 {{current}} / {{max}}",
+    "allowableClasses": "職業：{{list}}",
+    "classes": {
+      "1": "戰士",
+      "2": "聖騎士",
+      "4": "獵人",
+      "8": "盜賊",
+      "16": "牧師",
+      "32": "死亡騎士",
+      "64": "薩滿",
+      "128": "法師",
+      "256": "術士",
+      "512": "武僧",
+      "1024": "德魯伊"
+    },
+    "allowableRaces": "種族：{{list}}",
+    "races": {
+      "1": "人類",
+      "2": "獸人",
+      "4": "矮人",
+      "8": "夜精靈",
+      "16": "不死族",
+      "32": "牛頭人",
+      "64": "地精",
+      "128": "食人妖",
+      "256": "哥布林",
+      "512": "血精靈",
+      "1024": "德萊尼",
+      "2097152": "狼人",
+      "8388608": "熊貓人",
+      "16777216": "熊貓人（聯盟）",
+      "33554432": "熊貓人（部落）"
+    },
+    "requiresSkill": "需要{{skill}}",
+    "requiresSkillRank": "需要{{skill}}（{{rank}}）",
+    "skills": {
+      "43": "單手劍",
+      "44": "單手斧",
+      "45": "弓",
+      "46": "槍械",
+      "54": "單手錘",
+      "55": "雙手劍",
+      "95": "防禦",
+      "129": "急救",
+      "136": "法杖",
+      "160": "雙手錘",
+      "162": "徒手",
+      "164": "鍛造",
+      "165": "製皮",
+      "171": "鍊金術",
+      "172": "雙手斧",
+      "173": "匕首",
+      "176": "投擲武器",
+      "182": "草藥學",
+      "185": "烹飪",
+      "186": "採礦",
+      "197": "裁縫",
+      "202": "工程學",
+      "226": "弩",
+      "228": "魔杖",
+      "229": "長柄武器",
+      "293": "鎧甲",
+      "333": "附魔",
+      "356": "釣魚",
+      "393": "剝皮",
+      "413": "鎖甲",
+      "414": "皮甲",
+      "415": "布甲",
+      "433": "盾牌",
+      "473": "拳套",
+      "755": "珠寶設計",
+      "762": "騎術",
+      "773": "銘文學"
+    },
+    "requiresLevel": "需要等級 {{level}}",
+    "triggers": {
+      "use": "使用：",
+      "equip": "裝備：",
+      "chanceOnHit": "擊中時可能：",
+      "soulstone": "靈魂石：",
+      "cast": "施放：",
+      "learn": "學習："
+    },
+    "spellCharges": "（{{count}} 次使用次數）",
+    "spellCooldown": "（{{seconds}} 秒冷卻時間）",
+    "spell": "法術 #{{id}}",
+    "itemSet": "套裝：套裝 #{{id}}",
+    "itemSetNamed": "套裝：{{name}}",
+    "sellPrice": "售價：",
+    "noSellPrice": "無售價",
+    "money": {
+      "gold": "金",
+      "silver": "銀",
+      "copper": "銅"
+    }
+  },
+  "templateSearch": {
+    "fields": {
+      "entry": "Entry",
+      "entryPlaceholder": "例如：{{example}}",
+      "name": "名稱",
+      "description": "描述",
+      "subname": "副名稱",
+      "subnamePlaceholder": "生物副名稱",
+      "title": "標題",
+      "scriptName": "ScriptName",
+      "scriptNamePlaceholder": "例如：{{example}}"
+    },
+    "actions": {
+      "search": "搜尋",
+      "searching": "正在搜尋…",
+      "filters": "篩選",
+      "goToConnections": "前往連線 →",
+      "retry": "重試"
+    },
+    "states": {
+      "searchError": "搜尋錯誤",
+      "noConnectionTitle": "沒有使用中的連線",
+      "rangeResults": "第 {{from}}–{{to}} 筆，共 {{total}} 筆結果",
+      "zeroResults": "0 / {{total}} 筆結果",
+      "searchToSeeResults": "搜尋以檢視結果"
+    },
+    "pagination": {
+      "rowsPerPage": "每頁筆數",
+      "firstPage": "第一頁",
+      "previousPage": "上一頁",
+      "nextPage": "下一頁",
+      "lastPage": "最後一頁",
+      "page": "第 {{page}} 頁"
+    },
+    "filters": {
+      "all": "全部",
+      "allSubclasses": "所有子類別",
+      "type": "類型",
+      "quality": "品質",
+      "class": "類別",
+      "subclass": "子類別",
+      "subclassSelectClassHint": "請先在上方選擇類別以依子類別篩選。",
+      "subclassSelectedHint": "所選類別的子類別（例如：4 — 護甲）。",
+      "inventoryType": "裝備部位",
+      "itemLevel": "ItemLevel",
+      "itemLevelHint": "留空以不限制物品等級。",
+      "minRequiredLevel": "最小 RequiredLevel",
+      "minRequiredLevelHint": "物品的最低需求等級（RequiredLevel）。留空以停用。",
+      "min": "最小",
+      "max": "最大",
+      "rank": "階級",
+      "level": "等級",
+      "creatureLevelHint": "當生物的等級範圍與輸入的數值重疊時即符合條件。",
+      "questLevelHint": "留空以不限制等級。",
+      "faction": "陣營",
+      "factionHint": "`creature_template.faction` 中的精確陣營 ID（留空以停用）。",
+      "presence": "存在狀態",
+      "scriptOnly": "僅含 ScriptName",
+      "aiOnly": "僅含 AIName",
+      "scriptOrAiHint": "僅顯示已定義腳本或 AI 的記錄。",
+      "scriptOnlyDesc": "僅顯示已定義 ScriptName 的記錄。",
+      "hasDescription": "僅含描述",
+      "scriptOrDescHint": "僅顯示已定義腳本或描述的記錄。",
+      "displayId": "DisplayId",
+      "displayIdHint": "依顯示 ID 部分比對。留空以停用。",
+      "aiName": "AIName",
+      "aiNameHint": "依 AIName 部分比對，或僅顯示已定義 AI 的記錄。留空以停用。",
+      "size": "大小",
+      "sizeHint": "依 gameobject_template 中的 `size` 篩選。留空以停用。",
+      "questChain": "任務串",
+      "hasNextQuest": "屬於任務串",
+      "hasPreQuest": "有前置任務",
+      "questChainHint": "nextQuestId > 0（接續其他任務）和／或 preQuestId > 0（需要前置任務）。",
+      "minReward": "最低獎勵",
+      "minRewardHint": "最低銅幣獎勵（rewardMoney）。留空以停用。",
+      "aria": {
+        "minItemLevel": "最小物品等級",
+        "maxItemLevel": "最大物品等級",
+        "minRequiredLevel": "最小需求等級",
+        "displayId": "顯示 ID",
+        "minCreatureLevel": "最小生物等級",
+        "maxCreatureLevel": "最大生物等級",
+        "factionId": "陣營 ID",
+        "minQuestLevel": "最小任務等級",
+        "maxQuestLevel": "最大任務等級",
+        "minRewardMoney": "最低獎勵金幣（銅幣）",
+        "aiName": "AI 名稱",
+        "minSize": "最小尺寸",
+        "maxSize": "最大尺寸"
+      }
+    },
+    "entities": {
+      "items": {
+        "namePlaceholder": "物品名稱",
+        "descriptionPlaceholder": "物品描述",
+        "drawerDescription": "精簡表格中顯示的物品。",
+        "tableLabel": "物品範本結果",
+        "emptyTitle": "在伺服器上搜尋物品",
+        "emptyCriteria": "請輸入至少一個條件——entry、%name%、%description% 或 %scriptname%——然後點擊<bold>搜尋</bold>。",
+        "searching": "正在搜尋物品…",
+        "noResults": "找不到物品。請調整篩選條件後重試。",
+        "noConnectionDescription": "請在「連線」畫面中連線至伺服器以搜尋物品。"
+      },
+      "creatures": {
+        "namePlaceholder": "名稱",
+        "drawerDescription": "精簡表格中顯示的生物。",
+        "tableLabel": "生物範本結果",
+        "emptyTitle": "在伺服器上搜尋生物",
+        "emptyCriteria": "請輸入至少一個條件——entry、%name%、%subname% 或 %scriptname%——然後點擊<bold>搜尋</bold>。",
+        "searching": "正在搜尋生物…",
+        "noResults": "找不到生物。請調整篩選條件後重試。",
+        "noConnectionDescription": "請在「連線」畫面中連線至伺服器以搜尋生物。"
+      },
+      "quests": {
+        "titlePlaceholder": "任務標題",
+        "drawerDescription": "精簡表格中顯示的任務。",
+        "tableLabel": "任務範本結果",
+        "emptyTitle": "在伺服器上搜尋任務",
+        "emptyCriteria": "請輸入至少一個條件——entry、%title%、%sortid%——然後點擊<bold>搜尋</bold>。",
+        "searching": "正在搜尋任務…",
+        "noResults": "找不到任務。請調整篩選條件後重試。",
+        "noConnectionDescription": "請在「連線」畫面中連線至伺服器以搜尋任務。"
+      },
+      "gameobjects": {
+        "namePlaceholder": "遊戲物件名稱",
+        "drawerDescription": "精簡表格中顯示的遊戲物件。",
+        "tableLabel": "遊戲物件範本結果",
+        "emptyTitle": "在伺服器上搜尋遊戲物件",
+        "emptyCriteria": "請輸入至少一個條件——entry、%name% 或 %scriptname%——然後點擊<bold>搜尋</bold>。",
+        "searching": "正在搜尋遊戲物件…",
+        "noResults": "找不到遊戲物件。請調整篩選條件後重試。",
+        "noConnectionDescription": "請在「連線」畫面中連線至伺服器以搜尋遊戲物件。"
+      }
+    }
+  },
+  "explorer": {
+    "title": "總管",
+    "subtitle": "快速建立、最近開啟與草稿",
+    "search": {
+      "typeLabel": "類型",
+      "placeholder": "依 ID 或名稱搜尋…",
+      "clear": "清除搜尋",
+      "idOrNameHint": "依 ID 或名稱搜尋 · 按 Enter 搜尋",
+      "allTypes": "全部（可編輯）",
+      "searching": "正在搜尋…",
+      "error": "搜尋失敗",
+      "noResults": "找不到結果",
+      "hint": "輸入 ID 或名稱以搜尋",
+      "noConnection": "請先連線至伺服器以搜尋",
+      "noEditor": "此應用程式沒有 {{type}} 的專用編輯器",
+      "resultsCount": "{{count}} 筆結果",
+      "sectionLabel": "總管"
+    },
+    "types": {
+      "item": "物品",
+      "creature": "生物",
+      "quest": "任務",
+      "gameobject": "物件",
+      "spell": "法術",
+      "loot": "戰利品",
+      "gossip": "對話選單",
+      "smartai": "SmartAI"
+    },
+    "createNew": {
+      "title": "建立新項目",
+      "shortcut": "建立新的{{type}}",
+      "nextFreeId": "建議的下一個可用 ID",
+      "noConnection": "請先連線至伺服器以取得下一個可用 ID 建議",
+      "errorTitle": "無法建立"
+    },
+    "recents": {
+      "title": "最近開啟",
+      "empty": "最近沒有開啟任何項目",
+      "emptyDescription": "您開啟的項目將會顯示於此，方便快速存取。",
+      "remove": "從最近開啟中移除",
+      "clearAll": "全部清除",
+      "clearConfirmTitle": "清除最近開啟記錄？",
+      "clearConfirmDescription": "移除此連線的所有最近開啟記錄。您的草稿不會受到影響。",
+      "clearConfirmAction": "全部清除"
+    },
+    "drafts": {
+      "title": "待處理的草稿",
+      "loading": "正在載入草稿…",
+      "empty": "沒有待處理的草稿",
+      "emptyDescription": "未儲存編輯的草稿將會列於此處。",
+      "restore": "還原",
+      "discard": "捨棄草稿",
+      "newEntry": "新增",
+      "refresh": "重新整理"
+    },
+    "table": {
+      "name": "名稱",
+      "type": "類型",
+      "entry": "編號",
+      "opened": "開啟時間",
+      "saved": "儲存時間",
+      "actions": "操作"
+    },
+    "cards": {
+      "title": "編輯器",
+      "item": {
+        "description": "範本資料列、戰利品、附魔、來源與在地化文字。"
+      },
+      "creature": {
+        "description": "範本、模型、裝備、戰利品、商人與訓練師。"
+      },
+      "quest": {
+        "description": "範本、目標、獎勵、對話與興趣點（POI）。"
+      },
+      "gameobject": {
+        "description": "範本、資料欄位、戰利品與任務關聯。"
+      },
+      "spell": {
+        "description": "依 ID 或名稱搜尋法術（基於 DBC 範圍）。"
+      },
+      "loot": {
+        "description": "在戰利品範本中搜尋戰利品參照項目。"
+      },
+      "gossip": {
+        "description": "選單、選項、NPC 文字與廣播文字。"
+      },
+      "smartai": {
+        "description": "依生物、物件或清單管理事件／動作腳本。"
+      },
+      "waypoints": {
+        "description": "在地圖上編輯生成點與 SmartAI 路徑點路線。"
+      },
+      "conditions": {
+        "description": "適用於任務、戰利品等項目的可重複使用條件群組。"
+      },
+      "history": {
+        "description": "對目前連線執行的每一筆陳述式。"
+      }
+    },
+    "connection": {
+      "title": "連線",
+      "name": "名稱",
+      "host": "主機",
+      "database": "資料庫",
+      "engine": "引擎",
+      "environment": "環境",
+      "development": "開發環境",
+      "status": "狀態"
+    },
+    "shortcuts": {
+      "title": "鍵盤快速鍵",
+      "closeTab": "關閉文件分頁",
+      "searchFocus": "聚焦搜尋列",
+      "toggleSearch": "切換搜尋面板"
+    },
+    "pagination": {
+      "firstPage": "第一頁",
+      "previousPage": "上一頁",
+      "nextPage": "下一頁",
+      "lastPage": "最後一頁",
+      "page": "第 {{page}} 頁",
+      "pageOf": "第 {{page}} / {{total}} 頁"
+    }
+  },
+  "keyboardShortcuts": {
+    "title": "鍵盤快速鍵",
+    "subtitle": "註冊與管理鍵盤快速鍵。",
+    "searchPlaceholder": "搜尋快速鍵…",
+    "searchLabel": "搜尋快速鍵",
+    "noResults": "找不到快速鍵。",
+    "addKeybinding": "新增按鍵綁定",
+    "remove": "移除按鍵綁定",
+    "removeShort": "移除",
+    "reset": "重設為預設值",
+    "resetShort": "重設",
+    "resetAll": "全部重設",
+    "recording": "請按下按鍵…",
+    "recordingHint": "按下所需的按鍵。Esc 取消；Backspace 清除。",
+    "unassigned": "未指派",
+    "defaultValue": "預設：{{value}}",
+    "conflict": "與下列項目衝突：{{names}}",
+    "groups": {
+      "app": "應用程式",
+      "navigation": "導覽",
+      "connection": "連線",
+      "edit": "編輯",
+      "other": "其他"
+    },
+    "commands": {
+      "appReload": "重新載入應用程式",
+      "appQuit": "結束",
+      "appFullscreen": "切換全螢幕",
+      "appThemes": "佈景主題色彩",
+      "navSettings": "設定",
+      "navExplorer": "總管",
+      "navExtensions": "擴充功能",
+      "navHistory": "查詢記錄",
+      "navKeyboardShortcuts": "鍵盤快速鍵",
+      "connectionSwitch": "切換連線",
+      "commandPalette": "命令選擇區",
+      "editUndo": "復原",
+      "editRedo": "取消復原"
+    },
+    "columns": {
+      "command": "命令",
+      "keybinding": "快捷鍵"
+    }
+  },
+  "fieldHelp": {
+    "creature_template": {
+      "entry": {
+        "title": "entry",
+        "description": "識別此生物範本的唯一主鍵。"
+      },
+      "difficulty_entry": {
+        "title": "difficulty_entry",
+        "description": "用於較高地城／團隊副本難度（英雄／25 人）的生物範本 entry。"
+      },
+      "killcredit": {
+        "title": "KillCredit",
+        "description": "當此生物死亡時，也會同時獲得任務擊殺計數的生物範本 entry。"
+      },
+      "name": {
+        "title": "name",
+        "description": "顯示於生物頭頂與提示資訊中的基本顯示名稱。"
+      },
+      "subname": {
+        "title": "subname",
+        "description": "顯示於生物名稱下方角括號中的選填稱號或公會標籤。"
+      },
+      "iconname": {
+        "title": "IconName",
+        "description": "滑鼠懸停於生物上方時顯示的游標圖示（例如 Directions、Gunner、VehichleCursor、Attack）。"
+      },
+      "gossip_menu_id": {
+        "title": "gossip_menu_id",
+        "description": "玩家與此 NPC 對話時顯示的 gossip_menu.MenuID 參照（需設定 Gossip npcflag）。"
+      },
+      "minlevel": {
+        "title": "minlevel",
+        "description": "此生物生成時的最低等級。"
+      },
+      "maxlevel": {
+        "title": "maxlevel",
+        "description": "此生物生成時的最高等級（於 minlevel 與 maxlevel 之間隨機）。"
+      },
+      "exp": {
+        "title": "exp",
+        "description": "用於計算基礎生命值／法力／傷害屬性的資料片資料表（0 = 經典舊世，1 = TBC，2 = WotLK）。"
+      },
+      "faction": {
+        "title": "faction",
+        "description": "控制敵對、友好與 PvP 行為的 FactionTemplate.dbc ID。"
+      },
+      "npcflag": {
+        "title": "npcflag",
+        "description": "定義互動 NPC 角色的位元遮罩（對話、任務提供者、商人、訓練師、銀行職員等）。"
+      },
+      "speed_walk": {
+        "title": "speed_walk",
+        "description": "步行移動速度倍率（1.0 = 正常 2.5 碼／秒）。"
+      },
+      "speed_run": {
+        "title": "speed_run",
+        "description": "奔跑移動速度倍率（1.14286 = 正常 8.0 碼／秒）。"
+      },
+      "speed_swim": {
+        "title": "speed_swim",
+        "description": "游泳移動速度倍率（1.0 = 預設）。"
+      },
+      "speed_flight": {
+        "title": "speed_flight",
+        "description": "飛行移動速度倍率（1.0 = 預設）。"
+      },
+      "detection_range": {
+        "title": "detection_range",
+        "description": "仇恨／偵測半徑（碼，預設 20）。"
+      },
+      "scale": {
+        "title": "scale",
+        "description": "視覺模型縮放倍率（0 使用 creature_model_info 的預設模型縮放）。"
+      },
+      "rank": {
+        "title": "rank",
+        "description": "生物分類（0 = 普通，1 = 精英，2 = 稀有精英，3 = 首領，4 = 稀有）。"
+      },
+      "dmgschool": {
+        "title": "dmgschool",
+        "description": "近戰自動攻擊的傷害類型（0 = 物理，1 = 神聖，2 = 火焰，3 = 自然，4 = 冰霜，5 = 暗影，6 = 秘法）。"
+      },
+      "damagemodifier": {
+        "title": "DamageModifier",
+        "description": "套用於 creature_classlevelstats 基礎傷害的倍率。"
+      },
+      "baseattacktime": {
+        "title": "BaseAttackTime",
+        "description": "兩次近戰攻擊之間的間隔毫秒數（通常為 2000 ms）。"
+      },
+      "rangeattacktime": {
+        "title": "RangeAttackTime",
+        "description": "兩次遠程攻擊之間的間隔毫秒數（通常為 2000 ms）。"
+      },
+      "basevariance": {
+        "title": "BaseVariance",
+        "description": "近戰攻擊的傷害浮動係數（預設 1.0）。"
+      },
+      "rangevariance": {
+        "title": "RangeVariance",
+        "description": "遠程攻擊的傷害浮動係數（預設 1.0）。"
+      },
+      "unit_class": {
+        "title": "unit_class",
+        "description": "搭配 creature_classlevelstats 使用的基礎屬性職業範本（1 = 戰士，2 = 聖騎士，4 = 盜賊，8 = 法師）。"
+      },
+      "unit_flags": {
+        "title": "unit_flags",
+        "description": "UNIT_FLAG 位元遮罩，控制可攻擊性、免疫、不可選取、PvP 旗標等狀態。"
+      },
+      "unit_flags2": {
+        "title": "unit_flags2",
+        "description": "次要 UNIT_FLAG2 位元遮罩（假死、鏡像、強制移動等）。"
+      },
+      "dynamicflags": {
+        "title": "dynamicflags",
+        "description": "動態視覺旗標（可拾取、追蹤單位、已被佔用、死亡外觀等）。"
+      },
+      "family": {
+        "title": "family",
+        "description": "野獸／寵物的 CreatureFamily.dbc ID（狼、獵豹、熊等），決定飲食與寵物技能。"
+      },
+      "trainer_type": {
+        "title": "trainer_type",
+        "description": "舊版訓練師類型（0 = 職業，1 = 坐騎，2 = 專業技能，3 = 寵物）。"
+      },
+      "trainer_race": {
+        "title": "trainer_race",
+        "description": "舊版坐騎訓練師的種族 ID 限制（ChrRaces.dbc）。"
+      },
+      "trainer_class": {
+        "title": "trainer_class",
+        "description": "舊版職業訓練師的職業 ID 限制（ChrClasses.dbc）。"
+      },
+      "type": {
+        "title": "type",
+        "description": "CreatureType.dbc ID（1 = 野獸，2 = 龍類，3 = 惡魔，6 = 不死族，7 = 人型生物等）。"
+      },
+      "type_flags": {
+        "title": "type_flags",
+        "description": "控制類型行為的位元遮罩（可馴服、鬼魂可見、首領怪、草藥／採礦／工程學戰利品等）。"
+      },
+      "lootid": {
+        "title": "lootid",
+        "description": "擊殺此生物時掉落的 creature_loot_template.Entry 參照。"
+      },
+      "pickpocketloot": {
+        "title": "pickpocketloot",
+        "description": "透過盜賊偷竊取得的 pickpocketing_loot_template.Entry 參照。"
+      },
+      "skinloot": {
+        "title": "skinloot",
+        "description": "透過剝皮、草藥學、採礦或工程學取得的 skinning_loot_template.Entry 參照。"
+      },
+      "resistance1": {
+        "title": "resistance1 (Holy)",
+        "description": "生物的神聖魔法抗性。"
+      },
+      "resistance2": {
+        "title": "resistance2 (Fire)",
+        "description": "生物的火焰魔法抗性。"
+      },
+      "resistance3": {
+        "title": "resistance3 (Nature)",
+        "description": "生物的自然魔法抗性。"
+      },
+      "resistance4": {
+        "title": "resistance4 (Frost)",
+        "description": "生物的冰霜魔法抗性。"
+      },
+      "resistance5": {
+        "title": "resistance5 (Shadow)",
+        "description": "生物的暗影魔法抗性。"
+      },
+      "resistance6": {
+        "title": "resistance6 (Arcane)",
+        "description": "生物的秘法魔法抗性。"
+      },
+      "spell": {
+        "title": "spell",
+        "description": "當此生物被控制為寵物、魅惑目標或載具時可用的法術 ID。"
+      },
+      "petspelldataid": {
+        "title": "PetSpellDataId",
+        "description": "列出獵人／術士寵物預設法術的 CreatureSpellData.dbc ID。"
+      },
+      "vehicleid": {
+        "title": "VehicleId",
+        "description": "將此生物轉變為可騎乘／可控制載具的 Vehicle.dbc ID。"
+      },
+      "mingold": {
+        "title": "mingold",
+        "description": "擊殺時掉落的最低金錢（銅幣，0 = 無下限）。"
+      },
+      "maxgold": {
+        "title": "maxgold",
+        "description": "擊殺時掉落的最高金錢（銅幣，0 = 不掉落金錢）。"
+      },
+      "ainame": {
+        "title": "AIName",
+        "description": "此生物使用的核心 AI 處理器（例如 SmartAI、NullAI、AggressorAI、PassiveAI）。"
+      },
+      "movementtype": {
+        "title": "MovementType",
+        "description": "預設移動生成器（0 = 靜止，1 = 隨機移動，2 = 路徑點移動）。"
+      },
+      "inhabit_type": {
+        "title": "InhabitType",
+        "description": "允許移動介質的位元遮罩（1 = 地面，2 = 水中，4 = 空中，8 = 任意）。"
+      },
+      "hoverheight": {
+        "title": "HoverHeight",
+        "description": "生物懸浮時離地面的高度（碼）。"
+      },
+      "healthmodifier": {
+        "title": "HealthModifier",
+        "description": "套用於 creature_classlevelstats 基礎生命值的倍率。"
+      },
+      "manamodifier": {
+        "title": "ManaModifier",
+        "description": "套用於 creature_classlevelstats 基礎法力值的倍率。"
+      },
+      "armormodifier": {
+        "title": "ArmorModifier",
+        "description": "套用於 creature_classlevelstats 基礎護甲值的倍率。"
+      },
+      "experiencemodifier": {
+        "title": "ExperienceModifier",
+        "description": "套用於擊殺基礎經驗值的倍率（0 = 不給予經驗值）。"
+      },
+      "racialleader": {
+        "title": "RacialLeader",
+        "description": "將此生物標記為陣營種族領袖（1 = 是，0 = 否）。"
+      },
+      "movementid": {
+        "title": "movementId",
+        "description": "用於自訂移動動畫的 CreatureMovementInfo.dbc ID。"
+      },
+      "regenhealth": {
+        "title": "RegenHealth",
+        "description": "生物在脫離戰鬥時是否回復生命值（1 = 是，0 = 否）。"
+      },
+      "mechanic_immune_mask": {
+        "title": "mechanic_immune_mask",
+        "description": "此生物免疫的法術機制位元遮罩（魅惑、恐懼、昏迷、定身、沉默等）。"
+      },
+      "creatureimmunitiesid": {
+        "title": "CreatureImmunitiesId",
+        "description": "參照生物免疫資料的選填免疫設定檔 ID。"
+      },
+      "flags_extra": {
+        "title": "flags_extra",
+        "description": "控制特殊行為的伺服器端位元遮罩（觸發器、平民、衛兵、免疫嘲諷、地城首領等）。"
+      },
+      "scriptname": {
+        "title": "ScriptName",
+        "description": "在核心中綁定至此生物的 C++ 腳本名稱（優先於 AIName）。"
+      },
+      "verifiedbuild": {
+        "title": "VerifiedBuild",
+        "description": "擷取／驗證此資料列的用戶端版本編號（0 = 未驗證，-1 = 自訂／預留）。"
+      },
+      "modelid": {
+        "title": "modelid",
+        "description": "用於算繪生物視覺模型的 CreatureDisplayInfo.dbc 顯示 ID。"
+      },
+      "questitem": {
+        "title": "questItem",
+        "description": "舊版架構中顯示於生物提示資訊／戰利品資訊的任務物品 entry。"
+      }
+    },
+    "item_template": {
+      "entry": {
+        "title": "entry",
+        "description": "識別此物品範本的唯一主鍵。"
+      },
+      "class": {
+        "title": "class",
+        "description": "主要物品分類（0 = 消耗品，1 = 容器，2 = 武器，4 = 護甲，12 = 任務等）。"
+      },
+      "subclass": {
+        "title": "subclass",
+        "description": "依 class 而定的子分類（例如劍、斧、布甲、鎧甲、藥水）。"
+      },
+      "soundoverridesubclass": {
+        "title": "SoundOverrideSubclass",
+        "description": "覆寫武器擊中音效的子類別（-1 = 使用預設子類別音效）。"
+      },
+      "name": {
+        "title": "name",
+        "description": "顯示於背包、提示資訊與聊天連結中的物品顯示名稱。"
+      },
+      "displayid": {
+        "title": "displayid",
+        "description": "定義物品圖示與 3D 模型的 ItemDisplayInfo.dbc ID。"
+      },
+      "quality": {
+        "title": "Quality",
+        "description": "物品稀有度顏色（0 = 粗糙，1 = 普通，2 = 優秀，3 = 精良，4 = 史詩，5 = 傳說，6 = 神器，7 = 傳家寶）。"
+      },
+      "flags": {
+        "title": "Flags",
+        "description": "控制物品屬性的位元遮罩（造物、可開啟、英雄、裝備唯一、隊伍拾取等）。"
+      },
+      "flagsextra": {
+        "title": "FlagsExtra",
+        "description": "額外位元遮罩（部落／聯盟限定、停用需求骰點、Battle.net 帳號綁定等）。"
+      },
+      "flagscustom": {
+        "title": "flagsCustom",
+        "description": "伺服器端自訂旗標（例如即時計算持續時間、忽略任務狀態、遵循拾取規則）。"
+      },
+      "buycount": {
+        "title": "BuyCount",
+        "description": "向商人購買時每次點擊購買的堆疊數量。"
+      },
+      "buyprice": {
+        "title": "BuyPrice",
+        "description": "向商人購買的價格（銅幣，100 = 1 銀，10000 = 1 金）。"
+      },
+      "sellprice": {
+        "title": "SellPrice",
+        "description": "出售給商人時獲得的金額（銅幣，0 = 無法出售）。"
+      },
+      "inventorytype": {
+        "title": "InventoryType",
+        "description": "可裝備此物品的欄位（0 = 不可裝備，1 = 頭部，13 = 單手，17 = 雙手等）。"
+      },
+      "allowableclass": {
+        "title": "AllowableClass",
+        "description": "允許使用／裝備此物品的職業位元遮罩（-1 = 所有職業）。"
+      },
+      "allowablerace": {
+        "title": "AllowableRace",
+        "description": "允許使用／裝備此物品的種族位元遮罩（-1 = 所有種族）。"
+      },
+      "itemlevel": {
+        "title": "ItemLevel",
+        "description": "基礎物品等級（iLvl），用於屬性預算與需求計算。"
+      },
+      "requiredlevel": {
+        "title": "RequiredLevel",
+        "description": "裝備或使用此物品所需的最低角色等級。"
+      },
+      "requiredskill": {
+        "title": "RequiredSkill",
+        "description": "使用／裝備此物品所需的 SkillLine.dbc ID（例如工程學、騎術）。"
+      },
+      "requiredskillrank": {
+        "title": "RequiredSkillRank",
+        "description": "RequiredSkill 所需的最低技能等級。"
+      },
+      "requiredspell": {
+        "title": "requiredspell",
+        "description": "玩家必須學會才能使用此物品的法術 ID。"
+      },
+      "requiredhonorrank": {
+        "title": "requiredhonorrank",
+        "description": "使用此物品所需的舊版 PvP 榮譽階級。"
+      },
+      "requiredcityrank": {
+        "title": "RequiredCityRank",
+        "description": "未使用／舊版的城市階級需求。"
+      },
+      "requiredreputationfaction": {
+        "title": "RequiredReputationFaction",
+        "description": "玩家必須達到 RequiredReputationRank 聲望的 Faction.dbc ID。"
+      },
+      "requiredreputationrank": {
+        "title": "RequiredReputationRank",
+        "description": "與 RequiredReputationFaction 所需的最低聲望階級（4 = 友好，5 = 尊敬，6 = 崇敬，7 = 崇拜）。"
+      },
+      "maxcount": {
+        "title": "maxcount",
+        "description": "玩家一次可擁有的最大數量（0 = 無限制，1 = 唯一）。"
+      },
+      "stackable": {
+        "title": "stackable",
+        "description": "單一背包格可堆疊的最大數量。"
+      },
+      "containerslots": {
+        "title": "ContainerSlots",
+        "description": "若此物品為背包／容器，所提供的背包格數。"
+      },
+      "statscount": {
+        "title": "StatsCount",
+        "description": "啟用的 stat_type/stat_value 配對數量（TrinityCore 使用；AzerothCore 自動計算）。"
+      },
+      "stat_type": {
+        "title": "stat_type",
+        "description": "裝備時賦予的屬性加成類型（力量、敏捷、耐力、智力、致命一擊、加速等）。"
+      },
+      "stat_value": {
+        "title": "stat_value",
+        "description": "對應 stat_type 加成的數值。"
+      },
+      "scalingstatdistribution": {
+        "title": "ScalingStatDistribution",
+        "description": "傳家寶／縮放物品使用的 ScalingStatDistribution.dbc ID。"
+      },
+      "scalingstatvalue": {
+        "title": "ScalingStatValue",
+        "description": "選擇要套用 ScalingStatValues.dbc 中哪些欄位的位元遮罩。"
+      },
+      "dmg_min": {
+        "title": "dmg_min",
+        "description": "此傷害組成的單次攻擊最低武器傷害。"
+      },
+      "dmg_max": {
+        "title": "dmg_max",
+        "description": "此傷害組成的單次攻擊最高武器傷害。"
+      },
+      "dmg_type": {
+        "title": "dmg_type",
+        "description": "此武器傷害組成的魔法／物理傷害類型。"
+      },
+      "armor": {
+        "title": "armor",
+        "description": "裝備此物品時賦予的護甲值。"
+      },
+      "holy_res": {
+        "title": "holy_res",
+        "description": "裝備時賦予的神聖魔法抗性加成。"
+      },
+      "fire_res": {
+        "title": "fire_res",
+        "description": "裝備時賦予的火焰魔法抗性加成。"
+      },
+      "nature_res": {
+        "title": "nature_res",
+        "description": "裝備時賦予的自然魔法抗性加成。"
+      },
+      "frost_res": {
+        "title": "frost_res",
+        "description": "裝備時賦予的冰霜魔法抗性加成。"
+      },
+      "shadow_res": {
+        "title": "shadow_res",
+        "description": "裝備時賦予的暗影魔法抗性加成。"
+      },
+      "arcane_res": {
+        "title": "arcane_res",
+        "description": "裝備時賦予的秘法魔法抗性加成。"
+      },
+      "delay": {
+        "title": "delay",
+        "description": "武器攻擊速度（毫秒，例如 2600 = 2.60 秒）。"
+      },
+      "ammo_type": {
+        "title": "ammo_type",
+        "description": "遠程武器消耗的彈藥類型（0 = 無，2 = 箭，3 = 子彈）。"
+      },
+      "rangedmodrange": {
+        "title": "RangedModRange",
+        "description": "遠程武器射程修正（弓／槍／弩通常為 100）。"
+      },
+      "spellid": {
+        "title": "spellid",
+        "description": "此物品施放或觸發的 Spell.dbc ID。"
+      },
+      "spelltrigger": {
+        "title": "spelltrigger",
+        "description": "法術觸發時機（0 = 使用，1 = 裝備時，2 = 擊中時可能，4 = 靈魂石，5 = 無延遲使用，6 = 學習）。"
+      },
+      "spellcharges": {
+        "title": "spellcharges",
+        "description": "消耗前的使用次數（0 = 無限，負數 = 次數用盡時摧毀物品）。"
+      },
+      "spellppmrate": {
+        "title": "spellppmRate",
+        "description": "「擊中時可能」法術的每分鐘觸發率（0 = 使用法術預設觸發機率）。"
+      },
+      "spellcooldown": {
+        "title": "spellcooldown",
+        "description": "此法術的冷卻時間（毫秒，-1 = 使用法術預設冷卻）。"
+      },
+      "spellcategory": {
+        "title": "spellcategory",
+        "description": "共用類別冷卻的 SpellCategory.dbc ID。"
+      },
+      "spellcategorycooldown": {
+        "title": "spellcategorycooldown",
+        "description": "共用類別冷卻時間（毫秒，-1 = 使用預設）。"
+      },
+      "bonding": {
+        "title": "bonding",
+        "description": "靈魂綁定行為（0 = 不綁定，1 = 拾取後綁定，2 = 裝備後綁定，3 = 使用後綁定，4 = 任務物品）。"
+      },
+      "description": {
+        "title": "description",
+        "description": "顯示於物品提示資訊底部的黃色背景描述文字。"
+      },
+      "pagetext": {
+        "title": "PageText",
+        "description": "可閱讀書籍、信件或卷軸的 page_text.ID 參照。"
+      },
+      "languageid": {
+        "title": "LanguageID",
+        "description": "撰寫 PageText 的 Languages.dbc ID（0 = 通用語）。"
+      },
+      "pagematerial": {
+        "title": "PageMaterial",
+        "description": "閱讀物品時定義背景材質的 PageTextMaterial.dbc ID（羊皮紙、石板、大理石等）。"
+      },
+      "startquest": {
+        "title": "startquest",
+        "description": "玩家右鍵點擊此物品時觸發的任務 ID（quest_template.ID）。"
+      },
+      "material": {
+        "title": "Material",
+        "description": "控制物品在背包中移動時播放音效的 Material.dbc ID。"
+      },
+      "sheath": {
+        "title": "sheath",
+        "description": "武器收起於角色身上的位置（1 = 雙手背部，3 = 腰側，4 = 盾牌等）。"
+      },
+      "randomproperty": {
+        "title": "RandomProperty",
+        "description": "隨機屬性附魔的 item_enchantment_template.entry 參照（與 RandomSuffix 互斥）。"
+      },
+      "randomsuffix": {
+        "title": "RandomSuffix",
+        "description": "縮放隨機後綴的 item_enchantment_template.entry 參照（與 RandomProperty 互斥）。"
+      },
+      "block": {
+        "title": "block",
+        "description": "裝備時賦予的盾牌格擋值。"
+      },
+      "itemset": {
+        "title": "itemset",
+        "description": "將此物品連結至套裝與套裝加成的 ItemSet.dbc ID。"
+      },
+      "maxdurability": {
+        "title": "MaxDurability",
+        "description": "物品的最大耐久度（0 = 無法破壞）。"
+      },
+      "area": {
+        "title": "area",
+        "description": "限制此物品可使用區域的 AreaTable.dbc ID（0 = 任何地方）。"
+      },
+      "map": {
+        "title": "Map",
+        "description": "限制此物品可使用地圖／副本的 Map.dbc ID（0 = 任何地圖）。"
+      },
+      "bagfamily": {
+        "title": "BagFamily",
+        "description": "定義哪些專用背包可存放此物品的位元遮罩（草藥、靈魂裂片、採礦、寶石等）。"
+      },
+      "totemcategory": {
+        "title": "TotemCategory",
+        "description": "將此物品標記為專業工具或薩滿圖騰的 TotemCategory.dbc ID。"
+      },
+      "socketcolor": {
+        "title": "socketColor",
+        "description": "寶石插槽顏色（1 = 變換，2 = 紅色，4 = 黃色，8 = 藍色）。"
+      },
+      "socketcontent": {
+        "title": "socketContent",
+        "description": "內部插槽內容欄位（通常為 0）。"
+      },
+      "socketbonus": {
+        "title": "socketBonus",
+        "description": "當所有寶石插槽顏色皆符合時賦予的 SpellItemEnchantment.dbc ID。"
+      },
+      "gemproperties": {
+        "title": "GemProperties",
+        "description": "當此物品本身為可鑲嵌寶石時使用的 GemProperties.dbc ID。"
+      },
+      "requireddisenchantskill": {
+        "title": "RequiredDisenchantSkill",
+        "description": "分解此物品所需的最低附魔技能（-1 = 無法分解）。"
+      },
+      "armordamagemodifier": {
+        "title": "ArmorDamageModifier",
+        "description": "已棄用／未使用的護甲傷害修正欄位。"
+      },
+      "duration": {
+        "title": "duration",
+        "description": "限時物品的存活時間（秒，0 = 永久）。"
+      },
+      "itemlimitcategory": {
+        "title": "ItemLimitCategory",
+        "description": "限制同類別物品最多可裝備／攜帶數量的 ItemLimitCategory.dbc ID。"
+      },
+      "holidayid": {
+        "title": "HolidayId",
+        "description": "將此物品限制於特定季節性世界事件的 Holidays.dbc ID（0 = 常駐可用）。"
+      },
+      "scriptname": {
+        "title": "ScriptName",
+        "description": "在核心中綁定至此物品的 C++ 物品腳本名稱。"
+      },
+      "disenchantid": {
+        "title": "DisenchantID",
+        "description": "定義分解此物品時獲得材料的 disenchant_loot_template.Entry 參照。"
+      },
+      "foodtype": {
+        "title": "FoodType",
+        "description": "獵人寵物飲食類別（1 = 肉類，2 = 魚類，3 = 乳酪，4 = 麵包，5 = 蘑菇，6 = 水果）。"
+      },
+      "minmoneyloot": {
+        "title": "minMoneyLoot",
+        "description": "開啟此保險箱／容器物品時包含的最低銅幣。"
+      },
+      "maxmoneyloot": {
+        "title": "maxMoneyLoot",
+        "description": "開啟此保險箱／容器物品時包含的最高銅幣。"
+      },
+      "verifiedbuild": {
+        "title": "VerifiedBuild",
+        "description": "擷取／驗證此物品資料列的用戶端版本編號。"
+      },
+      "flags3": {
+        "title": "Flags3",
+        "description": "MoP 5.4.8 tertiary item bitmask (upgradable items, FFA loot, heirloom display, dual wield, etc.)."
+      },
+      "statscalingfactor": {
+        "title": "StatScalingFactor",
+        "description": "Float multiplier scaling item stat budget in Cataclysm/MoP."
+      },
+      "currencysubstitutionid": {
+        "title": "CurrencySubstitutionId",
+        "description": "Currency ID granted instead of this item when looted or rewarded (MoP 5.4.8)."
+      },
+      "currencysubstitutioncount": {
+        "title": "CurrencySubstitutionCount",
+        "description": "Amount of the substitution currency granted instead of this item."
+      },
+      "stat_unk1": {
+        "title": "stat_unk1_N (StatPercentEditor)",
+        "description": "Stat allocation weight used in MoP 5.4.8 to scale this stat dynamically by Item Level."
+      },
+      "stat_unk2": {
+        "title": "stat_unk2_N (SocketCostMultiplier)",
+        "description": "Socket budget penalty multiplier for this stat in MoP 5.4.8."
+      },
+      "unk430_1": {
+        "title": "unk430_1",
+        "description": "Float scaling/variance coefficient introduced in Cataclysm 4.3+ / MoP 5.4.8."
+      },
+      "unk430_2": {
+        "title": "unk430_2",
+        "description": "Secondary float scaling coefficient introduced in Cataclysm 4.3+ / MoP 5.4.8."
+      },
+      "lockid": {
+        "title": "lockid",
+        "description": "Lock.dbc entry required to open this item (used by lockboxes and locked containers)."
+      }
+    },
+    "quest_template": {
+      "id": {
+        "title": "ID",
+        "description": "識別此任務範本的唯一主鍵。"
+      },
+      "questtype": {
+        "title": "QuestType",
+        "description": "任務可用／完成方式（0 = 自動完成，1 = 停用，2 = 正常）。"
+      },
+      "questlevel": {
+        "title": "QuestLevel",
+        "description": "任務的預期等級，用於計算經驗值與難度顏色（-1 = 隨玩家等級縮放）。"
+      },
+      "minlevel": {
+        "title": "MinLevel",
+        "description": "接取此任務所需的最低角色等級。"
+      },
+      "questsortid": {
+        "title": "QuestSortID",
+        "description": "任務日誌分類：正值 = AreaTable.dbc 區域 ID，負值 = -QuestSort.dbc ID。"
+      },
+      "zoneorsort": {
+        "title": "ZoneOrSort",
+        "description": "任務日誌分類：正值 = AreaTable.dbc 區域 ID，負值 = -QuestSort.dbc ID。"
+      },
+      "questinfoid": {
+        "title": "QuestInfoID",
+        "description": "任務日誌中顯示的 QuestInfo.dbc 標籤（組隊、地城、團隊、英雄、PvP 等）。"
+      },
+      "suggestedgroupnum": {
+        "title": "SuggestedGroupNum",
+        "description": "任務日誌中顯示的建議玩家人數。"
+      },
+      "requiredfactionid": {
+        "title": "RequiredFactionId",
+        "description": "接取此任務所需的 Faction.dbc ID。"
+      },
+      "requiredfactionvalue": {
+        "title": "RequiredFactionValue",
+        "description": "RequiredFactionId 所需的最低聲望點數。"
+      },
+      "rewardnextquest": {
+        "title": "RewardNextQuest",
+        "description": "完成此任務時，於任務回報視窗自動提供的下一個任務 ID。"
+      },
+      "rewardxpdifficulty": {
+        "title": "RewardXPDifficulty",
+        "description": "決定 QuestLevel 基礎經驗值獎勵的 QuestXP.dbc 索引（0–8）。"
+      },
+      "rewardmoney": {
+        "title": "RewardMoney",
+        "description": "完成時獎勵的金錢（銅幣，負數 = 需要支付金錢才能完成）。"
+      },
+      "rewardmoneydifficulty": {
+        "title": "RewardMoneyDifficulty",
+        "description": "用於在滿級時縮放額外金錢獎勵的難度索引。"
+      },
+      "rewardspell": {
+        "title": "RewardSpell",
+        "description": "回報任務時對玩家施放或教導玩家學習的法術 ID。"
+      },
+      "rewardhonor": {
+        "title": "RewardHonor",
+        "description": "完成任務時給予的固定榮譽點數。"
+      },
+      "rewardkillhonor": {
+        "title": "RewardKillHonor",
+        "description": "完成任務時給予的等級基礎榮譽擊殺倍率。"
+      },
+      "startitem": {
+        "title": "StartItem",
+        "description": "接取任務時自動放入玩家背包的物品 entry。"
+      },
+      "flags": {
+        "title": "Flags",
+        "description": "QUEST_FLAGS 位元遮罩（保持存活、可分享、每日、每週、自動接取等）。"
+      },
+      "specialflags": {
+        "title": "SpecialFlags",
+        "description": "伺服器端任務特殊旗標（可重複、外部事件、自動接取、探索等）。"
+      },
+      "allowableraces": {
+        "title": "AllowableRaces",
+        "description": "允許接取此任務的種族位元遮罩（0 = 所有種族）。"
+      },
+      "timeallowed": {
+        "title": "TimeAllowed",
+        "description": "完成任務的時間限制（秒，0 = 無時間限制）。"
+      },
+      "requiredplayerkills": {
+        "title": "RequiredPlayerKills",
+        "description": "完成此 PvP 任務所需擊殺的敵對玩家數量。"
+      },
+      "prevquestid": {
+        "title": "PrevQuestId",
+        "description": "此任務開放前必須完成（若為負數則為進行中）的前置任務 ID。"
+      },
+      "nextquestid": {
+        "title": "NextQuestId",
+        "description": "任務串中的下一個任務 ID。"
+      },
+      "exclusivegroup": {
+        "title": "ExclusiveGroup",
+        "description": "將互斥任務分組（正數 = 只能完成其中一個；負數 = 必須全部完成）。"
+      },
+      "logtitle": {
+        "title": "LogTitle",
+        "description": "顯示於任務日誌與 NPC 對話中的任務標題。"
+      },
+      "logdescription": {
+        "title": "LogDescription",
+        "description": "顯示於任務追蹤器與任務日誌頂部的簡短目標摘要。"
+      },
+      "questdescription": {
+        "title": "QuestDescription",
+        "description": "接取任務時與任務日誌中顯示的完整故事／背景描述。"
+      },
+      "areadescription": {
+        "title": "AreaDescription",
+        "description": "完成探索／區域觸發目標時顯示的文字。"
+      },
+      "questcompletionlog": {
+        "title": "QuestCompletionLog",
+        "description": "當所有目標完成後顯示於任務日誌中的訊息（例如「向……回報」）。"
+      },
+      "objectivetext": {
+        "title": "ObjectiveText",
+        "description": "於任務追蹤器中覆寫對應 RequiredNpcOrGo 目標的自訂顯示文字。"
+      },
+      "requirednpcorgo": {
+        "title": "RequiredNpcOrGo",
+        "description": "要擊殺或互動的目標：正值 = creature_template.entry，負值 = -gameobject_template.entry。"
+      },
+      "requirednpcorgocount": {
+        "title": "RequiredNpcOrGoCount",
+        "description": "對應 RequiredNpcOrGo 所需的擊殺或互動次數。"
+      },
+      "requireditemid": {
+        "title": "RequiredItemId",
+        "description": "玩家必須收集並交付以完成任務的物品 entry。"
+      },
+      "requireditemcount": {
+        "title": "RequiredItemCount",
+        "description": "對應 RequiredItemId 所需的數量。"
+      },
+      "itemdrop": {
+        "title": "ItemDrop",
+        "description": "執行此任務期間會掉落的任務專用物品 entry（未直接列為目標）。"
+      },
+      "itemdropquantity": {
+        "title": "ItemDropQuantity",
+        "description": "玩家可掉落的 ItemDrop 最大數量。"
+      },
+      "rewarditem": {
+        "title": "RewardItem",
+        "description": "完成任務時保證給予玩家的物品 entry。"
+      },
+      "rewardamount": {
+        "title": "RewardAmount",
+        "description": "對應保證獎勵物品 RewardItem 的數量。"
+      },
+      "rewardchoiceitemid": {
+        "title": "RewardChoiceItemID",
+        "description": "完成時可供玩家從中選擇一項的選填獎勵物品 entry。"
+      },
+      "rewardchoiceitemquantity": {
+        "title": "RewardChoiceItemQuantity",
+        "description": "對應 RewardChoiceItemID 的數量。"
+      },
+      "rewardfactionid": {
+        "title": "RewardFactionID",
+        "description": "完成此任務時增減聲望的 Faction.dbc ID。"
+      },
+      "rewardfactionvalue": {
+        "title": "RewardFactionValue",
+        "description": "QuestFactionReward.dbc 的聲望數值索引（或依核心而定為直接數值）。"
+      },
+      "rewardfactionoverride": {
+        "title": "RewardFactionOverride",
+        "description": "以百分之一為單位的明確聲望覆寫（例如 25000 = +250 聲望），非零時取代 RewardFactionValue。"
+      },
+      "rewardtitle": {
+        "title": "RewardTitle",
+        "description": "完成任務時授予玩家的 CharTitles.dbc ID。"
+      },
+      "rewardtalents": {
+        "title": "RewardTalents",
+        "description": "完成任務時給予的額外天賦點數（例如死亡騎士起始任務）。"
+      },
+      "rewardarenapoints": {
+        "title": "RewardArenaPoints",
+        "description": "完成任務時給予的競技場點數。"
+      }
+    },
+    "gameobject_template": {
+      "entry": {
+        "title": "entry",
+        "description": "識別此遊戲物件範本的唯一主鍵。"
+      },
+      "type": {
+        "title": "type",
+        "description": "決定行為與 Data0–Data23 意義的遊戲物件類型（0 = 門，2 = 任務提供者，3 = 寶箱，10 = Goober 等）。"
+      },
+      "displayid": {
+        "title": "displayId",
+        "description": "定義 3D 模型、碰撞與動畫的 GameObjectDisplayInfo.dbc ID。"
+      },
+      "name": {
+        "title": "name",
+        "description": "顯示於提示資訊與互動文字中的遊戲物件顯示名稱。"
+      },
+      "iconname": {
+        "title": "IconName",
+        "description": "滑鼠懸停於物件上方時顯示的游標圖示（例如 Interact、LootAll、Speak、Taxi、Repair）。"
+      },
+      "castbarcaption": {
+        "title": "castBarCaption",
+        "description": "與此物件互動或開啟時顯示在玩家施法條上的文字。"
+      },
+      "unk1": {
+        "title": "unk1",
+        "description": "傳送至用戶端的未知／未使用字串欄位。"
+      },
+      "size": {
+        "title": "size",
+        "description": "遊戲物件模型的視覺縮放倍率（1.0 = 正常大小）。"
+      },
+      "data": {
+        "title": "Data",
+        "description": "依所選遊戲物件類型而異的專屬參數（例如 Lock ID、Loot ID、Spell ID、Quest ID）。"
+      },
+      "ainame": {
+        "title": "AIName",
+        "description": "此遊戲物件使用的核心 AI 處理器（例如 SmartGameObjectAI）。"
+      },
+      "scriptname": {
+        "title": "ScriptName",
+        "description": "在核心中綁定至此遊戲物件的 C++ 腳本名稱。"
+      },
+      "faction": {
+        "title": "faction",
+        "description": "內嵌附加資料引擎使用的 FactionTemplate.dbc ID（控制哪些陣營可互動或會被陷阱攻擊）。"
+      },
+      "flags": {
+        "title": "flags",
+        "description": "GO_FLAG 位元遮罩（使用中、已鎖定、不可選取、不消失、已觸發等）。"
+      },
+      "questitem": {
+        "title": "QuestItem",
+        "description": "連結至此遊戲物件以供任務提示顯示的任務物品 entry。"
+      },
+      "unkint32": {
+        "title": "unkInt32",
+        "description": "未知／引擎特定的 32 位元整數欄位。"
+      }
+    }
+  },
+  "enums": {
+    "damageSchool": {
+      "0": "物理",
+      "1": "神聖",
+      "2": "火焰",
+      "3": "自然",
+      "4": "冰霜",
+      "5": "暗影",
+      "6": "秘法"
+    },
+    "creatureRank": {
+      "0": "普通",
+      "1": "精英",
+      "2": "稀有精英",
+      "3": "首領",
+      "4": "稀有"
+    },
+    "creatureUnitClass": {
+      "1": "戰士",
+      "2": "聖騎士",
+      "4": "盜賊",
+      "8": "法師"
+    },
+    "creatureMovementType": {
+      "0": "靜止",
+      "1": "隨機",
+      "2": "路徑點"
+    },
+    "creatureType": {
+      "0": "無",
+      "1": "野獸",
+      "2": "龍類",
+      "3": "惡魔",
+      "4": "元素生物",
+      "5": "巨人",
+      "6": "不死族",
+      "7": "人型生物",
+      "8": "小動物",
+      "9": "機械",
+      "10": "未指定",
+      "11": "圖騰",
+      "12": "非戰鬥寵物",
+      "13": "氣體雲"
+    },
+    "itemQuality": {
+      "0": "粗糙",
+      "1": "普通",
+      "2": "優秀",
+      "3": "精良",
+      "4": "史詩",
+      "5": "傳說",
+      "6": "神器",
+      "7": "傳家寶"
+    },
+    "itemBonding": {
+      "0": "不綁定",
+      "1": "拾取後綁定",
+      "2": "裝備後綁定",
+      "3": "使用後綁定",
+      "4": "任務物品",
+      "5": "任務物品 1"
+    },
+    "itemSocketColor": {
+      "0": "無",
+      "1": "變換",
+      "2": "紅色",
+      "4": "黃色",
+      "8": "藍色"
+    },
+    "itemFoodType": {
+      "0": "無",
+      "1": "肉類",
+      "2": "魚類",
+      "3": "乳酪",
+      "4": "麵包",
+      "5": "蘑菇",
+      "6": "水果",
+      "7": "生肉",
+      "8": "生魚"
+    },
+    "itemAmmoType": {
+      "0": "無",
+      "2": "箭",
+      "3": "子彈"
+    },
+    "itemSpellTrigger": {
+      "0": "使用",
+      "1": "裝備時",
+      "2": "擊中時可能",
+      "4": "靈魂石",
+      "5": "無延遲使用",
+      "6": "學習法術 ID"
+    },
+    "questType": {
+      "0": "自動完成",
+      "1": "停用",
+      "2": "正常"
+    },
+    "classes": {
+      "WARRIOR": "戰士",
+      "PALADIN": "聖騎士",
+      "HUNTER": "獵人",
+      "ROGUE": "盜賊",
+      "PRIEST": "牧師",
+      "DEATH_KNIGHT": "死亡騎士",
+      "SHAMAN": "薩滿",
+      "MAGE": "法師",
+      "WARLOCK": "術士",
+      "DRUID": "德魯伊",
+      "MONK": "武僧"
+    },
+    "races": {
+      "HUMAN": "人類",
+      "ORC": "獸人",
+      "DWARF": "矮人",
+      "NIGHT_ELF": "夜精靈",
+      "UNDEAD": "不死族",
+      "TAUREN": "牛頭人",
+      "GNOME": "地精",
+      "TROLL": "食人妖",
+      "GOBLIN": "哥布林",
+      "BLOOD_ELF": "血精靈",
+      "DRAENEI": "德萊尼",
+      "WORGEN": "狼人",
+      "PANDAREN_NEUTRAL": "熊貓人",
+      "PANDAREN_ALLIANCE": "熊貓人（聯盟）",
+      "PANDAREN_HORDE": "熊貓人（部落）"
+    },
+    "allowableClass": {
+      "WARRIOR": "戰士",
+      "PALADIN": "聖騎士",
+      "HUNTER": "獵人",
+      "ROGUE": "盜賊",
+      "PRIEST": "牧師",
+      "DEATH_KNIGHT": "死亡騎士",
+      "SHAMAN": "薩滿",
+      "MAGE": "法師",
+      "WARLOCK": "術士",
+      "DRUID": "德魯伊"
+    },
+    "allowableRace": {
+      "HUMAN": "人類",
+      "ORC": "獸人",
+      "DWARF": "矮人",
+      "NIGHT_ELF": "夜精靈",
+      "UNDEAD": "不死族",
+      "TAUREN": "牛頭人",
+      "GNOME": "地精",
+      "TROLL": "食人妖",
+      "BLOOD_ELF": "血精靈",
+      "DRAENEI": "德萊尼"
+    },
+    "presets": {
+      "allClasses": "所有職業",
+      "alliance": "聯盟",
+      "horde": "部落",
+      "allRaces": "所有種族"
+    },
+    "itemClass": {
+      "0": "消耗品",
+      "1": "容器",
+      "2": "武器",
+      "3": "寶石",
+      "4": "護甲",
+      "5": "施法材料",
+      "6": "彈藥",
+      "7": "商品",
+      "8": "通用（已過時）",
+      "9": "配方",
+      "10": "金錢（已過時）",
+      "11": "箭袋",
+      "12": "任務",
+      "13": "鑰匙",
+      "14": "永久（已過時）",
+      "15": "雜項",
+      "16": "雕紋"
+    },
+    "itemInventoryType": {
+      "0": "不可裝備",
+      "1": "頭部",
+      "2": "頸部",
+      "3": "肩部",
+      "4": "襯衣",
+      "5": "胸部",
+      "6": "腰部",
+      "7": "腿部",
+      "8": "腳",
+      "9": "手腕",
+      "10": "手",
+      "11": "手指",
+      "12": "飾品",
+      "13": "單手",
+      "14": "盾牌",
+      "15": "遠程",
+      "16": "背部",
+      "17": "雙手",
+      "18": "背包",
+      "19": "外袍",
+      "20": "長袍",
+      "21": "主手",
+      "22": "副手",
+      "23": "副手物品（典籍）",
+      "24": "彈藥",
+      "25": "投擲武器",
+      "26": "遠程右手",
+      "27": "箭袋",
+      "28": "聖物"
+    },
+    "itemMaterial": {
+      "0": "未定義",
+      "1": "金屬",
+      "2": "木頭",
+      "3": "液體",
+      "4": "珠寶",
+      "5": "鎖鏈",
+      "6": "鎧甲",
+      "7": "布料",
+      "8": "皮革",
+      "-1": "消耗品"
+    },
+    "itemSheath": {
+      "0": "無",
+      "1": "雙手武器",
+      "2": "法杖",
+      "3": "單手武器",
+      "4": "盾牌",
+      "5": "附魔棒",
+      "6": "副手"
+    },
+    "questInfo": {
+      "0": "普通",
+      "1": "組隊",
+      "21": "生活",
+      "41": "PvP",
+      "62": "團隊",
+      "81": "地城",
+      "82": "世界事件",
+      "83": "傳說",
+      "84": "護送",
+      "85": "英雄",
+      "88": "團隊（10 人）",
+      "89": "團隊（25 人）"
+    },
+    "itemSubclass": {
+      "0": {
+        "0": "消耗品",
+        "1": "藥水",
+        "2": "藥劑",
+        "3": "精鍊",
+        "4": "卷軸",
+        "5": "食物與飲料",
+        "6": "物品強化",
+        "7": "繃帶",
+        "8": "其他"
+      },
+      "1": {
+        "0": "背包",
+        "1": "靈魂袋",
+        "2": "草藥包",
+        "3": "附魔包",
+        "4": "工程學材料包",
+        "5": "寶石包",
+        "6": "採礦包",
+        "7": "製皮包",
+        "8": "銘文學材料包"
+      },
+      "2": {
+        "0": "單手斧",
+        "1": "雙手斧",
+        "2": "弓",
+        "3": "槍械",
+        "4": "單手錘",
+        "5": "雙手錘",
+        "6": "長柄武器",
+        "7": "單手劍",
+        "8": "雙手劍",
+        "9": "已過時",
+        "10": "法杖",
+        "11": "奇特武器",
+        "12": "奇特武器",
+        "13": "拳套",
+        "14": "雜項",
+        "15": "匕首",
+        "16": "投擲武器",
+        "17": "矛",
+        "18": "弩",
+        "19": "魔杖",
+        "20": "釣魚竿"
+      },
+      "3": {
+        "0": "紅色",
+        "1": "藍色",
+        "2": "黃色",
+        "3": "紫色",
+        "4": "綠色",
+        "5": "橘色",
+        "6": "變換",
+        "7": "簡易",
+        "8": "稜彩"
+      },
+      "4": {
+        "0": "雜項",
+        "1": "布甲",
+        "2": "皮甲",
+        "3": "鎖甲",
+        "4": "鎧甲",
+        "5": "小圓盾（已過時）",
+        "6": "盾牌",
+        "7": "聖契",
+        "8": "塑像",
+        "9": "圖騰",
+        "10": "魔印"
+      },
+      "5": {
+        "0": "施法材料"
+      },
+      "6": {
+        "0": "魔杖（已過時）",
+        "1": "弩箭（已過時）",
+        "2": "箭",
+        "3": "子彈",
+        "4": "投擲武器（已過時）"
+      },
+      "7": {
+        "0": "商品",
+        "1": "零件",
+        "2": "爆炸物",
+        "3": "裝置",
+        "4": "珠寶設計",
+        "5": "布料",
+        "6": "皮革",
+        "7": "金屬與礦石",
+        "8": "肉類",
+        "9": "草藥",
+        "10": "元素",
+        "11": "其他",
+        "12": "附魔",
+        "13": "材料",
+        "14": "護甲附魔",
+        "15": "武器附魔"
+      },
+      "8": {
+        "0": "通用（已過時）"
+      },
+      "9": {
+        "0": "書籍",
+        "1": "製皮",
+        "2": "裁縫",
+        "3": "工程學",
+        "4": "鍛造",
+        "5": "烹飪",
+        "6": "鍊金術",
+        "7": "急救",
+        "8": "附魔",
+        "9": "釣魚",
+        "10": "珠寶設計",
+        "11": "銘文學"
+      },
+      "10": {
+        "0": "金錢（已過時）"
+      },
+      "11": {
+        "0": "箭袋（已過時）",
+        "1": "箭袋（已過時）",
+        "2": "箭袋",
+        "3": "彈藥袋"
+      },
+      "12": {
+        "0": "任務"
+      },
+      "13": {
+        "0": "鑰匙",
+        "1": "開鎖工具"
+      },
+      "14": {
+        "0": "永久"
+      },
+      "15": {
+        "0": "垃圾",
+        "1": "施法材料",
+        "2": "寵物",
+        "3": "節慶",
+        "4": "其他",
+        "5": "坐騎"
+      },
+      "16": {
+        "1": "戰士",
+        "2": "聖騎士",
+        "3": "獵人",
+        "4": "盜賊",
+        "5": "牧師",
+        "6": "死亡騎士",
+        "7": "薩滿",
+        "8": "法師",
+        "9": "術士",
+        "11": "德魯伊"
+      }
+    },
+    "itemStatType": {
+      "0": "法力",
+      "1": "生命力",
+      "3": "敏捷",
+      "4": "力量",
+      "5": "智力",
+      "6": "精神",
+      "7": "耐力",
+      "12": "防禦等級",
+      "13": "閃躲等級",
+      "14": "招架等級",
+      "15": "格擋等級",
+      "16": "近戰命中等級",
+      "17": "遠程命中等級",
+      "18": "法術命中等級",
+      "19": "近戰致命一擊等級",
+      "20": "遠程致命一擊等級",
+      "21": "法術致命一擊等級",
+      "22": "近戰命中迴避",
+      "23": "遠程命中迴避",
+      "24": "法術命中迴避",
+      "25": "近戰致命一擊迴避",
+      "26": "遠程致命一擊迴避",
+      "27": "法術致命一擊迴避",
+      "28": "近戰加速等級",
+      "29": "遠程加速等級",
+      "30": "法術加速等級",
+      "31": "命中等級",
+      "32": "致命一擊等級",
+      "33": "命中迴避等級",
+      "34": "致命一擊迴避等級",
+      "35": "韌性等級",
+      "36": "加速等級",
+      "37": "熟練等級",
+      "38": "攻擊強度",
+      "39": "遠程攻擊強度",
+      "40": "野性攻擊強度",
+      "41": "法術治療效果",
+      "42": "法術傷害效果",
+      "43": "法力恢復",
+      "44": "護甲穿透等級",
+      "45": "法術能量",
+      "46": "生命力恢復",
+      "47": "法術穿透力",
+      "48": "格擋值"
+    },
+    "itemLanguage": {
+      "0": "通用",
+      "1": "獸人語",
+      "2": "達納蘇斯語",
+      "3": "牛頭人語",
+      "6": "矮人語",
+      "7": "通用語",
+      "8": "惡魔語",
+      "9": "泰坦語",
+      "10": "薩拉斯語",
+      "11": "龍語",
+      "12": "卡利馬語",
+      "13": "地精語",
+      "14": "食人妖語",
+      "33": "亡靈語",
+      "35": "德萊尼語",
+      "36": "殭屍語",
+      "37": "地精二進位語",
+      "38": "哥布林二進位語",
+      "39": "狼人語",
+      "40": "哥布林語",
+      "42": "熊貓人語（中立）",
+      "43": "熊貓人語（聯盟）",
+      "44": "熊貓人語（部落）",
+      "168": "利基頓語"
+    },
+    "itemPageMaterial": {
+      "0": "無",
+      "1": "羊皮紙",
+      "2": "石頭",
+      "3": "大理石",
+      "4": "銀質",
+      "5": "青銅",
+      "6": "情人節",
+      "7": "伊利丹"
+    },
+    "itemLimitCategory": {
+      "0": "無",
+      "3": "治療石",
+      "10": "法力寶石"
+    },
+    "smartEventFlags": {
+      "NOT_REPEATABLE": "不可重複",
+      "DIFFICULTY_0": "難度 0",
+      "DIFFICULTY_1": "難度 1",
+      "DIFFICULTY_2": "難度 2",
+      "DIFFICULTY_3": "難度 3",
+      "DEBUG_ONLY": "僅限偵錯",
+      "DONT_RESET": "不重設",
+      "WHILE_CHARMED": "魅惑時可觸發"
+    }
+  },
+  "flagDescriptions": {
+    "allowableClass": {
+      "WARRIOR": "戰士可用。",
+      "PALADIN": "聖騎士可用。",
+      "HUNTER": "獵人可用。",
+      "ROGUE": "盜賊可用。",
+      "PRIEST": "牧師可用。",
+      "DEATH_KNIGHT": "死亡騎士可用。",
+      "SHAMAN": "薩滿可用。",
+      "MAGE": "法師可用。",
+      "WARLOCK": "術士可用。",
+      "MONK": "武僧可用。",
+      "DRUID": "德魯伊可用。"
+    },
+    "allowableRace": {
+      "HUMAN": "人類可用。",
+      "ORC": "獸人可用。",
+      "DWARF": "矮人可用。",
+      "NIGHT_ELF": "夜精靈可用。",
+      "UNDEAD": "不死族可用。",
+      "TAUREN": "牛頭人可用。",
+      "GNOME": "地精可用。",
+      "TROLL": "食人妖可用。",
+      "GOBLIN": "哥布林可用。",
+      "BLOOD_ELF": "血精靈可用。",
+      "DRAENEI": "德萊尼可用。",
+      "WORGEN": "狼人可用。",
+      "PANDAREN_NEUTRAL": "中立熊貓人可用。",
+      "PANDAREN_ALLIANCE": "聯盟熊貓人可用。",
+      "PANDAREN_HORDE": "部落熊貓人可用。"
+    },
+    "creatureNpcFlags": {
+      "GOSSIP": "互動時開啟對話選單。",
+      "QUESTGIVER": "可提供與完成任務。",
+      "TRAINER": "一般訓練師服務。",
+      "TRAINER_CLASS": "教授職業法術。",
+      "TRAINER_PROFESSION": "教授專業技能配方與等級。",
+      "VENDOR": "販售 npc_vendor 中的物品。",
+      "VENDOR_AMMO": "販售彈藥。",
+      "VENDOR_FOOD": "販售食物與飲料。",
+      "VENDOR_POISON": "販售盜賊毒藥。",
+      "VENDOR_REAGENT": "販售施法材料。",
+      "REPAIR": "可修理玩家裝備。",
+      "FLIGHTMASTER": "提供飛行路線服務。",
+      "SPIRITHEALER": "在墓地復活死亡的玩家。",
+      "SPIRITGUIDE": "戰場定期復活引導者。",
+      "INNKEEPER": "設定玩家爐石的綁定地點。",
+      "BANKER": "開啟個人銀行倉庫。",
+      "PETITIONER": "建立公會或競技場隊伍登記表。",
+      "TABARDDESIGNER": "自訂公會外袍。",
+      "BATTLEMASTER": "讓玩家排隊進入戰場。",
+      "AUCTIONEER": "開啟拍賣場。",
+      "STABLEMASTER": "管理獵人獸欄中的寵物。",
+      "GUILD_BANKER": "開啟公會銀行。",
+      "SPELLCLICK": "點擊時觸發 npc_spellclick_spells。",
+      "PLAYER_VEHICLE": "允許玩家作為載具乘座。",
+      "MAILBOX": "作為可攜式郵箱。",
+      "REFORGER": "重鑄物品次要屬性。",
+      "TRANSMOGRIFIER": "塑形物品外觀。",
+      "VAULTKEEPER": "開啟虛空倉庫。",
+      "WILD_BATTLE_PET": "可互動的野生戰寵。",
+      "BLACK_MARKET": "開啟黑市拍賣場。"
+    },
+    "creatureUnitFlags": {
+      "SERVER_CONTROLLED": "完全由伺服器邏輯控制。",
+      "NON_ATTACKABLE": "無法被任何人攻擊。",
+      "DISABLE_MOVE": "阻止生物移動。",
+      "PLAYER_CONTROLLED": "允許類似玩家的控制／PvP 行為。",
+      "RENAME": "允許寵物／單位重新命名。",
+      "PREPARATION": "競技場／戰場準備狀態（不消耗法力／能量）。",
+      "UNK_6": "未知／內部單位旗標 6。",
+      "NOT_ATTACKABLE_1": "無法被攻擊（變體 1）。",
+      "IMMUNE_TO_PC": "免疫來自玩家的攻擊與法術。",
+      "IMMUNE_TO_NPC": "免疫來自 NPC 的攻擊與法術。",
+      "LOOTING": "播放拾取動畫。",
+      "PET_IN_COMBAT": "標記寵物目前處於戰鬥中。",
+      "PVP": "標記為 PvP 戰鬥狀態。",
+      "SILENCED": "無法施放法術。",
+      "CANNOT_SWIM": "無法進入水中或游泳。",
+      "CAN_SWIM": "在水中顯示游泳動畫。",
+      "NON_ATTACKABLE_2": "無法被攻擊（變體 2）。",
+      "PACIFIED": "無法進行近戰或攻擊行為。",
+      "STUNNED": "昏迷且無法行動。",
+      "IN_COMBAT": "開始或顯示為戰鬥姿態。",
+      "TAXI_FLIGHT": "搭乘飛行路線期間停用施法。",
+      "DISARMED": "主手武器被繳械。",
+      "CONFUSED": "處於困惑狀態並隨機移動。",
+      "FLEEING": "因恐懼而逃跑。",
+      "POSSESSED": "處於直接心智控制／載具控制下。",
+      "NOT_SELECTABLE": "無法被玩家選取或點擊。",
+      "SKINNABLE": "死亡後可被剝皮。",
+      "MOUNT": "顯示為騎乘狀態。",
+      "UNK_28": "未知／內部單位旗標 28。",
+      "PREVENT_EMOTES": "防止表情動作與假死視覺效果。",
+      "SHEATHE": "保持武器收起狀態。",
+      "IMMUNE": "免疫所有傷害／效果。",
+      "SWIMMING": "在水中顯示游泳動畫。",
+      "PVP_ATTACKABLE": "對可攻擊狀態套用 PvP 規則。",
+      "DISABLE_POWERS": "停用能量／法力恢復與使用（例如假死）。"
+    },
+    "creatureUnitFlags2": {
+      "FEIGN_DEATH": "顯示為死亡（假死）。",
+      "HIDE_BODY": "隱藏單位視覺模型。",
+      "IGNORE_REPUTATION": "忽略陣營聲望檢查。",
+      "COMPREHEND_LANG": "能理解所有口說語言。",
+      "MIRROR_IMAGE": "複製召喚者的視覺外觀。",
+      "DO_NOT_FADE_IN": "立即生成且不播放淡入動畫。",
+      "FORCE_MOVEMENT": "強制持續向前移動。",
+      "DISARM_OFFHAND": "副手武器被繳械。",
+      "DISABLE_PRED_STATS": "停用用戶端屬性預測。",
+      "DISARM_RANGED": "遠程武器被繳械。",
+      "REGENERATE_POWER": "正常恢復法力／能量／資源。",
+      "RESTRICT_PARTY_INTERACTION": "僅隊伍成員可互動。",
+      "PREVENT_SPELL_CLICK": "阻擋 spellclick 互動。",
+      "ALLOW_ENEMY_INTERACT": "敵對玩家仍可互動。",
+      "CANNOT_TURN": "鎖定生物朝向。",
+      "UNK2": "未知／內部 unit_flags2 位元。",
+      "PLAY_DEATH_ANIM": "生成時播放死亡動畫。",
+      "ALLOW_CHEAT_SPELLS": "允許施放作弊／GM 法術。"
+    },
+    "creatureDynamicFlags": {
+      "LOOTABLE": "在屍體上顯示可拾取閃光。",
+      "TRACK_UNIT": "在小地圖追蹤上可見。",
+      "TAPPED": "顯示為灰色／已被其他玩家佔用。",
+      "TAPPED_BY_PLAYER": "已被檢視的玩家佔用。",
+      "SPECIALINFO": "顯示特殊資訊提示（例如獵人印記）。",
+      "DEAD": "顯示為倒地死亡狀態。",
+      "REFER_A_FRIEND": "符合招兵買馬（Refer-A-Friend）加成資格。",
+      "TAPPED_BY_ALL_THREAT_LIST": "給予仇恨清單上所有人戰利品／計數。"
+    },
+    "creatureTypeFlags": {
+      "TAMEABLE": "獵人可馴服此野獸。",
+      "GHOST_VISIBLE": "僅死亡玩家（鬼魂）可見。",
+      "BOSS_MOB": "顯示骷髏等級圖示（首領）。",
+      "DO_NOT_PLAY_WOUND_PARRY_ANIMATION": "略過受傷／招架動畫。",
+      "HIDE_FACTION_TOOLTIP": "在提示資訊中隱藏陣營列。",
+      "SPELL_ATTACKABLE": "可被法術選為目標。",
+      "CAN_INTERACT_WHILE_DEAD": "死亡玩家可與此 NPC 互動。",
+      "HERB_LOOT": "剝皮戰利品使用草藥學技能。",
+      "MINING_LOOT": "剝皮戰利品使用採礦技能。",
+      "DONT_LOG_DEATH": "不在戰鬥記錄中印出死亡訊息。",
+      "MOUNTED_COMBAT": "可在騎乘狀態下戰鬥。",
+      "CAN_ASSIST": "可在戰鬥中協助玩家。",
+      "IS_PET_BAR_USED": "被控制時使用寵物動作列。",
+      "MASK_UID": "在用戶端遮罩生物 UID。",
+      "ENGINEERING_LOOT": "剝皮戰利品使用工程學技能。",
+      "EXOTIC_PET": "需要野獸控制「奇特野獸」天賦。",
+      "USE_DEFAULT_COLLISION_BOX": "使用預設碰撞邊界框。",
+      "IS_SIEGE_WEAPON": "視為攻城武器。",
+      "CAN_COLLIDE_WITH_MISSILES": "投射物會與此生物碰撞。",
+      "HIDE_NAME_PLATE": "隱藏頭頂血條／名條。",
+      "DO_NOT_PLAY_MOUNTED_ANIMATIONS": "停用騎乘動畫。",
+      "IS_LINK_ALL": "與附近單位連動仇恨。",
+      "INTERACT_ONLY_WITH_CREATOR": "僅召喚者可互動。",
+      "DO_NOT_PLAY_UNIT_EVENT_SOUNDS": "靜音單位事件音效。",
+      "HAS_NO_SHADOW_BLOB": "停用地面陰影圓圈。",
+      "TREAT_AS_RAID_UNIT": "在法術效果中視為團隊單位。",
+      "FORCE_GOSSIP": "即使只有 1 個選項也始終顯示對話選單。",
+      "DO_NOT_SHEATHE": "永遠不收起武器。",
+      "DO_NOT_TARGET_ON_INTERACTION": "互動時不會變更玩家目標。",
+      "DO_NOT_RENDER_OBJECT_NAME": "隱藏浮動名稱文字。",
+      "UNIT_IS_QUEST_BOSS": "將單位標記為任務首領。",
+      "MORE_AUDIBLE": "以更大音量／更遠距離播放生物音效。",
+      "NO_PET_BAR": "停用寵物動作列。",
+      "ALLOW_INTERACTION_WHILE_IN_COMBAT": "允許玩家在戰鬥中與此生物互動。"
+    },
+    "creatureFlagsExtra": {
+      "INSTANCE_BIND": "擊殺後將玩家綁定至副本。",
+      "CIVILIAN": "不會主動攻擊；擊殺可能觸發不榮譽行為。",
+      "NO_PARRY": "無法招架近戰攻擊。",
+      "NO_PARRY_HASTEN": "招架不會加速下一次攻擊。",
+      "NO_BLOCK": "無法格擋攻擊。",
+      "NO_CRUSHING_BLOWS": "無法造成碾壓打擊。",
+      "NO_XP": "擊殺時不給予經驗值。",
+      "TRIGGER": "隱形的伺服器觸發 NPC。",
+      "NO_TAUNT": "免疫嘲諷效果。",
+      "NO_MOVE_FLAGS_UPDATE": "防止移動旗標更新。",
+      "GHOST_VISIBILITY": "僅鬼魂可見。",
+      "USE_OFFHAND_ATTACK": "在近戰中使用副手武器攻擊。",
+      "NO_SELL_VENDOR": "玩家無法將物品出售給此商人。",
+      "CANNOT_ENTER_COMBAT": "無法進入戰鬥狀態。",
+      "WORLDEVENT": "世界事件的自訂旗標。",
+      "GUARD": "作為城鎮／主城衛兵。",
+      "IGNORE_FEIGN_DEATH": "能識破獵人的假死。",
+      "NO_CRIT": "無法造成致命一擊。",
+      "NO_SKILL_GAINS": "攻擊此生物不會提升武器／防禦技能。",
+      "OBEYS_TAUNT_DIMINISHING_RETURNS": "嘲諷效果受遞減效應影響。",
+      "ALL_DIMINISH": "所有控場效果皆受遞減效應影響。",
+      "NO_PLAYER_DAMAGE_REQ": "即使被 NPC 擊殺也會掉落戰利品。",
+      "AVOID_AOE": "避免受到範圍傷害（AoE）。",
+      "NO_DODGE": "無法閃躲攻擊。",
+      "MODULE": "保留給 AzerothCore 模組使用。",
+      "DONT_CALL_ASSISTANCE": "不會呼叫附近盟友支援。",
+      "IGNORE_ALL_ASSISTANCE_CALLS": "忽略來自盟友的求援呼叫。",
+      "DONT_OVERRIDE_ENTRY_SAI": "即使有 GUID 腳本也保留 entry 的 SmartAI。",
+      "DUNGEON_BOSS": "將生物標記為地城／團隊首領。",
+      "IGNORE_PATHFINDING": "忽略導覽網格並直線移動。",
+      "IMMUNITY_KNOCKBACK": "免疫擊退效果。",
+      "HARD_RESET": "脫戰時完全重設戰鬥事件。"
+    },
+    "creatureMechanicImmuneMask": {
+      "CHARM": "免疫魅惑／心智控制。",
+      "DISORIENTED": "免疫迷惑效果。",
+      "DISARM": "免疫繳械。",
+      "DISTRACT": "免疫擾亂。",
+      "FEAR": "免疫恐懼效果。",
+      "GRIP": "免疫死亡之握／拉拽。",
+      "ROOT": "免疫定身／無法移動。",
+      "SLOW_ATTACK": "免疫攻擊速度降低。",
+      "SILENCE": "免疫沉默。",
+      "SLEEP": "免疫沉睡效果。",
+      "SNARE": "免疫移動速度降低。",
+      "STUN": "免疫昏迷效果。",
+      "FREEZE": "免疫冰凍效果。",
+      "KNOCKOUT": "免疫癱瘓／鑿擊。",
+      "BLEED": "免疫流血持續傷害。",
+      "BANDAGE": "免疫繃帶治療。",
+      "POLYMORPH": "免疫變形術／妖術。",
+      "BANISH": "免疫放逐術。",
+      "SHIELD": "免疫護盾機制。",
+      "SHACKLE": "免疫束縛不死生物。",
+      "MOUNT": "免疫坐騎機制。",
+      "INFECTED": "免疫感染／瘟疫機制。",
+      "TURN": "免疫退邪術。",
+      "HORROR": "免疫驚駭（死亡纏繞）。",
+      "INVULNERABILITY": "免疫無敵機制。",
+      "INTERRUPT": "施法無法被打斷。",
+      "DAZE": "從背後攻擊時不會被暈眩。",
+      "DISCOVERY": "免疫發現機制。",
+      "IMMUNE_SHIELD": "免疫聖盾術／寒冰屏障。",
+      "SAPPED": "免疫悶棍。",
+      "ENRAGED": "免疫狂怒效果。",
+      "WOUNDED": "免疫重傷機制效果。"
+    },
+    "creatureInhabitType": {
+      "GROUND": "可在陸地行走。",
+      "WATER": "可在水中游泳。",
+      "AIR": "可在空中飛行。",
+      "ANYWHERE": "可在地面、水中與空中自由移動。"
+    },
+    "itemFlags": {
+      "NO_PICKUP": "無法拾取此物品。",
+      "CONJURED": "登出 15 分鐘後消失。",
+      "HAS_LOOT": "右鍵點擊開啟 item_loot_template。",
+      "HEROIC_TOOLTIP": "在提示資訊上顯示綠色「英雄」標籤。",
+      "DEPRECATED": "已棄用／舊版物品。",
+      "NO_USER_DESTROY": "玩家無法手動刪除此物品。",
+      "PLAYERCAST": "法術由玩家施放。",
+      "NO_EQUIP_COOLDOWN": "裝備時沒有 30 秒冷卻時間。",
+      "MULTI_LOOT_QUEST": "隊伍中每個人皆可拾取此任務物品。",
+      "IS_WRAPPER": "可將其他物品包裝成禮物。",
+      "USES_RESOURCES": "消耗特殊資源。",
+      "MULTI_DROP": "隊伍共用戰利品掉落。",
+      "ITEM_PURCHASE_RECORD": "2 小時內可退還給商人。",
+      "PETITION": "公會或競技場登記表物品。",
+      "HAS_TEXT": "包含 PageText 的可閱讀物品。",
+      "NO_DISENCHANT": "無法被分解。",
+      "REAL_DURATION": "離線期間持續時間仍會倒數。",
+      "NO_CREATOR": "隱藏「<玩家>製造」文字。",
+      "IS_PROSPECTABLE": "可供珠寶設計選礦。",
+      "UNIQUE_EQUIPPABLE": "同時只能裝備一個。",
+      "IGNORE_FOR_AURAS": "光環物品檢查時忽略。",
+      "IGNORE_DEFAULT_ARENA_RESTRICTIONS": "忽略預設規則，可在競技場內使用。",
+      "NO_DURABILITY_LOSS": "永遠不會損失耐久度。",
+      "USE_WHEN_SHAPESHIFTED": "德魯伊變身狀態下仍可使用。",
+      "HAS_QUEST_GLOW": "顯示任務閃光／發光效果。",
+      "HIDE_UNUSABLE_RECIPE": "若缺少專業／技能則隱藏配方。",
+      "NOT_USEABLE_IN_ARENA": "無法在競技場內使用。",
+      "IS_BOUND_TO_ACCOUNT": "傳家寶／帳號綁定物品。",
+      "NO_REAGENT_COST": "法術忽略施法材料需求。",
+      "IS_MILLABLE": "可供銘文學研磨。",
+      "REPORT_TO_GUILD_CHAT": "在公會頻道通報戰利品。",
+      "NO_PROGRESSIVE_LOOT": "停用漸進式戰利品篩選。",
+      "THROWABLE": "投擲武器旗標（無耐久度損失）。",
+      "TRIGGERED_CAST": "物品法術以觸發方式施放。",
+      "BOP_TRADEABLE": "拾取後綁定物品，符合隊伍戰利品交易資格。"
+    },
+    "itemFlagsExtra": {
+      "HORDE_ONLY": "僅限部落角色使用。",
+      "ALLIANCE_ONLY": "僅限聯盟角色使用。",
+      "EXT_COST_REQUIRES_GOLD": "商人額外花費同時收取 BuyPrice。",
+      "NEED_ROLL_DISABLED": "玩家在隊伍拾取中無法需求骰點。",
+      "CASTER_WEAPON": "在需求骰點時視為法系武器。",
+      "HAS_NORMAL_PRICE": "使用標準買賣價格。",
+      "BNET_ACCOUNT_BOUND": "綁定至 Battle.net 帳號。",
+      "CANNOT_BE_TRANSMOG": "外觀無法塑形至其他物品上。",
+      "CANNOT_TRANSMOG": "此物品無法套用塑形外觀。",
+      "CAN_TRANSMOG": "明確允許用於塑形。",
+      "EVERYONE_CAN_ROLL_NEED": "任何玩家皆可需求骰點（不限職業／專精）。",
+      "NO_DURABILITY": "此物品沒有耐久度。",
+      "ROLE_TANK": "建議坦克職責使用。",
+      "ROLE_HEALER": "建議治療者職責使用。",
+      "ROLE_DAMAGE": "建議傷害輸出職責使用。"
+    },
+    "itemFlagsCustom": {
+      "DURATION_REAL_TIME": "離線期間物品持續時間仍會倒數。",
+      "IGNORE_QUEST_STATUS": "不論任務狀態為何皆會掉落／給予。",
+      "FOLLOW_LOOT_RULES": "遵循標準隊伍拾取規則。"
+    },
+    "itemBagFamily": {
+      "ARROWS": "可放入箭袋（箭）。",
+      "BULLETS": "可放入彈藥袋（子彈）。",
+      "SOUL_SHARDS": "可放入靈魂袋。",
+      "LEATHERWORKING_SUPPLIES": "可放入製皮包。",
+      "INSCRIPTION_SUPPLIES": "可放入銘文學材料包。",
+      "HERBS": "可放入草藥包。",
+      "ENCHANTING_SUPPLIES": "可放入附魔包。",
+      "ENGINEERING_SUPPLIES": "可放入工程學材料包。",
+      "KEYS": "存放於鑰匙圈中。",
+      "GEMS": "可放入寶石包。",
+      "MINING_SUPPLIES": "可放入採礦包。",
+      "SOULBOUND_EQUIPMENT": "靈魂綁定裝備分類。",
+      "VANITY_PETS": "小寵物／觀賞寵物物品。",
+      "CURRENCY_TOKENS": "貨幣／兌換代幣物品。",
+      "QUEST_ITEMS": "任務物品背包分類。"
+    },
+    "questFlags": {
+      "STAY_ALIVE": "若玩家死亡，任務即失敗。",
+      "PARTY_ACCEPT": "接取時同時分享給所有隊伍成員。",
+      "EXPLORATION": "需要抵達指定區域觸發點。",
+      "SHARABLE": "可與隊伍成員分享。",
+      "HAS_CONDITION": "使用額外的伺服器條件。",
+      "HIDE_REWARD_POI": "在地圖上隱藏回報興趣點（POI）。",
+      "RAID": "可在團隊狀態下完成。",
+      "TBC": "需要《燃燒的遠征》資料片。",
+      "NO_MONEY_FROM_XP": "滿級經驗值不會轉換為金幣。",
+      "HIDDEN_REWARDS": "回報任務前隱藏獎勵內容。",
+      "TRACKING": "隱藏追蹤任務（自動完成）。",
+      "DEPRECATE_REPUTATION": "已棄用的聲望任務旗標。",
+      "DAILY": "每天可重複一次。",
+      "FLAGS_PVP": "任務進行期間啟用 PvP 旗標。",
+      "UNAVAILABLE": "無法透過正常管道取得。",
+      "WEEKLY": "每週可重複一次。",
+      "AUTOCOMPLETE": "接取後立即完成。",
+      "DISPLAY_ITEM_IN_TRACKER": "在追蹤器中顯示可使用的任務物品按鈕。",
+      "OBJ_TEXT": "使用 ObjectiveText 作為完整目標文字。",
+      "AUTO_ACCEPT": "自動接取（新手村區域任務）。"
+    },
+    "questSpecialFlags": {
+      "REPEATABLE": "任務可無限制重複。",
+      "EXPLORATION_OR_EVENT": "透過區域觸發點或腳本事件完成。",
+      "AUTO_ACCEPT": "伺服器自動接取任務。",
+      "DF_QUEST": "地城搜尋器獎勵任務。",
+      "MONTHLY": "每月可重複一次。",
+      "CAST": "需要施放法術以獲得任務計數。",
+      "NO_REP_SPILLOVER": "不會將獲得的聲望溢出分享至結盟陣營。",
+      "CAN_FAIL_IN_ANY_STATE": "任務不論目前處於何種狀態皆可能失敗。",
+      "NO_LOREMASTER_COUNT": "不計入博學大師成就。"
+    },
+    "gameobjectFlags": {
+      "IN_USE": "目前正在啟動／開啟中；阻擋重複使用。",
+      "LOCKED": "需要鑰匙、開鎖技能或法術才能開啟。",
+      "INTERACT_COND": "除非符合條件，否則無法互動。",
+      "TRANSPORT": "移動載具（船隻、飛艇、電梯）。",
+      "NOT_SELECTABLE": "無法被選取或滑鼠懸停。",
+      "NODESPAWN": "使用後不會消失。",
+      "AI_OBSTACLE": "關閉時阻擋生物尋路。",
+      "FREEZE_ANIMATION": "凍結物件動畫狀態。",
+      "DAMAGED": "處於受損狀態的可破壞建築。",
+      "DESTROYED": "處於摧毀狀態的可破壞建築。",
+      "TRIGGERED": "由法術或事件召喚／觸發。"
+    },
+    "smartEventFlags": {
+      "NOT_REPEATABLE": "在重設前僅觸發一次。",
+      "DIFFICULTY_0": "普通地城／10 人普通團隊。",
+      "DIFFICULTY_1": "英雄地城／25 人普通團隊。",
+      "DIFFICULTY_2": "10 人英雄團隊。",
+      "DIFFICULTY_3": "25 人英雄團隊。",
+      "DEBUG_ONLY": "僅在偵錯建置中執行。",
+      "DONT_RESET": "進入戰鬥／脫戰時不會重設。",
+      "WHILE_CHARMED": "在被魅惑狀態下仍允許執行。"
+    },
+    "itemFlags3": {
+      "DONT_DESTROY_ON_QUEST_ACCEPT": "Item is not destroyed when accepting its associated quest.",
+      "ITEM_CAN_BE_UPGRADED": "Item supports item-level upgrades (Valor/Justice/Lesser Charm).",
+      "UPGRADE_FROM_ITEM_OVERRIDES_DROP_UPGRADE": "Item upgrade rule overrides the default drop upgrade.",
+      "ALWAYS_FFA_IN_LOOT": "Always free-for-all when dropped in group loot.",
+      "HIDE_UPGRADE_LEVELS_IF_NOT_UPGRADED": "Hides upgrade level indicator (0/2) until upgraded.",
+      "UPDATE_INTERACTIONS": "Refreshes player interactions when the item state changes.",
+      "UPDATE_DOESNT_LEAVE_PROGRESSIVE_WIN_HISTORY": "Updates do not record progressive win history.",
+      "IGNORE_ITEM_HISTORY_TRACKER": "Excluded from item acquisition history tracking.",
+      "IGNORE_ITEM_LEVEL_CAP_IN_PVP": "Not scaled down by PvP item-level caps.",
+      "DISPLAY_AS_HEIRLOOM": "Displays item tooltip and border styled as an Heirloom.",
+      "SKIP_USE_CHECK_ON_PICKUP": "Skips usability checks when picked up.",
+      "DONT_DISPLAY_IN_GUILD_NEWS": "Does not generate a guild news feed entry when looted.",
+      "PVP_TOURNAMENT_GEAR": "Marked as PvP tournament realm gear.",
+      "REQUIRES_STACK_CHANGE_LOG": "Logs stack count changes for auditing.",
+      "HIDE_NAME_SUFFIX": "Hides random property/suffix text from the item name.",
+      "PUSH_LOOT": "Pushed directly to the player as personal/push loot.",
+      "DONT_REPORT_LOOT_LOG_TO_PARTY": "Does not announce loot in party/raid chat log.",
+      "ALWAYS_ALLOW_DUAL_WIELD": "Can always be dual-wielded regardless of normal restrictions."
+    }
+  },
+  "search": {
+    "button": "搜尋",
+    "searching": "正在搜尋…",
+    "filters": "篩選"
+  },
+  "entityTabs": {
+    "common": {
+      "loading": "載入中…",
+      "retry": "重試",
+      "add": "新增",
+      "adding": "正在新增…",
+      "addRow": "新增列",
+      "duplicateRow": "複製列",
+      "removeRow": "移除列",
+      "unsavedChanges": "未儲存的變更",
+      "saveChanges": "儲存變更",
+      "saving": "正在儲存…",
+      "readonlyManagedByQuests": "唯讀 — 由任務管理。",
+      "errorLoadingQuests": "載入任務失敗",
+      "errorLoadingLocales": "載入翻譯失敗",
+      "errorQuerying": "查詢錯誤",
+      "questCount_one": "{{count}} 個任務",
+      "questCount_other": "{{count}} 個任務",
+      "localeLabel": "語言區域",
+      "existingLocales": "現有語言區域：{{locales}}",
+      "untitled": "（未命名）",
+      "invalidRows": "無效的資料列",
+      "unsavedDuplicatesNoRows": "未儲存的複製記錄在資料庫中尚未有資料列。",
+      "tableQuest": "任務",
+      "tableLogTitle": "LogTitle",
+      "tableLevel": "等級",
+      "tableReward": "獎勵",
+      "questId": "任務 ID",
+      "questIdPlaceholder": "例如：10212",
+      "invalidQuestId": "無效的任務 ID",
+      "invalidQuestIdDesc": "任務 ID 必須為正整數。",
+      "alreadyInList": "已在清單中",
+      "questAlreadyLinked": "任務 {{id}} 已經關聯。",
+      "questNotFound": "找不到任務",
+      "questNotFoundDesc": "任務 {{id}} 不存在於 quest_template 中。",
+      "removeQuest": "移除任務 {{id}}",
+      "noQuestsLinkedAddHint": "尚未關聯任何任務。請在上方輸入任務 ID 並點擊「新增」。",
+      "recordCount_one": "{{count}} 筆記錄",
+      "recordCount_other": "{{count}} 筆記錄",
+      "errorLoading": "載入失敗",
+      "noRecords": "無記錄。",
+      "refresh": "重新整理",
+      "dbQueryError": "無法查詢資料庫",
+      "lootQuestNo": "0 - 否",
+      "lootQuestYes": "1 - 是",
+      "lootModeDefault": "1 - 預設",
+      "lootModeValue": "{{value}} - 模式 {{value}}",
+      "errorLoadingTitle": "載入 {{title}} 失敗",
+      "createRecord": "建立記錄",
+      "actions": "操作",
+      "pendingReviewInQuery": "待處理變更 — 請在「查詢」分頁檢視並執行",
+      "rowCount_one": "{{count}} 列",
+      "rowCount_other": "{{count}} 列",
+      "fixInvalidRowsDesc": "請修正以下列的數值：{{rows}}。",
+      "load": "載入",
+      "conditions": "條件",
+      "selectCreatureTitle": "請選擇已儲存的生物進行編輯。",
+      "selectCreatureDesc": "未儲存的複製記錄在資料庫中沒有關聯資料列。"
+    },
+    "gameobject": {
+      "involved": {
+        "emptyTitle": "請設定具有有效 entry 的遊戲物件以檢視相關任務。",
+        "emptyDesc": "任務關聯會依據表單中輸入的 entry 解析。",
+        "noneLinked": "沒有與此遊戲物件關聯的任務。",
+        "tableAria": "{{label}}任務",
+        "tabs": {
+          "starts": "起始",
+          "ends": "結束",
+          "objective": "目標為",
+          "loot": "戰利品"
+        }
+      },
+      "locales": {
+        "emptyTitle": "請選擇已儲存的遊戲物件以編輯翻譯。",
+        "emptyDesc": "未儲存的複製記錄在 gameobject_template_locale 中沒有項目。",
+        "description": "此遊戲物件的名稱與施法條文字翻譯。"
+      },
+      "questAttachments": {
+        "emptyTitle": "請選擇已儲存的遊戲物件以編輯 {{table}}。",
+        "emptyDesc": "未儲存的複製記錄在資料庫中沒有關聯資料。",
+        "starterDesc": "由此遊戲物件開始的任務 · 儲存於 gameobject_queststarter。",
+        "enderDesc": "在此遊戲物件交付的任務 · 儲存於 gameobject_questender。",
+        "loadError": "載入關聯任務失敗"
+      },
+      "spawn": {
+        "description": "此遊戲物件的生成點 · 儲存於 gameobject（在交易中執行 DELETE + INSERT）。",
+        "emptyMessage": "此遊戲物件沒有生成點。請使用「新增列」。",
+        "nullTitle": "請選擇已儲存的遊戲物件以編輯生成點。",
+        "nullDesc": "未儲存的複製記錄在 gameobject 中沒有資料列。",
+        "tableLabel": "gameobject 資料列",
+        "states": {
+          "active": "0 - 啟用",
+          "ready": "1 - 就緒",
+          "activeAlt": "2 - 替代啟用"
+        },
+        "fields": {
+          "spawnMask": "SpawnMask",
+          "phaseMask": "PhaseMask",
+          "rotation": "Rotation {{n}}",
+          "animProgress": "Anim",
+          "state": "State"
+        }
+      },
+      "templateAddon": {
+        "description": "陣營、額外旗標、金錢範圍與美術套件 · 儲存於 gameobject_template_addon（DELETE + INSERT）。",
+        "nullTitle": "請選擇已儲存的遊戲物件以編輯 template_addon。",
+        "nullDesc": "未儲存的複製記錄在 gameobject_template_addon 中沒有資料列。",
+        "tableLabel": "gameobject_template_addon 資料列"
+      }
+    },
+    "item": {
+      "enchantment": {
+        "invalidEntry": "無效的 entry",
+        "invalidEntryDesc": "附魔 ID 必須為 >= 0 的整數。",
+        "helper": "RandomProperty/RandomSuffix 使用的 id。若物品不會隨機附魔請留空。零表示無記錄。",
+        "description": "此物品可能隨機獲得的附魔（item_enchantment_template）。",
+        "emptyMessage": "此 id 沒有附魔。請使用「新增列」。",
+        "tableLabel": "item_enchantment_template 資料列",
+        "nullTitle": "請在上方設定附魔 ID 以載入 item_enchantment_template。",
+        "nullDesc": "該 id 通常來自物品的 RandomProperty/RandomSuffix（非零）。"
+      },
+      "involved": {
+        "unsupportedEngine": "此引擎（SkyFire 5.4.8）在 quest_template 中沒有對應此關聯的欄位。",
+        "noneLinked": "沒有與此物品關聯的任務。",
+        "emptyTitle": "請設定具有有效 entry 的物品以檢視相關任務。",
+        "emptyDesc": "任務關聯會依據物品表單中輸入的 entry 解析。",
+        "tableAria": "{{label}}任務",
+        "tabs": {
+          "starts": "起始",
+          "objective": "目標為",
+          "source": "來源",
+          "provided": "提供",
+          "reward": "獎勵"
+        }
+      },
+      "loot": {
+        "emptyMessage": "在 {{table}} 中找不到此 entry 的資料列。請使用「新增列」。",
+        "tableLabel": "{{table}} 資料列",
+        "nullTitle": "請在上方設定 entry 以載入 {{table}}。",
+        "nullDesc": "接受 0 或以上：將戰利品資料列關聯至輸入的 entry。"
+      },
+      "locales": {
+        "emptyTitle": "請選擇已儲存的物品以編輯翻譯。",
+        "emptyDesc": "未儲存的複製物品在 item_template_locale 中沒有項目。",
+        "description": "此物品的名稱與描述翻譯。"
+      },
+      "lootedFrom": {
+        "title": "掉落來源",
+        "description": "此物品在世界中的取得來源（生物／遊戲物件／物品／釣魚／偷竊／剝皮／分解／選礦／研磨）。",
+        "emptyMessage": "請設定具有有效 entry 的物品（已儲存或複製）以檢視戰利品來源。"
+      },
+      "soldBy": {
+        "title": "販售商人",
+        "description": "販售此物品的 NPC（npc_vendor JOIN creature_template）。",
+        "emptyMessage": "請選擇已儲存的物品以檢視販售此物品的 NPC。"
+      },
+      "sourcePopover": {
+        "creatureKind": "生物",
+        "gameobjectKind": "遊戲物件",
+        "itemKind": "物品",
+        "level": "等級",
+        "rank": "階級",
+        "classLabel": "類別",
+        "itemLevel": "物品等級",
+        "requiredLevel": "需求等級",
+        "sellPrice": "售價",
+        "notFoundTitle": "找不到 {{entry}}",
+        "notFoundDesc": "此來源不存在於資料庫中。",
+        "viewSource": "檢視來源 {{entry}}"
+      }
+    },
+    "quest": {
+      "locales": {
+        "emptyTitle": "請選擇已儲存的任務以編輯在地化文字。",
+        "emptyDesc": "在地化文字屬於儲存在資料庫中的 quest_template。",
+        "columnModeDesc": "依語言區分儲存於 locales_quest 的翻譯文字。",
+        "rowModeDesc": "儲存於 quest_template_locale + quest_request_items_locale + quest_offer_reward_locale 的在地化文字。"
+      },
+      "attachments": {
+        "kinds": {
+          "creature": "生物",
+          "gameobject": "遊戲物件",
+          "item": "物品"
+        },
+        "invalidEntry": "無效的 entry",
+        "invalidEntryDesc": "id 必須為正整數。",
+        "alreadyAttached": "{{kind}} entry {{entry}} 已附加至此任務。",
+        "notFound": "找不到",
+        "notFoundDesc": "資料庫中不存在 {{kind}} {{entry}}。",
+        "saved": "已儲存",
+        "savedDesc_one": "已影響 {{count}} 列 · {{table}} 已同步。",
+        "savedDesc_other": "已影響 {{count}} 列 · {{table}} 已同步。",
+        "saveError": "儲存失敗",
+        "startersTitle": "任務提供者",
+        "endersTitle": "任務回報對象",
+        "startersDesc": "誰提供／開始此任務：生物（creature_queststarter）、遊戲物件（gameobject_queststarter）以及帶有 startquest 的物品。",
+        "endersDesc": "誰完成／結束此任務：生物（creature_questender）與遊戲物件（gameobject_questender）。",
+        "emptyTitle": "請選擇已儲存的任務以編輯{{title}}。",
+        "emptyDesc": "未儲存的複製任務在資料庫中沒有關聯資料。",
+        "entryPlaceholder": "例如：294",
+        "unsavedBanner": "未儲存的變更 — 請點擊「儲存變更」以套用。",
+        "emptyKind": "{{kind}} 中沒有關聯項目。請使用上方的 Entry 欄位並點擊「新增」。",
+        "remove": "移除",
+        "removeAttachment": "移除關聯",
+        "kindCount_one": "{{kind}} 中有 {{count}} 筆記錄",
+        "kindCount_other": "{{kind}} 中有 {{count}} 筆記錄"
+      },
+      "dialogueAddon": {
+        "emptyTitle": "請選擇已儲存的任務以編輯對話與附加資訊。",
+        "emptyDesc": "未儲存的複製任務在 quest_request_items、quest_offer_reward 或 quest_template_addon 中沒有資料列。",
+        "title": "任務對話與附加資訊",
+        "description": "直接編輯所選任務的 quest_request_items、quest_offer_reward 與 quest_template_addon。",
+        "loadError": "載入對話與附加資訊失敗",
+        "requestItemsDesc": "玩家與進行中任務互動時顯示的文字與表情動作。",
+        "offerRewardDesc": "回報任務時的最終文字與表情動作。",
+        "templateAddonDesc": "任務串（Prev/Next/Exclusive）、SpecialFlags、獎勵信件與額外需求。",
+        "templateAddonUnsupported": "此架構不提供 quest_template_addon 資料表（例如 Skyfire 5.4.8 將這些欄位整合至 quest_template）。",
+        "removeRecord": "移除記錄",
+        "createRecord": "建立記錄",
+        "inlineNote": "On this engine the quest dialogue texts live inline on quest_template (Details, Objectives, OfferRewardText, RequestItemsText, EndText). Edit them on the Template tab."
+      },
+      "objectives": {
+        "description": "5.4.8+ 引擎的任務目標（0=Monster, 1=Item, 2=GameObject, 3=TalkTo, 4=Currency, 5=LearnSpell, 6=MinRep, 7=MaxRep, 8=Money, 9=PlayerKills, 10=AreaTrigger）。",
+        "emptyMessage": "此任務在 quest_objective 中沒有目標。請使用「新增列」。",
+        "nullTitle": "請選擇已儲存的任務以編輯目標。",
+        "nullDesc": "quest_objective 資料表透過 questId 關聯目標。",
+        "tableLabel": "quest_objective 資料列"
+      },
+      "smartAiLinks": {
+        "emptyTitle": "請選擇已儲存的任務以檢視關聯的 SmartAI 腳本。",
+        "emptyDesc": "在 TrinityCore/AzerothCore 中，任務事件（19 ACCEPTED_QUEST / 20 REWARD_QUEST）是設定於 smart_scripts 中的生物或遊戲物件上。",
+        "heading": "與任務 #{{id}} 關聯的 SmartAI",
+        "descBeforeTable": "在 TrinityCore / AzerothCore 中，任務不會直接執行於",
+        "descAfterTable": "：接取／回報任務腳本位於生物（",
+        "descOrGameObjects": "）或遊戲物件（",
+        "descUsing": "）上，使用",
+        "descOr": "或",
+        "entityType": "實體類型",
+        "entryOrGuid": "Entry 或 -GUID",
+        "entryOrGuidAria": "Entry 或 GUID",
+        "entryPlaceholder": "例如：2309",
+        "openInSmartAi": "在 SmartAI 編輯器中開啟",
+        "loadingLinks": "正在搜尋關聯腳本…",
+        "noLinks": "沒有任何生物或遊戲物件透過 SmartAI（event_type 19 或 20）參照任務 #{{id}}。",
+        "editInSmartAi": "在 SmartAI 中編輯"
+      },
+      "poiCanvas": {
+        "interactiveHint": "點擊平面以新增頂點，或拖曳現有座標點",
+        "previewHint": "區域預覽",
+        "starter": "提供者",
+        "ender": "回報對象",
+        "objective": "目標",
+        "zoomOut": "縮小",
+        "zoomIn": "放大",
+        "fit": "重設",
+        "mapAria": "2D 任務 POI 座標地圖",
+        "addSpawnAria": "新增生成點 {{name}}",
+        "selectVertexAria": "選取頂點 #{{idx}}"
+      },
+      "poi": {
+        "noSpawnsTitle": "找不到生成點",
+        "noSpawnsDesc": "此任務目前在世界中尚無生成的提供者／回報對象／目標。",
+        "spawnsLoadedTitle_one": "已載入 {{count}} 個生成點",
+        "spawnsLoadedTitle_other": "已載入 {{count}} 個生成點",
+        "spawnsLoadedDesc": "點擊地圖圖釘以新增頂點，或環繞它們產生多邊形。",
+        "spawnsError": "取得生成點失敗",
+        "emptyTitle": "請選擇已儲存的任務以編輯任務 POI。",
+        "emptyDesc": "未儲存的複製任務在 quest_poi 與 quest_poi_points 中沒有資料列。",
+        "title": "任務興趣點（POI）",
+        "description": "任務地圖上的區域與多邊形（quest_poi + quest_poi_points）。",
+        "loadingSpawns": "正在載入生成點…",
+        "reloadSpawns": "重新載入生成點（{{count}}）",
+        "importSpawns": "匯入生成點",
+        "generateArea": "依據生成點產生區域",
+        "enlargedMap": "放大地圖",
+        "newPoi": "新增 POI",
+        "noPois": "尚未設定 POI。請使用「新增 POI」建立第一個標記或區域。",
+        "pointCount_one": "{{count}} 個點",
+        "pointCount_other": "{{count}} 個點",
+        "removePoiAria": "移除 POI #{{id}}",
+        "selectOrCreateTitle": "請在左側選擇或建立一個 POI。",
+        "selectOrCreateDesc": "每列 quest_poi 定義一個區域／目標，並在 quest_poi_points 中定義其頂點。",
+        "duplicatePoi": "複製 POI",
+        "pointsDesc": "頂點順序（Idx2）與地圖座標（X, Y）。",
+        "reorderIdx2": "重新排序 Idx2",
+        "addPoint": "+ 座標點",
+        "noPoints": "此 POI 沒有座標點。請點擊上方地圖或「+ 座標點」。",
+        "pointsTableAria": "quest_poi_points 資料列",
+        "removePointAria": "移除座標點 {{idx}}",
+        "modalTitle": "視覺化任務 POI 編輯器 #{{id}}（地圖 {{mapId}}）",
+        "modalDesc": "點擊地圖以新增頂點、點擊生成點圖釘以複製其座標，或拖曳現有座標點。",
+        "verticesCount": "頂點（{{count}}）",
+        "removeVertexAria": "移除頂點 {{idx}}"
+      }
+    },
+    "creature": {
+      "defaultNullTitle": "請選擇已儲存的生物以編輯 {{title}}。",
+      "linkedWaypoints": "關聯的路徑點（waypoint_data）：",
+      "editWaypointPath": "在 /waypoints 中編輯路徑 #{{id}}",
+      "addon": {
+        "description": "依 GUID 設定的生成光環／參數 · 儲存於 creature_addon（在交易中執行 DELETE + INSERT）。guid 必須存在於 creature 中。",
+        "emptyMessage": "此生物在 creature_addon 中沒有附加資料列。請使用「新增列」。",
+        "tableLabel": "creature_addon 資料列"
+      },
+      "model": {
+        "description": "生物模型 · 儲存於 creature_template_model（在交易中執行 DELETE + INSERT）。Idx 0 = 主要模型；Probability 為相對權重（1 = 正常）。",
+        "emptyMessage": "此生物在 creature_template_model 中沒有模型。請使用「新增列」。",
+        "tableLabel": "creature_template_model 資料列"
+      },
+      "equip": {
+        "description": "此生物生成時可能配備的裝備組 · 儲存於 creature_equip_template（在交易中執行 DELETE + INSERT）。",
+        "emptyMessage": "此生物在 creature_equip_template 中沒有裝備組。請使用「新增列」。",
+        "tableLabel": "creature_equip_template 資料列"
+      },
+      "formations": {
+        "description": "與此生物生成點關聯的隊形 · 儲存於 creature_formations（在交易中執行 DELETE + INSERT）。",
+        "emptyMessage": "找不到此生物生成點的隊形。請使用「新增列」。",
+        "tableLabel": "creature_formations 資料列"
+      },
+      "involved": {
+        "noneLinked": "沒有與此生物關聯的任務。",
+        "tableAria": "{{title}}任務",
+        "emptyTitle": "請選擇已儲存的生物以檢視相關任務。",
+        "emptyDesc": "未儲存的複製記錄沒有關聯的任務。",
+        "tabs": {
+          "starts": "起始",
+          "ends": "結束",
+          "objective": "目標為"
+        }
+      },
+      "locales": {
+        "emptyTitle": "請選擇已儲存的生物以編輯翻譯。",
+        "emptyDesc": "未儲存的複製生物在 creature_template_locale 中沒有項目。",
+        "description": "此生物的名稱與稱號（subname）翻譯。"
+      },
+      "lootGroup": {
+        "loot": "戰利品",
+        "pickpocket": "偷竊",
+        "skin": "剝皮"
+      },
+      "lootStyle": {
+        "loot": {
+          "description": "生物掉落戰利品 · 儲存於 creature_loot_template（在交易中執行 DELETE + INSERT）。",
+          "empty": "此生物在 creature_loot_template 中沒有掉落物。請使用「新增列」。"
+        },
+        "pickpocket": {
+          "description": "偷竊掉落物 · 儲存於 pickpocketing_loot_template（在交易中執行 DELETE + INSERT）。",
+          "empty": "此生物在 pickpocketing_loot_template 中沒有掉落物。請使用「新增列」。"
+        },
+        "skin": {
+          "description": "剝皮掉落物 · 儲存於 skinning_loot_template（在交易中執行 DELETE + INSERT）。",
+          "empty": "此生物在 skinning_loot_template 中沒有掉落物。請使用「新增列」。"
+        },
+        "tableLabel": "{{title}} 資料列",
+        "addDrop": "新增掉落",
+        "removeDrop": "移除掉落 {{n}}",
+        "reorderDrop": "拖曳或按 ↑/↓ 重新排序掉落 {{n}}",
+        "duplicateDrop": "複製掉落",
+        "dropLabel": "掉落 #{{n}}",
+        "fields": {
+          "item": "物品",
+          "reference": "參照",
+          "chance": "機率（%）",
+          "minCount": "最小",
+          "maxCount": "最大",
+          "questRequired": "任務需求",
+          "lootMode": "拾取模式",
+          "groupId": "群組 ID",
+          "comment": "備註",
+          "commentPlaceholder": "選填備註…"
+        },
+        "lootModes": {
+          "dialogDescription": "此物品可掉落的戰鬥模式位元遮罩（若在多種模式下皆會掉落，請組合旗標）。",
+          "default": {
+            "label": "預設（LOOT_MODE_DEFAULT）",
+            "description": "在任何標準戰鬥中皆會生效的一般掉落。"
+          },
+          "hardMode1": {
+            "label": "困難模式 1（LOOT_MODE_HARD_MODE_1）",
+            "description": "在困難模式第 1 階生效（例如奧杜亞 1 塔或撒爾薩里安 1 龍）。"
+          },
+          "hardMode2": {
+            "label": "困難模式 2（LOOT_MODE_HARD_MODE_2）",
+            "description": "在困難模式第 2 階生效（例如 2 塔或 2 龍）。"
+          },
+          "hardMode3": {
+            "label": "困難模式 3（LOOT_MODE_HARD_MODE_3）",
+            "description": "在困難模式第 3 階生效（例如 3 塔或 3 龍）。"
+          },
+          "hardMode4": {
+            "label": "困難模式 4（LOOT_MODE_HARD_MODE_4）",
+            "description": "在困難模式第 4 階生效（例如奧杜亞 4 塔）。"
+          },
+          "junkFish": {
+            "label": "釣魚垃圾（LOOT_MODE_JUNK_FISH）",
+            "description": "釣魚技能過低時釣到的垃圾物品。"
+          }
+        }
+      },
+      "modelInfo": {
+        "invalidTitle": "無效的模型資訊",
+        "description": "全域模型資料（BoundingRadius/CombatReach/Gender）· 儲存於 creature_model_info。此列會影響所有使用此 DisplayID 的生物。",
+        "displayIdPlaceholder": "例如：3059",
+        "loading": "正在載入 creature_model_info…",
+        "loadError": "載入 creature_model_info 失敗",
+        "fields": {
+          "boundingRadius": "Bounding Radius",
+          "combatReach": "Combat Reach",
+          "gender": "Gender",
+          "displayIdOtherGender": "Display ID (Other Gender)"
+        }
+      },
+      "movement": {
+        "description": "移動能力（地面／游泳／飛行／巡邏）· 儲存於 creature_template_movement（在交易中執行 DELETE + INSERT）。",
+        "tableLabel": "creature_template_movement 資料列"
+      },
+      "reputation": {
+        "description": "擊殺此生物時獲得的聲望 · 儲存於 creature_onkill_reputation（在交易中執行 DELETE + INSERT）。",
+        "tableLabel": "creature_onkill_reputation 資料列"
+      },
+      "script": {
+        "title": "腳本",
+        "subtitle_one": "由表單產生的 SQL · {{count}} 項待處理變更",
+        "subtitle_other": "由表單產生的 SQL · {{count}} 項待處理變更",
+        "copyButton": "將腳本複製到剪貼簿"
+      },
+      "spawnGroup": {
+        "spawns": "生成點",
+        "addon": "生成附加資料",
+        "formations": "隊形"
+      },
+      "spawn": {
+        "description": "此生物的生成點 · 儲存於 creature（在交易中執行 DELETE + INSERT）。",
+        "emptyMessage": "此生物沒有生成點。請使用「新增列」。",
+        "tableLabel": "creature 資料列"
+      },
+      "spellclickVehicle": {
+        "emptyTitle": "請選擇一個生物以編輯 SpellClick 與載具附件。",
+        "emptyDesc": "npc_spellclick_spells 與 vehicle_template_accessory 資料表關聯至生物的 entry。",
+        "loading": "正在載入 {{spellclickTable}} 與 {{vehicleTable}}…",
+        "loadError": "載入 spellclick 與載具失敗",
+        "spellclickDesc": "右鍵點擊 NPC 時觸發的法術（騎乘載具、任務治療、傳送與增益效果）。",
+        "addSpellclick": "新增 spellclick",
+        "refreshAria": "重新載入 SpellClick 與載具",
+        "missingFlagBefore": "尚未在",
+        "missingFlagMiddle": "旗標（bit 24）中設定於「範本」分頁的",
+        "missingFlagAfter": "；請啟用該旗標以便 NPC 在遊戲中接受綠色點擊。",
+        "noSpellclick": "尚未在下列資料表設定任何法術：",
+        "duplicateSpellclickAria": "複製 spellclick 列",
+        "removeSpellclickAria": "移除 spellclick 列",
+        "invalidSpellclick": "請在以下列輸入有效的 {{column}}（> 0）：{{rows}}。",
+        "vehicleDesc": "自動生成於此載具生物座位（seat_id）中的乘客與砲塔。",
+        "addAccessory": "新增附件",
+        "missingVehicleBefore": "於「範本」分頁中為",
+        "missingVehicleAfter": "。請設定有效的載具 ID 以在世界中啟用座位。",
+        "noAccessories": "尚未在下列資料表設定任何附件：",
+        "descriptionPlaceholder": "例如：砲塔砲手（座位 0）",
+        "duplicateAccessoryAria": "複製載具附件",
+        "removeAccessoryAria": "移除載具附件",
+        "invalidVehicle": "請在以下列輸入有效的 {{column}}（> 0）與有效的 seat_id：{{rows}}。"
+      },
+      "templateAddon": {
+        "description": "額外範本資料（路徑、坐騎、bytes、光環）· 儲存於 creature_template_addon（在交易中執行 DELETE + INSERT）。",
+        "tableLabel": "creature_template_addon 資料列"
+      },
+      "text": {
+        "description": "生物對話（供 SmartAI 使用）· 儲存於 creature_text（在交易中執行 DELETE + INSERT）。",
+        "emptyMessage": "此生物在 creature_text 中沒有對話文字。請使用「新增列」。",
+        "tableLabel": "creature_text 資料列"
+      },
+      "trainer": {
+        "legacyDesc": "此訓練師教授的法術清單 · 儲存於 npc_trainer（在交易中執行 DELETE + INSERT）。負數 SpellID 代表參照訓練師範本。",
+        "legacyEmpty": "此生物在 npc_trainer 中沒有設定法術。請使用「新增列」。",
+        "legacyTableLabel": "npc_trainer 資料列",
+        "invalidId": "無效的 TrainerId",
+        "emptyTitle": "請選擇已儲存的生物以編輯訓練師。",
+        "emptyDesc": "未儲存的複製記錄沒有資料庫資料列。",
+        "description": "為生物指派訓練師（trainer.Id）— AC/TC · 儲存於 creature_default_trainer（DELETE + INSERT）。",
+        "loading": "正在載入 creature_default_trainer…",
+        "loadError": "載入 creature_default_trainer 失敗",
+        "aboutAria": "關於 TrainerId",
+        "aboutHeading": "關於 TrainerId",
+        "knownTitle": "訓練師 {{id}} — {{label}}",
+        "noneAssigned": "未指派訓練師",
+        "unknownTitle": "TrainerId {{id}} — 非已知的經典訓練師",
+        "knownDesc": "這是內建內容中的經典訓練師之一 — 此生物將擔任{{label}}訓練師。",
+        "unknownDesc": "若您的資料庫在 `trainer` / `trainer_spell`（AC/TC）中定義了自訂訓練師，亦可接受下方清單以外的數值。若缺少這些資料表，伺服器將無法解析此訓練師的法術清單。",
+        "classicExamples": "經典範例：1 戰士 · 3 聖騎士 · 7 獵人 · 9 盜賊 · 11 牧師 · 13 死亡騎士 · 14 薩滿 · 16 法師 · 31 術士 · 33 德魯伊 · 36 騎術與飛行。",
+        "placeholder": "例如：16",
+        "noTrainerStatus": "未指派訓練師",
+        "commonValuesHelp": "常見數值：1 — 戰士 · 3 — 聖騎士 · 7 — 獵人 · 9 — 盜賊 · 11 — 牧師 · 13 — 死亡騎士 · 14 — 薩滿 · 16 — 法師 · 31 — 術士 · 33 — 德魯伊 · 36 — 騎術與飛行。留空以移除指派。完整的訓練師資料表位於 `trainer`。",
+        "idLabel": "Trainer ID"
+      },
+      "vendor": {
+        "description": "此生物販售的物品 · 儲存於 npc_vendor（在交易中執行 DELETE + INSERT）。",
+        "emptyMessage": "此生物在 npc_vendor 中沒有物品。請使用「新增列」。",
+        "tableLabel": "npc_vendor 資料列",
+        "itemConditionsLabel": "個別物品條件（SourceType 23）：",
+        "itemConditionsButton": "物品 #{{id}} 條件"
+      },
+      "repeatable": {
+        "duplicate": "複製",
+        "removeItem": "移除 #{{n}}",
+        "reorderItem": "拖曳或按 ↑/↓ 重新排序 #{{n}}",
+        "text": {
+          "add": "新增對話",
+          "cardLabel": "對話 #{{n}}",
+          "fields": {
+            "groupId": "群組",
+            "id": "ID",
+            "type": "類型",
+            "text": "文字",
+            "textPlaceholder": "生物對話…",
+            "language": "語言",
+            "probability": "機率（%）",
+            "emote": "表情動作",
+            "duration": "持續時間（毫秒）",
+            "sound": "音效（ID）",
+            "broadcastTextId": "Broadcast Text ID",
+            "textRange": "範圍",
+            "comment": "備註",
+            "commentPlaceholder": "選填備註…"
+          }
+        },
+        "spawn": {
+          "add": "新增生成點",
+          "cardLabel": "生成點 #{{n}}",
+          "fields": {
+            "guid": "GUID",
+            "map": "地圖",
+            "zoneId": "區域",
+            "areaId": "地區",
+            "equipmentId": "裝備 ID",
+            "posX": "Pos X",
+            "posY": "Pos Y",
+            "posZ": "Pos Z",
+            "orientation": "朝向",
+            "respawn": "重生時間（秒）",
+            "waypoint": "路徑點",
+            "curHealth": "目前生命值",
+            "curMana": "目前法力",
+            "movementType": "移動類型",
+            "scriptName": "ScriptName"
+          }
+        },
+        "addon": {
+          "add": "新增附加資料",
+          "addTemplate": "設定範本附加資料",
+          "cardLabel": "附加資料 #{{n}}",
+          "templateCardLabel": "範本附加資料",
+          "fields": {
+            "guid": "GUID（生成點）",
+            "pathId": "路徑（path_id）",
+            "mount": "坐騎（DisplayID）",
+            "mountCreatureId": "Mount Creature ID",
+            "standState": "Stand State",
+            "animTier": "Animation Tier",
+            "visFlags": "Visibility Flags",
+            "sheathState": "Sheath State",
+            "pvpFlags": "PvP Flags",
+            "bytes1": "Bytes1",
+            "bytes2": "Bytes2",
+            "emote": "表情動作",
+            "visRange": "可視距離",
+            "auras": "光環",
+            "aurasPlaceholder": "以空格分隔的法術 ID（例如：12345 67890）"
+          }
+        },
+        "vendor": {
+          "add": "新增販售物品",
+          "cardLabel": "物品 #{{n}}",
+          "fields": {
+            "slot": "欄位",
+            "item": "物品",
+            "maxCount": "最大庫存",
+            "incrTime": "補貨時間（秒）",
+            "extendedCost": "額外花費",
+            "type": "類型"
+          }
+        },
+        "equip": {
+          "add": "新增裝備組",
+          "cardLabel": "裝備組 #{{n}}",
+          "fields": {
+            "id": "裝備組 ID",
+            "mainHand": "主手（ItemID1）",
+            "offHand": "副手（ItemID2）",
+            "ranged": "遠程（ItemID3）",
+            "verifiedBuild": "VerifiedBuild"
+          }
+        },
+        "movement": {
+          "add": "設定移動能力",
+          "cardLabel": "移動",
+          "fields": {
+            "ground": "地面",
+            "swim": "游泳",
+            "flight": "飛行",
+            "rooted": "定身",
+            "chase": "追逐",
+            "random": "隨機",
+            "pauseTimer": "互動暫停（毫秒）"
+          }
+        },
+        "reputation": {
+          "add": "設定擊殺聲望",
+          "cardLabel": "擊殺聲望",
+          "fields": {
+            "faction1": "陣營 1",
+            "value1": "數值 1",
+            "maxStanding1": "最高聲望 1",
+            "isTeamAward1": "隊伍獎勵 1",
+            "faction2": "陣營 2",
+            "value2": "數值 2",
+            "maxStanding2": "最高聲望 2",
+            "isTeamAward2": "隊伍獎勵 2",
+            "teamDependent": "依陣營區分"
+          }
+        },
+        "model": {
+          "add": "新增模型",
+          "cardLabel": "模型 #{{n}}",
+          "fields": {
+            "idx": "索引（Idx）",
+            "displayId": "DisplayID",
+            "scale": "縮放",
+            "probability": "權重機率",
+            "verifiedBuild": "VerifiedBuild"
+          }
+        }
+      }
+    }
+  },
+  "extendedCost": {
+    "openPicker": "選擇 ExtendedCost（DBC）",
+    "pickerTitle": "ItemExtendedCost · Build {{build}}",
+    "searchPlaceholder": "依 ID、物品或貨幣搜尋…",
+    "clear": "清除（0）",
+    "loading": "正在載入 ItemExtendedCost…",
+    "unavailable": "找不到 Build {{build}} 的 item-extended-cost.dat。請在「設定 → 資源」中匯入 DBC 資源包。",
+    "noResults": "找不到符合此搜尋的 ExtendedCost。",
+    "honor": "{{count}} 榮譽",
+    "arena": "{{count}} 競技場點數",
+    "rating": "積分 {{rating}}+",
+    "none": "無",
+    "useCustomId": "使用 ID #{{id}}",
+    "filters": {
+      "all": "全部",
+      "items": "物品",
+      "honor": "榮譽",
+      "arena": "競技場",
+      "currencies": "貨幣"
+    }
+  },
+  "questEditor": {
+    "repeatable": {
+      "requiredItems": {
+        "title": "需求物品",
+        "add": "新增需求物品"
+      },
+      "itemDrops": {
+        "title": "掉落物品",
+        "add": "新增掉落物品"
+      },
+      "rewardItems": {
+        "title": "獎勵物品",
+        "add": "新增獎勵物品"
+      },
+      "rewardChoiceItems": {
+        "title": "可選獎勵物品",
+        "add": "新增可選物品"
+      },
+      "requiredNpcOrGo": {
+        "title": "需求生物／遊戲物件",
+        "add": "新增生物或遊戲物件"
+      },
+      "rewardFactions": {
+        "title": "獎勵聲望陣營",
+        "add": "新增獎勵陣營"
+      }
+    },
+    "sections": {
+      "basic": "基礎",
+      "flags": "旗標與任務鏈",
+      "texts": "文字",
+      "objectives": "目標",
+      "rewards": "獎勵"
+    },
+    "tabs": {
+      "Template": "範本",
+      "Objectives": "目標",
+      "Dialogue & Addon": "對話與附加資料",
+      "Locales Quest": "任務本地化",
+      "Starters & Enders": "起始與結束",
+      "POI": "POI",
+      "SmartAI": "SmartAI",
+      "Query": "查詢"
+    },
+    "meta": {
+      "type": "類型",
+      "minLevel": "最低等級",
+      "rewardMoney": "獎勵金幣"
+    },
+    "conditions": "條件"
+  },
+  "factionField": {
+    "selectLabel": "選擇陣營",
+    "none": "無（0）",
+    "searchPlaceholder": "依名稱或 ID 搜尋陣營…",
+    "useCustomId": "使用陣營 #{{id}}",
+    "noResults": "找不到陣營。"
+  },
+  "gameObjectEditor": {
+    "data": {
+      "description": "下方顯示的資料欄位會依據所選的遊戲物件類型自動調整（例如：寶箱在 Data0–Data2 中使用 LockID 與 LootID）。",
+      "showUnused": "顯示 {{count}} 個未使用的 Data 欄位",
+      "hideUnused": "隱藏 {{count}} 個未使用的 Data 欄位"
+    }
+  },
+  "creatureEditor": {
+    "repeatable": {
+      "questItems": {
+        "add": "新增任務物品"
+      }
+    },
+    "sections": {
+      "basic": "基礎",
+      "classification": "分類",
+      "loot": "掉落",
+      "resistance": "抗性",
+      "questItems": "任務物品",
+      "flags": "旗標",
+      "modifiers": "修正係數",
+      "behaviour": "行為與腳本",
+      "trainer": "訓練師",
+      "spells": "法術"
+    },
+    "tabs": {
+      "Template": "範本",
+      "Addon": "附加資料",
+      "Model": "模型",
+      "Model Info": "模型資訊",
+      "Movement": "移動",
+      "Reputation": "聲望",
+      "Equip": "裝備",
+      "Vendor": "商人",
+      "Trainer": "訓練師",
+      "Loot": "掉落",
+      "Spawn": "重生點",
+      "Involved in": "關聯項目",
+      "Locales": "本地化",
+      "Text": "文字",
+      "SpellClick / Vehicle": "法術點擊 / 載具",
+      "Query": "查詢"
+    },
+    "meta": {
+      "subname": "副標題",
+      "level": "等級",
+      "aiName": "AIName"
+    }
+  },
+  "moneyField": {
+    "gold": "金",
+    "silver": "銀",
+    "copper": "銅",
+    "rawCopper": "總計（銅）",
+    "clear": "清除（0）",
+    "negative": "負數（−）",
+    "positive": "正數（+）"
+  },
+  "aiChat": {
+    "button": "AI Chat",
+    "title": "AI Assistant",
+    "assistantName": "Assistant",
+    "providerLabel": "Provider",
+    "configureProviderHint": "No AI provider configured yet. Add a local CLI or API key in Settings -> AI Models.",
+    "openSettings": "Open AI Settings",
+    "clearChat": "Clear conversation",
+    "emptyTitle": "Ask or request changes to this record",
+    "emptyDescription": "You can ask questions about fields or ask the AI to edit, rebalance, or rewrite values. Proposed changes are shown as a diff before applying.",
+    "inputPlaceholder": "Ask something or describe the changes you want...",
+    "inputHint": "Enter to send · Shift+Enter for new line",
+    "send": "Send",
+    "thinking": "Thinking...",
+    "noProvider": "Select or configure an AI provider first.",
+    "beforePreview": "Before",
+    "afterPreview": "After (Preview)",
+    "fieldChanges": "Proposed changes ({{count}})",
+    "applySelected": "Apply ({{count}})",
+    "appliedBadge": "Applied",
+    "appliedChanges": "Applied {{count}} AI field changes to the form.",
+    "suggestions": {
+      "item": {
+        "0": "Explain the current stats and flags of this item",
+        "1": "Improve the name and flavor description",
+        "2": "Adjust stats and item level cleanly"
+      },
+      "creature": {
+        "0": "Explain this creature flags and combat modifiers",
+        "1": "Turn this NPC into a tougher dungeon boss",
+        "2": "Improve name and subname for lore consistency"
+      },
+      "gameobject": {
+        "0": "Explain this GameObject type and data fields",
+        "1": "Rename and adjust object scale",
+        "2": "Suggest appropriate caption and icon"
+      },
+      "quest": {
+        "0": "Rewrite the quest title and description with richer lore",
+        "1": "Review level, rewards, and flags for consistency",
+        "2": "Make the objective log description clearer"
+      },
+      "gossip": {
+        "0": "Search gossip menus by text or ID",
+        "1": "Create dialogue options (vendor, teleport, submenu) for this menu",
+        "2": "Write more immersive NPC dialogue text"
+      },
+      "waypoints": {
+        "0": "Search a waypoint path by PathID or comment",
+        "1": "Explain move_type, delay, and orientation fields",
+        "2": "Generate SQL for a patrol path with delays"
+      },
+      "conditions": {
+        "0": "Search conditions by SourceType or Entry",
+        "1": "Create a condition requiring a completed quest and minimum level",
+        "2": "Explain how ElseGroup and NegativeCondition work"
+      },
+      "smartai": {
+        "0": "解釋此 SmartAI 腳本的事件、動作和目標",
+        "1": "建立一個包含台詞與法術的戰鬥 SmartAI 腳本",
+        "2": "檢查註解與參數以避免錯誤"
+      }
+    },
+    "noRecordSelected": "No record open (ask AI to search)",
+    "searchingDb": "Searching database...",
+    "openedRecord": "Opened record #{{id}} in editor",
+    "noSearchResults": "No matching records found in database.",
+    "searchResultsLabel": "Found ({{count}}) — click to open:",
+    "entityLabels": {
+      "item": "Item",
+      "creature": "Creature",
+      "gameobject": "GameObject",
+      "quest": "Quest",
+      "gossip": "Gossip",
+      "waypoints": "Waypoints",
+      "conditions": "Conditions",
+      "smartai": "SmartAI"
+    },
+    "proposedSql": "Proposed SQL ({{count}})",
+    "executedBadge": "Executed",
+    "copySql": "Copy SQL",
+    "executeSql": "Execute SQL"
+  },
+  "gameobjectEditor": {
+    "sections": {
+      "basic": "基礎",
+      "cast": "施法與腳本",
+      "addon": "附加資料與任務物品",
+      "data": "物件資料"
+    },
+    "tabs": {
+      "Template": "範本",
+      "Template Addon": "範本附加資料",
+      "Locales": "本地化",
+      "Quest Starter": "任務起始",
+      "Quest Ender": "任務結束",
+      "Loot": "掉落",
+      "Spawn": "重生點",
+      "Involved in": "關聯項目",
+      "SmartAI": "SmartAI",
+      "Query": "查詢"
+    },
+    "meta": {
+      "type": "類型",
+      "displayId": "DisplayID",
+      "size": "縮放大小",
+      "iconName": "圖示名稱"
+    },
+    "loot": {
+      "title": "物件掉落",
+      "description": "寶箱、採集點與釣魚點掉落（gameobject_loot_template · 寶箱 Data1 或物件 entry）。"
+    }
+  },
+  "smartAiUi": {
+    "refresh": "重新整理 SmartAI 清單",
+    "searchPlaceholder": "搜尋 entry、-GUID 或註解...",
+    "searchLabel": "搜尋 SmartAI 腳本",
+    "eventId": "Event ID",
+    "eventIdFilter": "依 Event ID 篩選",
+    "actionId": "Action ID",
+    "actionIdFilter": "依 Action ID 篩選",
+    "sourceTypeLabel": "SmartAI 來源類型",
+    "entryOrGuid": "Entry 或 -GUID",
+    "entryOrGuidLabel": "腳本 Entry 或 GUID",
+    "title": "SmartAI 瀏覽器",
+    "openCreateScript": "開啟 / 建立腳本",
+    "open": "開啟",
+    "connectHint": "連線至資料庫以列出 smart_scripts。",
+    "loading": "正在載入腳本…",
+    "empty": "目前篩選條件下找不到腳本。",
+    "stepSingular": "步",
+    "stepPlural": "步",
+    "editorTitle": "SmartAI 編輯器",
+    "backTo": "返回 {{type}} #{{entry}}",
+    "goTo": "前往 {{target}}",
+    "creatures": "生物",
+    "gameobjects": "遊戲物件",
+    "emptyTitle": "在左側選擇腳本或輸入 Entry / -GUID。",
+    "emptyDesc": "可在此統一編輯生物 (0)、遊戲物件 (1)、區域觸發器 (2) 與定時動作清單 (9)。"
+  },
+  "conditionsUi": {
+    "refresh": "重新載入條件",
+    "filterSourceType": "依 SourceType 篩選",
+    "searchPlaceholder": "搜尋 ID、群組、註解…",
+    "searchLabel": "搜尋條件",
+    "conditionTypePlaceholder": "篩選 ConditionType（如：8、9）…",
+    "conditionTypeLabel": "依 ConditionType 篩選",
+    "scopeSourceType": "範圍 SourceType",
+    "title": "條件",
+    "openCreateScope": "開啟 / 建立範圍",
+    "openScope": "開啟範圍",
+    "connectHint": "連線至資料庫以列出 {{table}} 記錄。",
+    "loading": "正在載入條件…",
+    "empty": "目前篩選條件下找不到條件。",
+    "ruleSingular": "條規則",
+    "rulePlural": "條規則",
+    "groupLabel": "群組",
+    "entryLabel": "Entry",
+    "idLabel": "ID"
+  },
+  "gossipUi": {
+    "refreshNpcText": "重新載入 npc_text 清單",
+    "searchNpcTextPlaceholder": "搜尋 ID 或文字…",
+    "searchNpcTextLabel": "搜尋 npc_text",
+    "openIdPlaceholder": "開啟 ID…",
+    "openNpcTextLabel": "依 ID 開啟 npc_text",
+    "refreshMenus": "重新載入選單",
+    "searchMenuPlaceholder": "搜尋 MenuID、文字或生物…",
+    "searchMenuLabel": "搜尋 gossip 選單",
+    "openMenuIdPlaceholder": "開啟 MenuID…",
+    "openMenuLabel": "直接開啟 MenuID",
+    "title": "對話與選單",
+    "menusTab": "選單與選項",
+    "npcTextTab": "NPC 文字 ({{table}})",
+    "broadcastTab": "廣播文字 ({{table}})",
+    "broadcastOff": "廣播文字（已停用）",
+    "new": "新增",
+    "open": "開啟",
+    "connectNpcText": "連線至資料庫以列出記錄。",
+    "loading": "正在載入…",
+    "emptyNpcText": "找不到文字。",
+    "emptyValue": "（空）",
+    "selectNpcTextHint": "在左側選擇 {{table}} 記錄或點擊「新增」。",
+    "connectMenus": "連線至資料庫以列出對話選單。",
+    "loadingMenus": "正在載入選單…",
+    "emptyMenus": "找不到選單。",
+    "backToMenu": "返回選單 #{{id}}",
+    "menuLabel": "選單 #{{id}}"
+  },
+  "waypointsUi": {
+    "refresh": "重新載入航點路徑",
+    "searchSpawnPlaceholder": "搜尋 PathID 或生物…",
+    "searchCommentPlaceholder": "搜尋 PathID 或註解…",
+    "searchLabel": "搜尋航點路徑",
+    "openPathPlaceholder": "開啟 PathID…",
+    "openPathLabel": "直接開啟 PathID",
+    "title": "航點與路徑",
+    "spawnPaths": "重生路徑 ({{table}})",
+    "smartPaths": "SmartAI 路徑 ({{table}})",
+    "new": "新增",
+    "open": "開啟",
+    "connectHint": "連線至資料庫以列出路徑。",
+    "loading": "正在載入路徑…",
+    "empty": "找不到路徑。",
+    "pathLabel": "路徑 #{{id}}",
+    "pointsRefs": "{{points}} 點 · {{refs}} 參照"
+  },
+  "trainerTab": {
+    "spellId": "Spell ID",
+    "moneyCost": "Money Cost",
+    "reqLevel": "Required Level",
+    "reqSkillLine": "Required Skill Line",
+    "reqSkillRank": "Required Skill Rank"
+  },
+  "questLocaleTab": {
+    "title": "Title",
+    "details": "Details",
+    "objectives": "Objectives",
+    "endText": "End Text",
+    "completedText": "Completed Text",
+    "rewardText": "Reward Text",
+    "completionText": "Completion Text"
+  },
+  "smartAiEditor": {
+    "unsavedChanges": "Unsaved changes",
+    "ensureAiNameAria": "Ensure {{aiName}}",
+    "setAiName": "Set",
+    "openFullEditor": "Open in SmartAI Editor",
+    "loading": "Loading SmartAI scripts…",
+    "emptyTitle": "No scripts in smart_scripts for {{type}} #{{entry}}.",
+    "emptyDesc": "Add the first SmartAI step to configure events, actions, and targets.",
+    "addFirstStep": "Add SmartAI step",
+    "stepsCount": "Steps ({{count}})",
+    "newStep": "New step",
+    "duplicateStepAria": "Duplicate step #{{id}}",
+    "removeStepAria": "Remove step #{{id}}",
+    "editingStep": "Editing step #{{id}}",
+    "showAllParamsAria": "Show all parameters",
+    "showAllParams": "Show all params (1–6)",
+    "sectionControl": "Identification & Control",
+    "linkLabel": "Link (next ID)",
+    "phaseMask": "Phase Mask",
+    "chance": "Chance (%)",
+    "eventFlags": "Event Flags",
+    "comment": "Comment",
+    "commentPlaceholder": "Ex: Defias Pillager - On Aggro - Cast Fireball",
+    "generateComment": "Generate comment",
+    "sectionEvent": "Event (Trigger)",
+    "eventType": "Event Type",
+    "sectionAction": "Action",
+    "actionType": "Action Type",
+    "editActionList": "Edit ActionList #{{id}}",
+    "editWaypoint": "Edit Waypoint #{{id}}",
+    "conditionsStep": "Conditions (Step #{{id}})",
+    "sectionTarget": "Target",
+    "targetType": "Target Type",
+    "addRow": "Add row",
+    "pendingQueryHint": "Pending changes — open Query to review and execute",
+    "stepSingular": "step",
+    "stepPlural": "steps",
+    "nullTitle": "Select a {{type}} record to edit SmartAI.",
+    "nullDesc": "Unsaved records or entries without an ID have no scripts in smart_scripts.",
+    "sources": {
+      "0": "Creature scripts (entry > 0 for creature_template, or < 0 for spawn GUID).",
+      "1": "GameObject scripts (entry > 0 for gameobject_template, or < 0 for spawn GUID).",
+      "2": "Scripts triggered when entering/leaving AreaTriggers (linked via areatrigger_scripts).",
+      "9": "Reusable timed sequences invoked via CALL_TIMED_ACTIONLIST (80/87)."
+    }
+  }
+}

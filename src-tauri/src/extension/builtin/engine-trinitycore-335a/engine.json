@@ -1,0 +1,732 @@
+{
+  "specVersion": 1,
+  "id": "trinitycore-335a",
+  "label": "TrinityCore 3.3.5a (12340)",
+  "shortLabel": "TC 3.3.5a",
+  "description": "TrinityCore 3.3.5a branch",
+  "build": "12340",
+  "default": false,
+  "hasPreQuest": false,
+  "tables": {
+    "item_template": {
+      "verifiedColumn": "VerifiedBuild",
+      "scriptName": {
+        "mode": "column",
+        "expression": "`i`.`ScriptName`"
+      },
+      "scriptOnly": "`i`.`ScriptName` <> ''",
+      "selectColumns": [
+        "entry",
+        "class",
+        "subclass",
+        "name",
+        "displayid",
+        "Quality",
+        "InventoryType",
+        "ItemLevel",
+        "RequiredLevel",
+        "BuyCount",
+        "BuyPrice",
+        "SellPrice",
+        "Flags",
+        "FlagsExtra",
+        "bonding",
+        "Material",
+        "stackable",
+        "maxcount",
+        "ContainerSlots",
+        "itemset",
+        "RandomProperty",
+        "RandomSuffix",
+        "delay",
+        "RangedModRange",
+        "description",
+        "flagsCustom"
+      ],
+      "formDropKeys": [
+        "flags3",
+        "unk430_1",
+        "unk430_2",
+        "statscalingfactor",
+        "currencysubstitutionid",
+        "currencysubstitutioncount",
+        "id"
+      ],
+      "formDropPatterns": [
+        "^stat_unk[12]_[0-9]+$"
+      ],
+      "formAliases": {
+        "wdbverified": "verifiedbuild"
+      },
+      "writeExcludedKeys": [
+        "flags3",
+        "statscalingfactor",
+        "currencysubstitutionid",
+        "currencysubstitutioncount",
+        "unk430_1",
+        "unk430_2",
+        "stat_unk1_1",
+        "stat_unk2_1",
+        "stat_unk1_2",
+        "stat_unk2_2",
+        "stat_unk1_3",
+        "stat_unk2_3",
+        "stat_unk1_4",
+        "stat_unk2_4",
+        "stat_unk1_5",
+        "stat_unk2_5",
+        "stat_unk1_6",
+        "stat_unk2_6",
+        "stat_unk1_7",
+        "stat_unk2_7",
+        "stat_unk1_8",
+        "stat_unk2_8",
+        "stat_unk1_9",
+        "stat_unk2_9",
+        "stat_unk1_10",
+        "stat_unk2_10"
+      ]
+    },
+    "quest_template": {
+      "verifiedColumn": "VerifiedBuild",
+      "listing": {
+        "id": "ID",
+        "logTitle": "LogTitle",
+        "questLevel": "QuestLevel",
+        "minLevel": "MinLevel",
+        "questType": "QuestType",
+        "sortId": "QuestSortID",
+        "rewardMoney": "RewardMoney",
+        "nextQuest": "RewardNextQuest"
+      },
+      "formAliases": {
+        "wdbverified": "verifiedbuild"
+      },
+      "formDropKeys": [],
+      "formObjectiveTextPattern": null,
+      "writeExcludedKeys": [
+        "zoneorsort",
+        "exclusivegroup",
+        "prequestid",
+        "prevquestid",
+        "nextquestid",
+        "rewardmoneydifficulty",
+        "specialflags"
+      ],
+      "writeAliases": {
+        "prequestid": "PrevQuestId",
+        "prevquestid": "PrevQuestId",
+        "nextquestid": "NextQuestId"
+      }
+    },
+    "creature_template": {
+      "verifiedColumn": "VerifiedBuild",
+      "faction": "single",
+      "scriptName": {
+        "mode": "column",
+        "expression": "`i`.`ScriptName`"
+      },
+      "scriptOnly": "`i`.`ScriptName` IS NOT NULL AND `i`.`ScriptName` <> ''",
+      "aiOnly": "`i`.`AIName` IS NOT NULL AND `i`.`AIName` <> ''",
+      "selectColumns": [
+        "entry",
+        "name",
+        "subname",
+        "minlevel",
+        "maxlevel",
+        "faction",
+        "type",
+        "rank",
+        "family",
+        "type_flags",
+        "unit_class",
+        "unit_flags",
+        "unit_flags2",
+        "dynamicflags",
+        "lootid",
+        "pickpocketloot",
+        "skinloot",
+        "petspelldataid",
+        "vehicleid",
+        "iconname",
+        "gossip_menu_id",
+        "npcflag",
+        "mingold",
+        "maxgold",
+        "ainame",
+        "movementtype",
+        "hoverheight",
+        "racialleader",
+        "movementid",
+        "regenhealth",
+        "flags_extra",
+        "scriptname",
+        "exp",
+        "difficulty_entry_1",
+        "difficulty_entry_2",
+        "difficulty_entry_3",
+        "killcredit1",
+        "killcredit2",
+        "modelid1",
+        "modelid2",
+        "modelid3",
+        "modelid4",
+        "scale"
+      ],
+      "formAliases": {
+        "wdbverified": "verifiedbuild"
+      },
+      "writeExcludedKeys": [
+        "faction_a",
+        "faction_h",
+        "exp_unk",
+        "mindmg",
+        "maxdmg",
+        "attackpower",
+        "dmg_multiplier",
+        "trainer_type",
+        "trainer_class",
+        "trainer_race",
+        "trainer_spell",
+        "minrangedmg",
+        "maxrangedmg",
+        "rangedattackpower",
+        "type_flags2",
+        "resistance1",
+        "resistance2",
+        "resistance3",
+        "resistance4",
+        "resistance5",
+        "resistance6",
+        "spell1",
+        "spell2",
+        "spell3",
+        "spell4",
+        "spell5",
+        "spell6",
+        "spell7",
+        "spell8",
+        "inhabit_type",
+        "health_mod",
+        "mana_mod",
+        "mana_mod_extra",
+        "armor_mod",
+        "questitem1",
+        "questitem2",
+        "questitem3",
+        "questitem4",
+        "questitem5",
+        "questitem6",
+        "speed_swim",
+        "speed_flight",
+        "detection_range",
+        "creatureimmunitiesid"
+      ]
+    },
+    "gameobject_template": {
+      "verifiedColumn": "VerifiedBuild",
+      "listing": {
+        "entry": "entry",
+        "name": "name",
+        "type": "type",
+        "displayId": "displayId",
+        "size": "size",
+        "aiName": "AIName",
+        "scriptName": "ScriptName"
+      },
+      "scriptName": {
+        "mode": "column",
+        "expression": "`i`.`ScriptName`"
+      },
+      "scriptOnly": "`i`.`ScriptName` IS NOT NULL AND `i`.`ScriptName` <> ''",
+      "formAliases": {
+        "wdbverified": "verifiedbuild"
+      },
+      "writeExcludedKeys": [
+        "faction",
+        "flags",
+        "questitem1",
+        "questitem2",
+        "questitem3",
+        "questitem4",
+        "questitem5",
+        "questitem6",
+        "unkint32",
+        "data24",
+        "data25",
+        "data26",
+        "data27",
+        "data28",
+        "data29",
+        "data30",
+        "data31"
+      ]
+    },
+    "item_enchantment_template": {
+      "tableName": "item_enchantment_template",
+      "entryColumn": "entry",
+      "enchColumn": "ench",
+      "chanceColumn": "chance"
+    },
+    "creature": {
+      "table": "creature",
+      "entryColumn": "id",
+      "hasDifficultySlots": false
+    },
+    "quest_poi": {
+      "table": "quest_poi",
+      "questIdColumn": "QuestID",
+      "idColumn": "id",
+      "objectiveIndexColumn": "ObjectiveIndex",
+      "mapIdColumn": "MapID",
+      "worldMapAreaIdColumn": "WorldMapAreaId",
+      "floorColumn": "Floor",
+      "priorityColumn": "Priority",
+      "flagsColumn": "Flags",
+      "verifiedColumn": "VerifiedBuild"
+    },
+    "quest_poi_points": {
+      "table": "quest_poi_points",
+      "questIdColumn": "QuestID",
+      "poiIdColumn": "Idx1",
+      "pointIndexColumn": "Idx2",
+      "xColumn": "X",
+      "yColumn": "Y",
+      "verifiedColumn": "VerifiedBuild"
+    },
+    "gossip_menu": {
+      "table": "gossip_menu",
+      "menuIdColumn": "MenuID",
+      "textIdColumn": "TextID",
+      "verifiedColumn": "VerifiedBuild"
+    },
+    "gossip_menu_option": {
+      "table": "gossip_menu_option",
+      "menuIdColumn": "MenuID",
+      "optionIdColumn": "OptionID",
+      "optionIconColumn": "OptionIcon",
+      "optionTextColumn": "OptionText",
+      "optionBroadcastTextIdColumn": "OptionBroadcastTextID",
+      "optionTypeColumn": "OptionType",
+      "optionNpcFlagColumn": "OptionNpcFlag",
+      "actionMenuIdColumn": "ActionMenuID",
+      "actionPoiIdColumn": "ActionPoiID",
+      "boxCodedColumn": "BoxCoded",
+      "boxMoneyColumn": "BoxMoney",
+      "boxTextColumn": "BoxText",
+      "boxBroadcastTextIdColumn": "BoxBroadcastTextID",
+      "verifiedColumn": "VerifiedBuild"
+    },
+    "npc_text": {
+      "table": "npc_text",
+      "idColumn": "ID",
+      "textPrefix": "text",
+      "probabilityPrefix": "Probability",
+      "broadcastTextIdPrefix": "BroadcastTextID",
+      "languagePrefix": "lang",
+      "verifiedColumn": "VerifiedBuild",
+      "slotCount": 8
+    },
+    "broadcast_text": {
+      "table": "broadcast_text",
+      "idColumn": "ID",
+      "languageIdColumn": "LanguageID",
+      "maleTextColumn": "Text",
+      "femaleTextColumn": "Text1",
+      "emoteId1Column": "EmoteID1",
+      "emoteDelay1Column": "EmoteDelay1",
+      "emoteId2Column": "EmoteID2",
+      "emoteId3Column": "EmoteID3",
+      "emoteDelay2Column": "EmoteDelay2",
+      "emoteDelay3Column": "EmoteDelay3",
+      "emotesIdColumn": "EmotesID",
+      "soundEntriesIdColumn": "SoundEntriesID",
+      "flagsColumn": "Flags",
+      "verifiedColumn": "VerifiedBuild"
+    },
+    "npc_spellclick_spells": {
+      "table": "npc_spellclick_spells",
+      "npcEntryColumn": "npc_entry",
+      "spellIdColumn": "spell_id",
+      "castFlagsColumn": "cast_flags",
+      "userTypeColumn": "user_type",
+      "verifiedColumn": null
+    },
+    "vehicle_template_accessory": {
+      "table": "vehicle_template_accessory",
+      "entryColumn": "entry",
+      "accessoryEntryColumn": "accessory_entry",
+      "seatIdColumn": "seat_id",
+      "minionColumn": "minion",
+      "descriptionColumn": "description",
+      "summonTypeColumn": "summontype",
+      "summonTimerColumn": "summontimer",
+      "verifiedColumn": null
+    },
+    "waypoint_data": {
+      "table": "waypoint_data",
+      "idColumn": "id",
+      "pointColumn": "point",
+      "xColumn": "position_x",
+      "yColumn": "position_y",
+      "zColumn": "position_z",
+      "orientationColumn": "orientation",
+      "delayColumn": "delay",
+      "moveTypeColumn": "move_type",
+      "actionColumn": "action",
+      "actionChanceColumn": "action_chance",
+      "wpguidColumn": "wpguid"
+    },
+    "conditions": {
+      "table": "conditions",
+      "sourceTypeColumn": "SourceTypeOrReferenceId",
+      "sourceGroupColumn": "SourceGroup",
+      "sourceEntryColumn": "SourceEntry",
+      "sourceIdColumn": "SourceId",
+      "elseGroupColumn": "ElseGroup",
+      "conditionTypeColumn": "ConditionTypeOrReference",
+      "conditionTargetColumn": "ConditionTarget",
+      "value1Column": "ConditionValue1",
+      "value2Column": "ConditionValue2",
+      "value3Column": "ConditionValue3",
+      "negativeConditionColumn": "NegativeCondition",
+      "errorTypeColumn": "ErrorType",
+      "errorTextIdColumn": "ErrorTextId",
+      "scriptNameColumn": "ScriptName",
+      "commentColumn": "Comment",
+      "stringValue1Column": "ConditionStringValue1"
+    },
+    "quest_template_locale": {
+      "table": "quest_template_locale",
+      "titleColumn": "LogTitle",
+      "detailsColumn": "QuestDescription",
+      "objectivesColumn": "LogDescription",
+      "endTextColumn": "AreaDescription",
+      "completedTextColumn": "QuestCompletionLog",
+      "verifiedColumn": "VerifiedBuild"
+    }
+  },
+  "features": {
+    "spells": {
+      "table": "spell_dbc",
+      "idColumn": "ID",
+      "nameColumn": "Name_Lang_enUS",
+      "descriptionColumn": "Description_Lang_enUS"
+    },
+    "trainer": {
+      "mode": "default_trainer",
+      "table": "creature_default_trainer"
+    },
+    "questPoi": {
+      "supportsObjectiveSpawns": true
+    },
+    "broadcastText": {
+      "supported": true,
+      "table": "broadcast_text"
+    },
+    "gossip": {
+      "supportsSubMenus": true,
+      "supportsBroadcastText": true
+    },
+    "localesMode": "row",
+    "lootHasComment": true,
+    "vendorHasType": false,
+    "questDialogueInline": false,
+    "questObjectivesTable": false,
+    "questHasRewardBonusMoney": true,
+    "creatureModelMode": "inline",
+    "creatureEquipFormat": "modern",
+    "creatureAddonHasVisibility": true,
+    "creatureMovementTable": true,
+    "gameobjectInlineAddon": false,
+    "gameobjectDataFieldCount": 24,
+    "itemAddonTable": false,
+    "gameobjectSpawn": {
+      "hasZoneArea": true,
+      "hasScriptName": true,
+      "hasVerifiedBuild": true,
+      "respawnMode": "single",
+      "hasPhaseMask": true
+    },
+    "creatureSpawn": {
+      "hasZoneArea": true,
+      "hasScriptName": true,
+      "respawnMode": "single",
+      "hasEquipmentId": true,
+      "hasSpawnState": true,
+      "hasSpawnMask": true,
+      "hasPhaseMask": true,
+      "hasPhaseId": false,
+      "hasSpawnDist": false,
+      "hasWanderDistance": true,
+      "hasNpcFlags": true,
+      "hasModelId": true
+    }
+  },
+  "definitions": {
+    "bitmasks": {
+      "creatureFlagsExtra": {
+        "flags": [
+          {
+            "bit": 0,
+            "name": "INSTANCE_BIND",
+            "label": "Instance Bind"
+          },
+          {
+            "bit": 1,
+            "name": "CIVILIAN",
+            "label": "Civilian"
+          },
+          {
+            "bit": 2,
+            "name": "NO_PARRY",
+            "label": "No Parry"
+          },
+          {
+            "bit": 3,
+            "name": "NO_PARRY_HASTEN",
+            "label": "No Parry Hasten"
+          },
+          {
+            "bit": 4,
+            "name": "NO_BLOCK",
+            "label": "No Block"
+          },
+          {
+            "bit": 5,
+            "name": "NO_CRUSHING_BLOWS",
+            "label": "No Crushing Blows"
+          },
+          {
+            "bit": 6,
+            "name": "NO_XP",
+            "label": "No XP"
+          },
+          {
+            "bit": 7,
+            "name": "TRIGGER",
+            "label": "Trigger"
+          },
+          {
+            "bit": 8,
+            "name": "NO_TAUNT",
+            "label": "No Taunt"
+          },
+          {
+            "bit": 9,
+            "name": "NO_MOVE_FLAGS_UPDATE",
+            "label": "No Move Flags Update"
+          },
+          {
+            "bit": 10,
+            "name": "GHOST_VISIBILITY",
+            "label": "Ghost Visibility"
+          },
+          {
+            "bit": 11,
+            "name": "USE_OFFHAND_ATTACK",
+            "label": "Use Offhand Attack"
+          },
+          {
+            "bit": 12,
+            "name": "NO_SELL_VENDOR",
+            "label": "No Sell Vendor"
+          },
+          {
+            "bit": 13,
+            "name": "CANNOT_ENTER_COMBAT",
+            "label": "Cannot Enter Combat"
+          },
+          {
+            "bit": 14,
+            "name": "WORLDEVENT",
+            "label": "Worldevent"
+          },
+          {
+            "bit": 15,
+            "name": "GUARD",
+            "label": "Guard"
+          },
+          {
+            "bit": 16,
+            "name": "IGNORE_FEIGN_DEATH",
+            "label": "Ignore Feign Death"
+          },
+          {
+            "bit": 17,
+            "name": "NO_CRIT",
+            "label": "No Crit"
+          },
+          {
+            "bit": 18,
+            "name": "NO_SKILL_GAINS",
+            "label": "No Skill Gains"
+          },
+          {
+            "bit": 19,
+            "name": "OBEYS_TAUNT_DIMINISHING_RETURNS",
+            "label": "Obeys Taunt DR"
+          },
+          {
+            "bit": 20,
+            "name": "ALL_DIMINISH",
+            "label": "All Diminish"
+          },
+          {
+            "bit": 21,
+            "name": "NO_PLAYER_DAMAGE_REQ",
+            "label": "No Player Damage Req"
+          },
+          {
+            "bit": 22,
+            "name": "UNUSED_22",
+            "label": "Unused 22"
+          },
+          {
+            "bit": 23,
+            "name": "UNUSED_23",
+            "label": "Unused 23"
+          },
+          {
+            "bit": 24,
+            "name": "UNUSED_24",
+            "label": "Unused 24"
+          },
+          {
+            "bit": 25,
+            "name": "UNUSED_25",
+            "label": "Unused 25"
+          },
+          {
+            "bit": 26,
+            "name": "UNUSED_26",
+            "label": "Unused 26"
+          },
+          {
+            "bit": 27,
+            "name": "UNUSED_27",
+            "label": "Unused 27"
+          },
+          {
+            "bit": 28,
+            "name": "DUNGEON_BOSS",
+            "label": "Dungeon Boss"
+          },
+          {
+            "bit": 29,
+            "name": "IGNORE_PATHFINDING",
+            "label": "Ignore Pathfinding"
+          },
+          {
+            "bit": 30,
+            "name": "IMMUNITY_KNOCKBACK",
+            "label": "Immunity Knockback"
+          },
+          {
+            "bit": 31,
+            "name": "UNUSED_31",
+            "label": "Unused 31"
+          }
+        ]
+      },
+      "gameobjectFlags": {
+        "flags": [
+          {
+            "bit": 0,
+            "name": "IN_USE",
+            "label": "In Use"
+          },
+          {
+            "bit": 1,
+            "name": "LOCKED",
+            "label": "Locked"
+          },
+          {
+            "bit": 2,
+            "name": "INTERACT_COND",
+            "label": "Interact Condition"
+          },
+          {
+            "bit": 3,
+            "name": "TRANSPORT",
+            "label": "Transport"
+          },
+          {
+            "bit": 4,
+            "name": "NOT_SELECTABLE",
+            "label": "Not Selectable"
+          },
+          {
+            "bit": 5,
+            "name": "NODESPAWN",
+            "label": "No Despawn"
+          },
+          {
+            "bit": 6,
+            "name": "AI_OBSTACLE",
+            "label": "AI Obstacle"
+          },
+          {
+            "bit": 7,
+            "name": "FREEZE_ANIMATION",
+            "label": "Freeze Animation"
+          },
+          {
+            "bit": 9,
+            "name": "DAMAGED",
+            "label": "Damaged"
+          },
+          {
+            "bit": 10,
+            "name": "DESTROYED",
+            "label": "Destroyed"
+          }
+        ]
+      },
+      "smartEventFlags": {
+        "flags": [
+          {
+            "bit": 0,
+            "name": "NOT_REPEATABLE",
+            "label": "Not Repeatable"
+          },
+          {
+            "bit": 1,
+            "name": "DIFFICULTY_0",
+            "label": "Difficulty 0 (Unused)"
+          },
+          {
+            "bit": 2,
+            "name": "DIFFICULTY_1",
+            "label": "Difficulty 1 (Unused)"
+          },
+          {
+            "bit": 3,
+            "name": "DIFFICULTY_2",
+            "label": "Difficulty 2 (Unused)"
+          },
+          {
+            "bit": 4,
+            "name": "DIFFICULTY_3",
+            "label": "Difficulty 3 (Unused)"
+          },
+          {
+            "bit": 7,
+            "name": "DEBUG_ONLY",
+            "label": "Debug Only"
+          },
+          {
+            "bit": 8,
+            "name": "DONT_RESET",
+            "label": "Dont Reset"
+          },
+          {
+            "bit": 9,
+            "name": "WHILE_CHARMED",
+            "label": "While Charmed"
+          }
+        ]
+      }
+    }
+  }
+}

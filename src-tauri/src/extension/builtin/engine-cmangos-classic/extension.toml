@@ -1,0 +1,11 @@
+id = "rift.engine-cmangos-classic"
+publisher = "rift"
+verified = true
+name = "CMaNGOS Classic Engine"
+version = "0.0.1"
+description = "Suporte ao CMaNGOS Classic para o World of Warcraft 1.12.1 (build 5875)."
+kind = "engine"
+
+[[contributes.engines]]
+spec = "engine.json"
+engine = "cmangos-classic"

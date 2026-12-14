@@ -1,0 +1,11 @@
+id = "rift.engine-cmangos-tbc"
+publisher = "rift"
+verified = true
+name = "CMaNGOS TBC Engine"
+version = "0.0.1"
+description = "Suporte ao CMaNGOS TBC para o World of Warcraft 2.4.3 (build 8606)."
+kind = "engine"
+
+[[contributes.engines]]
+spec = "engine.json"
+engine = "cmangos-tbc"

@@ -1,0 +1,1 @@
+export { IconResources } from './IconResources'

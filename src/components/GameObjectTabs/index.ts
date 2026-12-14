@@ -1,0 +1,5 @@
+export { GOInvolvedInTabs } from './GOInvolvedInTabs'
+export { GOLocalesTab } from './GOLocalesTab'
+export { GOQuestAttachmentsTab } from './GOQuestAttachmentsTab'
+export { GOSpawnTab } from './GOSpawnTab'
+export { GOTemplateAddonTab } from './GOTemplateAddonTab'

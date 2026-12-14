@@ -1,0 +1,2548 @@
+{
+  "specVersion": 1,
+  "id": "skyfire-548",
+  "label": "SkyFire 5.4.8 (18414)",
+  "shortLabel": "SF 5.4.8",
+  "description": "ProjectSkyfire Mists of Pandaria",
+  "build": "18414",
+  "default": false,
+  "hasPreQuest": true,
+  "tables": {
+    "item_template": {
+      "verifiedColumn": "WDBVerified",
+      "scriptName": {
+        "mode": "join",
+        "join": " LEFT JOIN `item_script_names` `isn` ON `isn`.`Id` = `i`.`entry`",
+        "expression": "`isn`.`ScriptName`"
+      },
+      "scriptOnly": "`isn`.`ScriptName` IS NOT NULL AND `isn`.`ScriptName` <> ''",
+      "selectColumns": [
+        "entry",
+        "class",
+        "subclass",
+        "name",
+        "displayid",
+        "Quality",
+        "InventoryType",
+        "ItemLevel",
+        "RequiredLevel",
+        "BuyCount",
+        "BuyPrice",
+        "SellPrice",
+        "Flags",
+        "FlagsExtra",
+        "bonding",
+        "Material",
+        "stackable",
+        "maxcount",
+        "ContainerSlots",
+        "itemset",
+        "RandomProperty",
+        "RandomSuffix",
+        "delay",
+        "RangedModRange",
+        "description"
+      ],
+      "formDropKeys": [
+        "id"
+      ],
+      "formDropPatterns": [],
+      "formAliases": {
+        "wdbverified": "verifiedbuild"
+      },
+      "writeAliases": {
+        "flags3": "Flags3",
+        "statscalingfactor": "StatScalingFactor",
+        "currencysubstitutionid": "CurrencySubstitutionId",
+        "currencysubstitutioncount": "CurrencySubstitutionCount"
+      },
+      "writeExcludedKeys": [
+        "statscount",
+        "scalingstatvalue",
+        "dmg_min1",
+        "dmg_max1",
+        "dmg_type1",
+        "dmg_min2",
+        "dmg_max2",
+        "dmg_type2",
+        "armor",
+        "holy_res",
+        "fire_res",
+        "nature_res",
+        "frost_res",
+        "shadow_res",
+        "arcane_res",
+        "ammo_type",
+        "block",
+        "requireddisenchantskill",
+        "disenchantid",
+        "spellppmrate_1",
+        "spellppmrate_2",
+        "spellppmrate_3",
+        "spellppmrate_4",
+        "spellppmrate_5",
+        "minmoneyloot",
+        "maxmoneyloot",
+        "foodtype",
+        "flagscustom",
+        "maxdurability"
+      ]
+    },
+    "quest_template": {
+      "verifiedColumn": "WDBVerified",
+      "listing": {
+        "id": "Id",
+        "logTitle": "Title",
+        "questLevel": "Level",
+        "minLevel": "MinLevel",
+        "questType": "Type",
+        "sortId": "ZoneOrSort",
+        "rewardMoney": "RewardMoney",
+        "nextQuest": "NextQuestId"
+      },
+      "formAliases": {
+        "wdbverified": "verifiedbuild",
+        "title": "logtitle",
+        "level": "questlevel",
+        "type": "questtype",
+        "suggestedplayers": "suggestedgroupnum",
+        "sourceitemid": "startitem",
+        "limittime": "timeallowed",
+        "details": "questdescription",
+        "objectives": "logdescription",
+        "completedtext": "questcompletionlog",
+        "requiredraces": "allowableraces",
+        "requiredclasses": "allowableclasses",
+        "rewarditemid1": "rewarditem1",
+        "rewarditemid2": "rewarditem2",
+        "rewarditemid3": "rewarditem3",
+        "rewarditemid4": "rewarditem4",
+        "rewarditemcount1": "rewardamount1",
+        "rewarditemcount2": "rewardamount2",
+        "rewarditemcount3": "rewardamount3",
+        "rewarditemcount4": "rewardamount4",
+        "rewardchoiceitemcount1": "rewardchoiceitemquantity1",
+        "rewardchoiceitemcount2": "rewardchoiceitemquantity2",
+        "rewardchoiceitemcount3": "rewardchoiceitemquantity3",
+        "rewardchoiceitemcount4": "rewardchoiceitemquantity4",
+        "rewardchoiceitemcount5": "rewardchoiceitemquantity5",
+        "rewardchoiceitemcount6": "rewardchoiceitemquantity6",
+        "rewardtitleid": "rewardtitle",
+        "rewardfactionvalueid1": "rewardfactionvalue1",
+        "rewardfactionvalueid2": "rewardfactionvalue2",
+        "rewardfactionvalueid3": "rewardfactionvalue3",
+        "rewardfactionvalueid4": "rewardfactionvalue4",
+        "rewardfactionvalueid5": "rewardfactionvalue5",
+        "rewardfactionvalueidoverride1": "rewardfactionoverride1",
+        "rewardfactionvalueidoverride2": "rewardfactionoverride2",
+        "rewardfactionvalueidoverride3": "rewardfactionoverride3",
+        "rewardfactionvalueidoverride4": "rewardfactionoverride4",
+        "rewardfactionvalueidoverride5": "rewardfactionoverride5",
+        "requiredsourceitemid1": "requireditemid1",
+        "requiredsourceitemid2": "requireditemid2",
+        "requiredsourceitemid3": "requireditemid3",
+        "requiredsourceitemid4": "requireditemid4",
+        "requiredsourceitemcount1": "requireditemcount1",
+        "requiredsourceitemcount2": "requireditemcount2",
+        "requiredsourceitemcount3": "requireditemcount3",
+        "requiredsourceitemcount4": "requireditemcount4"
+      },
+      "formDropKeys": [],
+      "formObjectiveTextPattern": null,
+      "writeExcludedKeys": [
+        "requiredminrepfaction",
+        "requiredmaxrepfaction",
+        "requiredminrepvalue",
+        "requiredmaxrepvalue",
+        "questgivertextwindow",
+        "questgivertargetname",
+        "questturntextwindow",
+        "questturntargetname",
+        "soundaccept",
+        "soundturnin",
+        "detailsemote1",
+        "detailsemote2",
+        "detailsemote3",
+        "detailsemote4",
+        "detailsemotedelay1",
+        "detailsemotedelay2",
+        "detailsemotedelay3",
+        "detailsemotedelay4",
+        "emoteonincomplete",
+        "emoteoncomplete",
+        "offerrewardemote1",
+        "offerrewardemote2",
+        "offerrewardemote3",
+        "offerrewardemote4",
+        "offerrewardemotedelay1",
+        "offerrewardemotedelay2",
+        "offerrewardemotedelay3",
+        "offerrewardemotedelay4",
+        "questinfoid",
+        "poicontinent",
+        "poix",
+        "poiy",
+        "poipriority",
+        "requiredplayerkills",
+        "rewardnextquest",
+        "rewardxpdifficulty",
+        "rewardmoneydifficulty",
+        "rewarddisplayspell",
+        "rewardkillhonor",
+        "objectivetext1",
+        "objectivetext2",
+        "objectivetext3",
+        "objectivetext4",
+        "areadescription",
+        "breadcrumbforquestid",
+        "unknown0",
+        "requirednpcorgo1",
+        "requirednpcorgo2",
+        "requirednpcorgo3",
+        "requirednpcorgo4",
+        "requirednpcorgocount1",
+        "requirednpcorgocount2",
+        "requirednpcorgocount3",
+        "requirednpcorgocount4",
+        "requireditemid5",
+        "requireditemid6",
+        "requireditemcount5",
+        "requireditemcount6",
+        "itemdrop1",
+        "itemdrop2",
+        "itemdrop3",
+        "itemdrop4",
+        "itemdropquantity1",
+        "itemdropquantity2",
+        "itemdropquantity3",
+        "itemdropquantity4",
+        "questsortid",
+        "questgiverportrait",
+        "questturninportrait"
+      ]
+    },
+    "creature_template": {
+      "verifiedColumn": "WDBVerified",
+      "faction": "dual",
+      "rankColumn": "npc_rank",
+      "scriptName": {
+        "mode": "column",
+        "expression": "`i`.`ScriptName`"
+      },
+      "scriptOnly": "`i`.`ScriptName` IS NOT NULL AND `i`.`ScriptName` <> ''",
+      "aiOnly": "`i`.`AIName` IS NOT NULL AND `i`.`AIName` <> ''",
+      "selectColumns": [
+        "entry",
+        "name",
+        "subname",
+        "minlevel",
+        "maxlevel",
+        "faction_A",
+        "faction_H",
+        "type",
+        "npc_rank",
+        "family",
+        "type_flags",
+        "unit_class",
+        "unit_flags",
+        "unit_flags2",
+        "dynamicflags",
+        "lootid",
+        "pickpocketloot",
+        "skinloot",
+        "petspelldataid",
+        "vehicleid",
+        "iconname",
+        "gossip_menu_id",
+        "npcflag",
+        "mingold",
+        "maxgold",
+        "ainame",
+        "movementtype",
+        "hoverheight",
+        "racialleader",
+        "movementid",
+        "regenhealth",
+        "flags_extra",
+        "scriptname",
+        "exp",
+        "difficulty_entry_1",
+        "difficulty_entry_2",
+        "difficulty_entry_3",
+        "killcredit1",
+        "killcredit2",
+        "modelid1",
+        "modelid2",
+        "modelid3",
+        "modelid4",
+        "scale"
+      ],
+      "formAliases": {
+        "wdbverified": "verifiedbuild",
+        "health_mod": "healthmodifier",
+        "mana_mod": "manamodifier",
+        "armor_mod": "armormodifier",
+        "dmg_multiplier": "damagemodifier",
+        "experience_mod": "experiencemodifier",
+        "npc_rank": "rank",
+        "inhabittype": "inhabit_type"
+      },
+      "writeExcludedKeys": [
+        "faction",
+        "speed_swim",
+        "speed_flight",
+        "basevariance",
+        "rangevariance",
+        "creatureimmunitiesid",
+        "experiencemodifier"
+      ],
+      "writeAliases": {
+        "healthmodifier": "Health_mod",
+        "manamodifier": "Mana_mod",
+        "armormodifier": "Armor_mod",
+        "damagemodifier": "dmg_multiplier",
+        "inhabit_type": "InhabitType",
+        "rank": "npc_rank"
+      }
+    },
+    "gameobject_template": {
+      "verifiedColumn": "WDBVerified",
+      "listing": {
+        "entry": "entry",
+        "name": "name",
+        "type": "type",
+        "displayId": "displayId",
+        "size": "size",
+        "aiName": "AIName",
+        "scriptName": "ScriptName"
+      },
+      "scriptName": {
+        "mode": "column",
+        "expression": "`i`.`ScriptName`"
+      },
+      "scriptOnly": "`i`.`ScriptName` IS NOT NULL AND `i`.`ScriptName` <> ''",
+      "formAliases": {
+        "wdbverified": "verifiedbuild"
+      },
+      "writeExcludedKeys": []
+    },
+    "item_enchantment_template": {
+      "tableName": "item_enchantment_template",
+      "entryColumn": "entry",
+      "enchColumn": "ench",
+      "chanceColumn": "chance"
+    },
+    "creature": {
+      "table": "creature",
+      "entryColumn": "id",
+      "hasDifficultySlots": false
+    },
+    "quest_poi": {
+      "table": "quest_poi",
+      "questIdColumn": "questId",
+      "idColumn": "id",
+      "objectiveIndexColumn": "objIndex",
+      "mapIdColumn": "mapid",
+      "worldMapAreaIdColumn": "WorldMapAreaId",
+      "floorColumn": "floorId",
+      "priorityColumn": "unk3",
+      "flagsColumn": "unk4",
+      "verifiedColumn": null
+    },
+    "quest_poi_points": {
+      "table": "quest_poi_points",
+      "questIdColumn": "questId",
+      "poiIdColumn": "id",
+      "pointIndexColumn": "idx",
+      "xColumn": "x",
+      "yColumn": "y",
+      "verifiedColumn": null
+    },
+    "gossip_menu": {
+      "table": "gossip_menu",
+      "menuIdColumn": "MenuID",
+      "textIdColumn": "TextID",
+      "verifiedColumn": "VerifiedBuild"
+    },
+    "gossip_menu_option": {
+      "table": "gossip_menu_option",
+      "menuIdColumn": "MenuID",
+      "optionIdColumn": "OptionID",
+      "optionIconColumn": "OptionIcon",
+      "optionTextColumn": "OptionText",
+      "optionBroadcastTextIdColumn": "OptionBroadcastTextID",
+      "optionTypeColumn": "OptionType",
+      "optionNpcFlagColumn": "OptionNpcflag",
+      "actionMenuIdColumn": "ActionMenuID",
+      "actionPoiIdColumn": "ActionPoiID",
+      "boxCodedColumn": "BoxCoded",
+      "boxMoneyColumn": "BoxMoney",
+      "boxTextColumn": "BoxText",
+      "boxBroadcastTextIdColumn": "BoxBroadcastTextID",
+      "verifiedColumn": "VerifiedBuild"
+    },
+    "npc_text": {
+      "table": "npc_text",
+      "idColumn": "ID",
+      "textPrefix": "text",
+      "probabilityPrefix": "prob",
+      "broadcastTextIdPrefix": null,
+      "languagePrefix": "lang",
+      "verifiedColumn": "WDBVerified",
+      "slotCount": 8
+    },
+    "npc_spellclick_spells": {
+      "table": "npc_spellclick_spells",
+      "npcEntryColumn": "npc_entry",
+      "spellIdColumn": "spell_id",
+      "castFlagsColumn": "cast_flags",
+      "userTypeColumn": "user_type",
+      "verifiedColumn": null
+    },
+    "vehicle_template_accessory": {
+      "table": "vehicle_template_accessory",
+      "entryColumn": "entry",
+      "accessoryEntryColumn": "accessory_entry",
+      "seatIdColumn": "seat_id",
+      "minionColumn": "minion",
+      "descriptionColumn": "description",
+      "summonTypeColumn": "summontype",
+      "summonTimerColumn": "summontimer",
+      "verifiedColumn": null
+    },
+    "waypoint_data": {
+      "table": "waypoint_data",
+      "idColumn": "id",
+      "pointColumn": "point",
+      "xColumn": "position_x",
+      "yColumn": "position_y",
+      "zColumn": "position_z",
+      "orientationColumn": "orientation",
+      "delayColumn": "delay",
+      "moveTypeColumn": "move_flag",
+      "actionColumn": "action",
+      "actionChanceColumn": "action_chance",
+      "wpguidColumn": "wpguid"
+    },
+    "waypoints": {
+      "table": "waypoints",
+      "entryColumn": "entry",
+      "pointIdColumn": "pointid",
+      "xColumn": "position_x",
+      "yColumn": "position_y",
+      "zColumn": "position_z",
+      "orientationColumn": "orientation",
+      "delayColumn": "delay",
+      "commentColumn": "point_comment"
+    },
+    "conditions": {
+      "table": "conditions",
+      "sourceTypeColumn": "SourceTypeOrReferenceId",
+      "sourceGroupColumn": "SourceGroup",
+      "sourceEntryColumn": "SourceEntry",
+      "sourceIdColumn": "SourceId",
+      "elseGroupColumn": "ElseGroup",
+      "conditionTypeColumn": "ConditionTypeOrReference",
+      "conditionTargetColumn": "ConditionTarget",
+      "value1Column": "ConditionValue1",
+      "value2Column": "ConditionValue2",
+      "value3Column": "ConditionValue3",
+      "negativeConditionColumn": "NegativeCondition",
+      "errorTypeColumn": "ErrorType",
+      "errorTextIdColumn": "ErrorTextId",
+      "scriptNameColumn": "ScriptName",
+      "commentColumn": "Comment",
+      "stringValue1Column": null
+    }
+  },
+  "features": {
+    "spells": {
+      "table": "spell_dbc",
+      "idColumn": "ID",
+      "nameColumn": "Name_Lang_enUS",
+      "descriptionColumn": "Description_Lang_enUS"
+    },
+    "trainer": {
+      "mode": "npc_trainer",
+      "table": "npc_trainer"
+    },
+    "questPoi": {
+      "supportsObjectiveSpawns": false
+    },
+    "broadcastText": {
+      "supported": false
+    },
+    "gossip": {
+      "supportsSubMenus": true,
+      "supportsBroadcastText": false
+    },
+    "localesMode": "column",
+    "lootHasComment": false,
+    "vendorHasType": true,
+    "questDialogueInline": true,
+    "questObjectivesTable": true,
+    "questHasRewardBonusMoney": true,
+    "creatureModelMode": "inline",
+    "creatureEquipFormat": "legacy",
+    "creatureAddonHasVisibility": false,
+    "creatureMovementTable": false,
+    "gameobjectInlineAddon": true,
+    "gameobjectDataFieldCount": 32,
+    "itemAddonTable": true,
+    "gameobjectSpawn": {
+      "hasZoneArea": false,
+      "hasScriptName": false,
+      "hasVerifiedBuild": false,
+      "respawnMode": "single",
+      "hasPhaseMask": false,
+      "hasPhaseId": true
+    },
+    "creatureSpawn": {
+      "hasZoneArea": false,
+      "hasScriptName": false,
+      "respawnMode": "single",
+      "hasEquipmentId": true,
+      "hasSpawnState": true,
+      "hasSpawnMask": true,
+      "hasPhaseMask": false,
+      "hasPhaseId": true,
+      "hasSpawnDist": true,
+      "hasWanderDistance": false,
+      "hasNpcFlags": true,
+      "hasModelId": true
+    }
+  },
+  "definitions": {
+    "enums": {
+      "damageType": [
+        {
+          "value": 0,
+          "label": "Physical"
+        },
+        {
+          "value": 1,
+          "label": "Holy"
+        },
+        {
+          "value": 2,
+          "label": "Fire"
+        },
+        {
+          "value": 3,
+          "label": "Nature"
+        },
+        {
+          "value": 4,
+          "label": "Frost"
+        },
+        {
+          "value": 5,
+          "label": "Shadow"
+        },
+        {
+          "value": 6,
+          "label": "Arcane"
+        }
+      ],
+      "creatureExpansion": [
+        {
+          "value": 0,
+          "label": "Classic"
+        },
+        {
+          "value": 1,
+          "label": "The Burning Crusade"
+        },
+        {
+          "value": 2,
+          "label": "Wrath of the Lich King"
+        },
+        {
+          "value": 3,
+          "label": "Cataclysm"
+        },
+        {
+          "value": 4,
+          "label": "Mists of Pandaria"
+        }
+      ],
+      "creatureType": [
+        {
+          "value": 0,
+          "label": "None"
+        },
+        {
+          "value": 1,
+          "label": "Beast"
+        },
+        {
+          "value": 2,
+          "label": "Dragonkin"
+        },
+        {
+          "value": 3,
+          "label": "Demon"
+        },
+        {
+          "value": 4,
+          "label": "Elemental"
+        },
+        {
+          "value": 5,
+          "label": "Giant"
+        },
+        {
+          "value": 6,
+          "label": "Undead"
+        },
+        {
+          "value": 7,
+          "label": "Humanoid"
+        },
+        {
+          "value": 8,
+          "label": "Critter"
+        },
+        {
+          "value": 9,
+          "label": "Mechanical"
+        },
+        {
+          "value": 10,
+          "label": "Not Specified"
+        },
+        {
+          "value": 11,
+          "label": "Totem"
+        },
+        {
+          "value": 12,
+          "label": "Non-Combat Pet"
+        },
+        {
+          "value": 13,
+          "label": "Gas Cloud"
+        },
+        {
+          "value": 14,
+          "label": "Wild Pet"
+        }
+      ],
+      "itemSocketColor": [
+        {
+          "value": 0,
+          "label": "None"
+        },
+        {
+          "value": 1,
+          "label": "Meta"
+        },
+        {
+          "value": 2,
+          "label": "Red"
+        },
+        {
+          "value": 4,
+          "label": "Yellow"
+        },
+        {
+          "value": 8,
+          "label": "Blue"
+        },
+        {
+          "value": 16,
+          "label": "Hydraulic / Sha-Touched"
+        },
+        {
+          "value": 32,
+          "label": "Cogwheel"
+        }
+      ],
+      "itemStatType": [
+        {
+          "value": 0,
+          "label": "MANA"
+        },
+        {
+          "value": 1,
+          "label": "HEALTH"
+        },
+        {
+          "value": 3,
+          "label": "AGILITY"
+        },
+        {
+          "value": 4,
+          "label": "STRENGTH"
+        },
+        {
+          "value": 5,
+          "label": "INTELLECT"
+        },
+        {
+          "value": 6,
+          "label": "SPIRIT"
+        },
+        {
+          "value": 7,
+          "label": "STAMINA"
+        },
+        {
+          "value": 12,
+          "label": "DEFENSE_SKILL_RATING"
+        },
+        {
+          "value": 13,
+          "label": "DODGE_RATING"
+        },
+        {
+          "value": 14,
+          "label": "PARRY_RATING"
+        },
+        {
+          "value": 15,
+          "label": "BLOCK_RATING"
+        },
+        {
+          "value": 31,
+          "label": "HIT_RATING"
+        },
+        {
+          "value": 32,
+          "label": "CRIT_RATING"
+        },
+        {
+          "value": 35,
+          "label": "PVP_RESILIENCE_RATING"
+        },
+        {
+          "value": 36,
+          "label": "HASTE_RATING"
+        },
+        {
+          "value": 37,
+          "label": "EXPERTISE_RATING"
+        },
+        {
+          "value": 38,
+          "label": "ATTACK_POWER"
+        },
+        {
+          "value": 45,
+          "label": "SPELL_POWER"
+        },
+        {
+          "value": 46,
+          "label": "HEALTH_REGEN"
+        },
+        {
+          "value": 47,
+          "label": "SPELL_PENETRATION"
+        },
+        {
+          "value": 49,
+          "label": "MASTERY_RATING"
+        },
+        {
+          "value": 50,
+          "label": "EXTRA_ARMOR"
+        },
+        {
+          "value": 57,
+          "label": "PVP_POWER"
+        }
+      ],
+      "questInfo": [
+        {
+          "value": 0,
+          "label": "Normal"
+        },
+        {
+          "value": 1,
+          "label": "Group"
+        },
+        {
+          "value": 21,
+          "label": "Life"
+        },
+        {
+          "value": 41,
+          "label": "PvP"
+        },
+        {
+          "value": 62,
+          "label": "Raid"
+        },
+        {
+          "value": 81,
+          "label": "Dungeon"
+        },
+        {
+          "value": 82,
+          "label": "World Event"
+        },
+        {
+          "value": 83,
+          "label": "Legendary"
+        },
+        {
+          "value": 84,
+          "label": "Escort"
+        },
+        {
+          "value": 85,
+          "label": "Heroic"
+        },
+        {
+          "value": 88,
+          "label": "Raid (10)"
+        },
+        {
+          "value": 89,
+          "label": "Raid (25)"
+        },
+        {
+          "value": 98,
+          "label": "Scenario"
+        },
+        {
+          "value": 102,
+          "label": "Account"
+        }
+      ],
+      "gameobjectType": [
+        {
+          "value": 0,
+          "label": "DOOR"
+        },
+        {
+          "value": 1,
+          "label": "BUTTON"
+        },
+        {
+          "value": 2,
+          "label": "QUESTGIVER"
+        },
+        {
+          "value": 3,
+          "label": "CHEST"
+        },
+        {
+          "value": 4,
+          "label": "BINDER"
+        },
+        {
+          "value": 5,
+          "label": "GENERIC"
+        },
+        {
+          "value": 6,
+          "label": "TRAP"
+        },
+        {
+          "value": 7,
+          "label": "CHAIR"
+        },
+        {
+          "value": 8,
+          "label": "SPELL_FOCUS"
+        },
+        {
+          "value": 9,
+          "label": "TEXT"
+        },
+        {
+          "value": 10,
+          "label": "GOOBER"
+        },
+        {
+          "value": 11,
+          "label": "TRANSPORT"
+        },
+        {
+          "value": 12,
+          "label": "AREADAMAGE"
+        },
+        {
+          "value": 13,
+          "label": "CAMERA"
+        },
+        {
+          "value": 14,
+          "label": "MAP_OBJECT"
+        },
+        {
+          "value": 15,
+          "label": "MO_TRANSPORT"
+        },
+        {
+          "value": 16,
+          "label": "DUEL_ARBITER"
+        },
+        {
+          "value": 17,
+          "label": "FISHINGNODE"
+        },
+        {
+          "value": 18,
+          "label": "SUMMONING_RITUAL"
+        },
+        {
+          "value": 19,
+          "label": "MAILBOX"
+        },
+        {
+          "value": 20,
+          "label": "DO_NOT_USE"
+        },
+        {
+          "value": 21,
+          "label": "GUARDPOST"
+        },
+        {
+          "value": 22,
+          "label": "SPELLCASTER"
+        },
+        {
+          "value": 23,
+          "label": "MEETINGSTONE"
+        },
+        {
+          "value": 24,
+          "label": "FLAGSTAND"
+        },
+        {
+          "value": 25,
+          "label": "FISHINGHOLE"
+        },
+        {
+          "value": 26,
+          "label": "FLAGDROP"
+        },
+        {
+          "value": 27,
+          "label": "MINI_GAME"
+        },
+        {
+          "value": 28,
+          "label": "DO_NOT_USE_2"
+        },
+        {
+          "value": 29,
+          "label": "CAPTURE_POINT"
+        },
+        {
+          "value": 30,
+          "label": "AURA_GENERATOR"
+        },
+        {
+          "value": 31,
+          "label": "DUNGEON_DIFFICULTY"
+        },
+        {
+          "value": 32,
+          "label": "BARBER_CHAIR"
+        },
+        {
+          "value": 33,
+          "label": "DESTRUCTIBLE_BUILDING"
+        },
+        {
+          "value": 34,
+          "label": "GUILD_BANK"
+        },
+        {
+          "value": 35,
+          "label": "TRAPDOOR"
+        }
+      ],
+      "itemLanguage": [
+        {
+          "value": 0,
+          "label": "Universal"
+        },
+        {
+          "value": 1,
+          "label": "Orcish"
+        },
+        {
+          "value": 2,
+          "label": "Darnassian"
+        },
+        {
+          "value": 3,
+          "label": "Taurahe"
+        },
+        {
+          "value": 6,
+          "label": "Dwarvish"
+        },
+        {
+          "value": 7,
+          "label": "Common"
+        },
+        {
+          "value": 8,
+          "label": "Demonic"
+        },
+        {
+          "value": 9,
+          "label": "Titan"
+        },
+        {
+          "value": 10,
+          "label": "Thalassian"
+        },
+        {
+          "value": 11,
+          "label": "Draconic"
+        },
+        {
+          "value": 12,
+          "label": "Kalimag"
+        },
+        {
+          "value": 13,
+          "label": "Gnomish"
+        },
+        {
+          "value": 14,
+          "label": "Troll"
+        },
+        {
+          "value": 33,
+          "label": "Gutterspeak"
+        },
+        {
+          "value": 35,
+          "label": "Draenei"
+        },
+        {
+          "value": 36,
+          "label": "Zombie"
+        },
+        {
+          "value": 37,
+          "label": "Gnomish Binary"
+        },
+        {
+          "value": 38,
+          "label": "Goblin Binary"
+        },
+        {
+          "value": 39,
+          "label": "Worgen"
+        },
+        {
+          "value": 40,
+          "label": "Goblin"
+        },
+        {
+          "value": 42,
+          "label": "Pandaren (Neutral)"
+        },
+        {
+          "value": 43,
+          "label": "Pandaren (Alliance)"
+        },
+        {
+          "value": 44,
+          "label": "Pandaren (Horde)"
+        },
+        {
+          "value": 168,
+          "label": "Rikkitun"
+        }
+      ]
+    },
+    "bitmasks": {
+      "creatureNpcFlags": {
+        "flags": [
+          {
+            "bit": 0,
+            "name": "GOSSIP",
+            "label": "Gossip"
+          },
+          {
+            "bit": 1,
+            "name": "QUESTGIVER",
+            "label": "Quest Giver"
+          },
+          {
+            "bit": 4,
+            "name": "TRAINER",
+            "label": "Trainer"
+          },
+          {
+            "bit": 5,
+            "name": "TRAINER_CLASS",
+            "label": "Class Trainer"
+          },
+          {
+            "bit": 6,
+            "name": "TRAINER_PROFESSION",
+            "label": "Profession Trainer"
+          },
+          {
+            "bit": 7,
+            "name": "VENDOR",
+            "label": "Vendor"
+          },
+          {
+            "bit": 8,
+            "name": "VENDOR_AMMO",
+            "label": "Ammo Vendor"
+          },
+          {
+            "bit": 9,
+            "name": "VENDOR_FOOD",
+            "label": "Food Vendor"
+          },
+          {
+            "bit": 10,
+            "name": "VENDOR_POISON",
+            "label": "Poison Vendor"
+          },
+          {
+            "bit": 11,
+            "name": "VENDOR_REAGENT",
+            "label": "Reagent Vendor"
+          },
+          {
+            "bit": 12,
+            "name": "REPAIR",
+            "label": "Repair"
+          },
+          {
+            "bit": 13,
+            "name": "FLIGHTMASTER",
+            "label": "Flight Master"
+          },
+          {
+            "bit": 14,
+            "name": "SPIRITHEALER",
+            "label": "Spirit Healer"
+          },
+          {
+            "bit": 15,
+            "name": "SPIRITGUIDE",
+            "label": "Spirit Guide"
+          },
+          {
+            "bit": 16,
+            "name": "INNKEEPER",
+            "label": "Innkeeper"
+          },
+          {
+            "bit": 17,
+            "name": "BANKER",
+            "label": "Banker"
+          },
+          {
+            "bit": 18,
+            "name": "PETITIONER",
+            "label": "Petitioner"
+          },
+          {
+            "bit": 19,
+            "name": "TABARDDESIGNER",
+            "label": "Tabard Designer"
+          },
+          {
+            "bit": 20,
+            "name": "BATTLEMASTER",
+            "label": "Battlemaster"
+          },
+          {
+            "bit": 21,
+            "name": "AUCTIONEER",
+            "label": "Auctioneer"
+          },
+          {
+            "bit": 22,
+            "name": "STABLEMASTER",
+            "label": "Stable Master"
+          },
+          {
+            "bit": 23,
+            "name": "GUILD_BANKER",
+            "label": "Guild Banker"
+          },
+          {
+            "bit": 24,
+            "name": "SPELLCLICK",
+            "label": "Spellclick"
+          },
+          {
+            "bit": 25,
+            "name": "PLAYER_VEHICLE",
+            "label": "Player Vehicle"
+          },
+          {
+            "bit": 27,
+            "name": "REFORGER",
+            "label": "Reforger"
+          },
+          {
+            "bit": 28,
+            "name": "TRANSMOGRIFIER",
+            "label": "Transmogrifier"
+          },
+          {
+            "bit": 29,
+            "name": "VAULTKEEPER",
+            "label": "Void Storage"
+          },
+          {
+            "bit": 30,
+            "name": "WILD_BATTLE_PET",
+            "label": "Wild Battle Pet"
+          },
+          {
+            "bit": 31,
+            "name": "BLACK_MARKET",
+            "label": "Black Market"
+          }
+        ]
+      },
+      "allowableClass": {
+        "flags": [
+          {
+            "bit": 0,
+            "name": "WARRIOR",
+            "label": "Warrior",
+            "labelKey": "enums.classes.WARRIOR"
+          },
+          {
+            "bit": 1,
+            "name": "PALADIN",
+            "label": "Paladin",
+            "labelKey": "enums.classes.PALADIN"
+          },
+          {
+            "bit": 2,
+            "name": "HUNTER",
+            "label": "Hunter",
+            "labelKey": "enums.classes.HUNTER"
+          },
+          {
+            "bit": 3,
+            "name": "ROGUE",
+            "label": "Rogue",
+            "labelKey": "enums.classes.ROGUE"
+          },
+          {
+            "bit": 4,
+            "name": "PRIEST",
+            "label": "Priest",
+            "labelKey": "enums.classes.PRIEST"
+          },
+          {
+            "bit": 5,
+            "name": "DEATH_KNIGHT",
+            "label": "Death Knight",
+            "labelKey": "enums.classes.DEATH_KNIGHT"
+          },
+          {
+            "bit": 6,
+            "name": "SHAMAN",
+            "label": "Shaman",
+            "labelKey": "enums.classes.SHAMAN"
+          },
+          {
+            "bit": 7,
+            "name": "MAGE",
+            "label": "Mage",
+            "labelKey": "enums.classes.MAGE"
+          },
+          {
+            "bit": 8,
+            "name": "WARLOCK",
+            "label": "Warlock",
+            "labelKey": "enums.classes.WARLOCK"
+          },
+          {
+            "bit": 9,
+            "name": "MONK",
+            "label": "Monk",
+            "labelKey": "enums.classes.MONK"
+          },
+          {
+            "bit": 10,
+            "name": "DRUID",
+            "label": "Druid",
+            "labelKey": "enums.classes.DRUID"
+          }
+        ],
+        "presets": [
+          {
+            "id": "all",
+            "label": "All Classes",
+            "labelKey": "enums.presets.allClasses",
+            "mask": 2047
+          }
+        ],
+        "neutralValue": -1
+      },
+      "allowableRace": {
+        "flags": [
+          {
+            "bit": 0,
+            "name": "HUMAN",
+            "label": "Human",
+            "labelKey": "enums.races.HUMAN"
+          },
+          {
+            "bit": 1,
+            "name": "ORC",
+            "label": "Orc",
+            "labelKey": "enums.races.ORC"
+          },
+          {
+            "bit": 2,
+            "name": "DWARF",
+            "label": "Dwarf",
+            "labelKey": "enums.races.DWARF"
+          },
+          {
+            "bit": 3,
+            "name": "NIGHT_ELF",
+            "label": "Night Elf",
+            "labelKey": "enums.races.NIGHT_ELF"
+          },
+          {
+            "bit": 4,
+            "name": "UNDEAD",
+            "label": "Undead",
+            "labelKey": "enums.races.UNDEAD"
+          },
+          {
+            "bit": 5,
+            "name": "TAUREN",
+            "label": "Tauren",
+            "labelKey": "enums.races.TAUREN"
+          },
+          {
+            "bit": 6,
+            "name": "GNOME",
+            "label": "Gnome",
+            "labelKey": "enums.races.GNOME"
+          },
+          {
+            "bit": 7,
+            "name": "TROLL",
+            "label": "Troll",
+            "labelKey": "enums.races.TROLL"
+          },
+          {
+            "bit": 8,
+            "name": "GOBLIN",
+            "label": "Goblin",
+            "labelKey": "enums.races.GOBLIN"
+          },
+          {
+            "bit": 9,
+            "name": "BLOOD_ELF",
+            "label": "Blood Elf",
+            "labelKey": "enums.races.BLOOD_ELF"
+          },
+          {
+            "bit": 10,
+            "name": "DRAENEI",
+            "label": "Draenei",
+            "labelKey": "enums.races.DRAENEI"
+          },
+          {
+            "bit": 21,
+            "name": "WORGEN",
+            "label": "Worgen",
+            "labelKey": "enums.races.WORGEN"
+          },
+          {
+            "bit": 23,
+            "name": "PANDAREN_NEUTRAL",
+            "label": "Pandaren",
+            "labelKey": "enums.races.PANDAREN_NEUTRAL"
+          },
+          {
+            "bit": 24,
+            "name": "PANDAREN_ALLIANCE",
+            "label": "Pandaren (Alliance)",
+            "labelKey": "enums.races.PANDAREN_ALLIANCE"
+          },
+          {
+            "bit": 25,
+            "name": "PANDAREN_HORDE",
+            "label": "Pandaren (Horde)",
+            "labelKey": "enums.races.PANDAREN_HORDE"
+          }
+        ],
+        "presets": [
+          {
+            "id": "alliance",
+            "label": "Alliance",
+            "labelKey": "enums.presets.alliance",
+            "mask": 18875469
+          },
+          {
+            "id": "horde",
+            "label": "Horde",
+            "labelKey": "enums.presets.horde",
+            "mask": 33555378
+          },
+          {
+            "id": "all",
+            "label": "All Races",
+            "labelKey": "enums.presets.allRaces",
+            "mask": 60819455
+          }
+        ],
+        "neutralValue": -1
+      },
+      "creatureDynamicFlags": {
+        "flags": [
+          {
+            "bit": 1,
+            "name": "LOOTABLE",
+            "label": "Lootable"
+          },
+          {
+            "bit": 2,
+            "name": "TRACK_UNIT",
+            "label": "Track Unit"
+          },
+          {
+            "bit": 3,
+            "name": "TAPPED",
+            "label": "Tapped"
+          },
+          {
+            "bit": 4,
+            "name": "TAPPED_BY_PLAYER",
+            "label": "Tapped by Player"
+          },
+          {
+            "bit": 5,
+            "name": "SPECIALINFO",
+            "label": "Special Info"
+          },
+          {
+            "bit": 6,
+            "name": "DEAD",
+            "label": "Dead"
+          },
+          {
+            "bit": 7,
+            "name": "REFER_A_FRIEND",
+            "label": "Refer a Friend"
+          },
+          {
+            "bit": 8,
+            "name": "TAPPED_BY_ALL_THREAT_LIST",
+            "label": "Tapped by All Threat List"
+          }
+        ]
+      },
+      "creatureFlagsExtra": {
+        "flags": [
+          {
+            "bit": 0,
+            "name": "INSTANCE_BIND",
+            "label": "Instance Bind"
+          },
+          {
+            "bit": 1,
+            "name": "CIVILIAN",
+            "label": "Civilian"
+          },
+          {
+            "bit": 2,
+            "name": "NO_PARRY",
+            "label": "No Parry"
+          },
+          {
+            "bit": 3,
+            "name": "NO_PARRY_HASTEN",
+            "label": "No Parry Hasten"
+          },
+          {
+            "bit": 4,
+            "name": "NO_BLOCK",
+            "label": "No Block"
+          },
+          {
+            "bit": 5,
+            "name": "NO_CRUSHING_BLOWS",
+            "label": "No Crushing Blows"
+          },
+          {
+            "bit": 6,
+            "name": "NO_XP",
+            "label": "No XP"
+          },
+          {
+            "bit": 7,
+            "name": "TRIGGER",
+            "label": "Trigger"
+          },
+          {
+            "bit": 8,
+            "name": "NO_TAUNT",
+            "label": "No Taunt"
+          },
+          {
+            "bit": 14,
+            "name": "WORLDEVENT",
+            "label": "Worldevent"
+          },
+          {
+            "bit": 15,
+            "name": "GUARD",
+            "label": "Guard"
+          },
+          {
+            "bit": 17,
+            "name": "NO_CRIT",
+            "label": "No Crit"
+          },
+          {
+            "bit": 18,
+            "name": "NO_SKILL_GAINS",
+            "label": "No Skill Gains"
+          },
+          {
+            "bit": 19,
+            "name": "OBEYS_TAUNT_DIMINISHING_RETURNS",
+            "label": "Obeys Taunt DR"
+          },
+          {
+            "bit": 20,
+            "name": "ALL_DIMINISH",
+            "label": "All Diminish"
+          },
+          {
+            "bit": 25,
+            "name": "NO_PLAYER_DAMAGE_REQ",
+            "label": "No Player Damage Req"
+          },
+          {
+            "bit": 28,
+            "name": "DUNGEON_BOSS",
+            "label": "Dungeon Boss"
+          }
+        ]
+      },
+      "creatureUnitFlags": {
+        "flags": [
+          {
+            "bit": 0,
+            "name": "SERVER_CONTROLLED",
+            "label": "Server Controlled"
+          },
+          {
+            "bit": 1,
+            "name": "NON_ATTACKABLE",
+            "label": "Non Attackable"
+          },
+          {
+            "bit": 2,
+            "name": "DISABLE_MOVE",
+            "label": "Disable Move"
+          },
+          {
+            "bit": 3,
+            "name": "PVP_ATTACKABLE",
+            "label": "PvP Attackable"
+          },
+          {
+            "bit": 4,
+            "name": "RENAME",
+            "label": "Rename"
+          },
+          {
+            "bit": 5,
+            "name": "PREPARATION",
+            "label": "Preparation"
+          },
+          {
+            "bit": 6,
+            "name": "UNK_6",
+            "label": "Unknown 6"
+          },
+          {
+            "bit": 7,
+            "name": "NOT_ATTACKABLE_1",
+            "label": "Not Attackable 1"
+          },
+          {
+            "bit": 8,
+            "name": "IMMUNE_TO_PC",
+            "label": "Immune to PC"
+          },
+          {
+            "bit": 9,
+            "name": "IMMUNE_TO_NPC",
+            "label": "Immune to NPC"
+          },
+          {
+            "bit": 10,
+            "name": "LOOTING",
+            "label": "Looting"
+          },
+          {
+            "bit": 11,
+            "name": "PET_IN_COMBAT",
+            "label": "Pet in Combat"
+          },
+          {
+            "bit": 12,
+            "name": "PVP",
+            "label": "PvP"
+          },
+          {
+            "bit": 13,
+            "name": "SILENCED",
+            "label": "Silenced"
+          },
+          {
+            "bit": 14,
+            "name": "UNK_14",
+            "label": "Unknown 14"
+          },
+          {
+            "bit": 15,
+            "name": "UNK_15",
+            "label": "Unknown 15"
+          },
+          {
+            "bit": 16,
+            "name": "UNK_16",
+            "label": "Unknown 16"
+          },
+          {
+            "bit": 17,
+            "name": "PACIFIED",
+            "label": "Pacified"
+          },
+          {
+            "bit": 18,
+            "name": "STUNNED",
+            "label": "Stunned"
+          },
+          {
+            "bit": 19,
+            "name": "IN_COMBAT",
+            "label": "In Combat"
+          },
+          {
+            "bit": 20,
+            "name": "TAXI_FLIGHT",
+            "label": "Taxi Flight"
+          },
+          {
+            "bit": 21,
+            "name": "DISARMED",
+            "label": "Disarmed"
+          },
+          {
+            "bit": 22,
+            "name": "CONFUSED",
+            "label": "Confused"
+          },
+          {
+            "bit": 23,
+            "name": "FLEEING",
+            "label": "Fleeing"
+          },
+          {
+            "bit": 24,
+            "name": "PLAYER_CONTROLLED",
+            "label": "Player Controlled"
+          },
+          {
+            "bit": 25,
+            "name": "NOT_SELECTABLE",
+            "label": "Not Selectable"
+          },
+          {
+            "bit": 26,
+            "name": "SKINNABLE",
+            "label": "Skinnable"
+          },
+          {
+            "bit": 27,
+            "name": "MOUNT",
+            "label": "Mount"
+          },
+          {
+            "bit": 28,
+            "name": "UNK_28",
+            "label": "Unknown 28"
+          },
+          {
+            "bit": 29,
+            "name": "DISABLE_POWERS",
+            "label": "Disable Powers"
+          },
+          {
+            "bit": 30,
+            "name": "SHEATHE",
+            "label": "Sheathe"
+          },
+          {
+            "bit": 31,
+            "name": "UNK_31",
+            "label": "Unknown 31"
+          }
+        ]
+      },
+      "creatureMechanicImmuneMask": {
+        "flags": [
+          {
+            "bit": 0,
+            "name": "CHARM",
+            "label": "Charm"
+          },
+          {
+            "bit": 1,
+            "name": "DISORIENTED",
+            "label": "Disoriented"
+          },
+          {
+            "bit": 2,
+            "name": "DISARM",
+            "label": "Disarm"
+          },
+          {
+            "bit": 3,
+            "name": "DISTRACT",
+            "label": "Distract"
+          },
+          {
+            "bit": 4,
+            "name": "FEAR",
+            "label": "Fear"
+          },
+          {
+            "bit": 5,
+            "name": "GRIP",
+            "label": "Grip"
+          },
+          {
+            "bit": 6,
+            "name": "ROOT",
+            "label": "Root"
+          },
+          {
+            "bit": 7,
+            "name": "SLOW_ATTACK",
+            "label": "Slow Attack"
+          },
+          {
+            "bit": 8,
+            "name": "SILENCE",
+            "label": "Silence"
+          },
+          {
+            "bit": 9,
+            "name": "SLEEP",
+            "label": "Sleep"
+          },
+          {
+            "bit": 10,
+            "name": "SNARE",
+            "label": "Snare"
+          },
+          {
+            "bit": 11,
+            "name": "STUN",
+            "label": "Stun"
+          },
+          {
+            "bit": 12,
+            "name": "FREEZE",
+            "label": "Freeze"
+          },
+          {
+            "bit": 13,
+            "name": "KNOCKOUT",
+            "label": "Knockout"
+          },
+          {
+            "bit": 14,
+            "name": "BLEED",
+            "label": "Bleed"
+          },
+          {
+            "bit": 15,
+            "name": "BANDAGE",
+            "label": "Bandage"
+          },
+          {
+            "bit": 16,
+            "name": "POLYMORPH",
+            "label": "Polymorph"
+          },
+          {
+            "bit": 17,
+            "name": "BANISH",
+            "label": "Banish"
+          },
+          {
+            "bit": 18,
+            "name": "SHIELD",
+            "label": "Shield"
+          },
+          {
+            "bit": 19,
+            "name": "SHACKLE",
+            "label": "Shackle"
+          },
+          {
+            "bit": 20,
+            "name": "MOUNT",
+            "label": "Mount"
+          },
+          {
+            "bit": 21,
+            "name": "INFECTED",
+            "label": "Infected"
+          },
+          {
+            "bit": 22,
+            "name": "TURN",
+            "label": "Turn"
+          },
+          {
+            "bit": 23,
+            "name": "HORROR",
+            "label": "Horror"
+          },
+          {
+            "bit": 24,
+            "name": "INVULNERABILITY",
+            "label": "Invulnerability"
+          },
+          {
+            "bit": 25,
+            "name": "INTERRUPT",
+            "label": "Interrupt"
+          },
+          {
+            "bit": 26,
+            "name": "DAZE",
+            "label": "Daze"
+          },
+          {
+            "bit": 27,
+            "name": "DISCOVERY",
+            "label": "Discovery"
+          },
+          {
+            "bit": 28,
+            "name": "IMMUNE_SHIELD",
+            "label": "Immune Shield"
+          },
+          {
+            "bit": 29,
+            "name": "SAPPED",
+            "label": "Sapped"
+          },
+          {
+            "bit": 30,
+            "name": "ENRAGED",
+            "label": "Enraged"
+          },
+          {
+            "bit": 31,
+            "name": "WOUNDED",
+            "label": "Wounded"
+          }
+        ]
+      },
+      "itemFlags": {
+        "flags": [
+          {
+            "bit": 0,
+            "name": "NO_PICKUP",
+            "label": "No Pickup"
+          },
+          {
+            "bit": 1,
+            "name": "CONJURED",
+            "label": "Conjured"
+          },
+          {
+            "bit": 2,
+            "name": "HAS_LOOT",
+            "label": "Has Loot (Openable)"
+          },
+          {
+            "bit": 3,
+            "name": "HEROIC_TOOLTIP",
+            "label": "Heroic Tooltip"
+          },
+          {
+            "bit": 4,
+            "name": "DEPRECATED",
+            "label": "Deprecated"
+          },
+          {
+            "bit": 5,
+            "name": "NO_USER_DESTROY",
+            "label": "No User Destroy"
+          },
+          {
+            "bit": 6,
+            "name": "PLAYERCAST",
+            "label": "Player Cast"
+          },
+          {
+            "bit": 7,
+            "name": "NO_EQUIP_COOLDOWN",
+            "label": "No Equip Cooldown"
+          },
+          {
+            "bit": 8,
+            "name": "MULTI_LOOT_QUEST",
+            "label": "Multi Loot Quest"
+          },
+          {
+            "bit": 9,
+            "name": "IS_WRAPPER",
+            "label": "Is Wrapper"
+          },
+          {
+            "bit": 10,
+            "name": "USES_RESOURCES",
+            "label": "Uses Resources"
+          },
+          {
+            "bit": 11,
+            "name": "MULTI_DROP",
+            "label": "Party Loot"
+          },
+          {
+            "bit": 12,
+            "name": "ITEM_PURCHASE_RECORD",
+            "label": "Refundable"
+          },
+          {
+            "bit": 13,
+            "name": "PETITION",
+            "label": "Charter / Petition"
+          },
+          {
+            "bit": 14,
+            "name": "HAS_TEXT",
+            "label": "Has Text"
+          },
+          {
+            "bit": 15,
+            "name": "NO_DISENCHANT",
+            "label": "No Disenchant"
+          },
+          {
+            "bit": 16,
+            "name": "REAL_DURATION",
+            "label": "Real Duration"
+          },
+          {
+            "bit": 17,
+            "name": "NO_CREATOR",
+            "label": "No Creator"
+          },
+          {
+            "bit": 18,
+            "name": "IS_PROSPECTABLE",
+            "label": "Prospectable"
+          },
+          {
+            "bit": 19,
+            "name": "UNIQUE_EQUIPPABLE",
+            "label": "Unique-Equipped"
+          },
+          {
+            "bit": 20,
+            "name": "IGNORE_FOR_AURAS",
+            "label": "Ignore For Auras"
+          },
+          {
+            "bit": 21,
+            "name": "IGNORE_DEFAULT_ARENA_RESTRICTIONS",
+            "label": "Usable in Arena"
+          },
+          {
+            "bit": 22,
+            "name": "THROWABLE",
+            "label": "Throwable"
+          },
+          {
+            "bit": 23,
+            "name": "USE_WHEN_SHAPESHIFTED",
+            "label": "Use When Shapeshifted"
+          },
+          {
+            "bit": 24,
+            "name": "HAS_QUEST_GLOW",
+            "label": "Has Quest Glow"
+          },
+          {
+            "bit": 25,
+            "name": "HIDE_UNUSABLE_RECIPE",
+            "label": "Hide Unusable Recipe"
+          },
+          {
+            "bit": 26,
+            "name": "NOT_USEABLE_IN_ARENA",
+            "label": "Not Usable in Arena"
+          },
+          {
+            "bit": 27,
+            "name": "IS_BOUND_TO_ACCOUNT",
+            "label": "Bind to Account"
+          },
+          {
+            "bit": 28,
+            "name": "TRIGGERED_CAST",
+            "label": "Triggered Cast"
+          },
+          {
+            "bit": 29,
+            "name": "IS_MILLABLE",
+            "label": "Millable"
+          },
+          {
+            "bit": 30,
+            "name": "REPORT_TO_GUILD_CHAT",
+            "label": "Report to Guild Chat"
+          },
+          {
+            "bit": 31,
+            "name": "BOP_TRADEABLE",
+            "label": "BoP Tradeable"
+          }
+        ]
+      },
+      "itemFlags3": {
+        "flags": [
+          {
+            "bit": 0,
+            "name": "DONT_DESTROY_ON_QUEST_ACCEPT",
+            "label": "Don't Destroy On Quest Accept"
+          },
+          {
+            "bit": 1,
+            "name": "ITEM_CAN_BE_UPGRADED",
+            "label": "Item Can Be Upgraded"
+          },
+          {
+            "bit": 2,
+            "name": "UPGRADE_FROM_ITEM_OVERRIDES_DROP_UPGRADE",
+            "label": "Upgrade Overrides Drop Upgrade"
+          },
+          {
+            "bit": 3,
+            "name": "ALWAYS_FFA_IN_LOOT",
+            "label": "Always FFA In Loot"
+          },
+          {
+            "bit": 4,
+            "name": "HIDE_UPGRADE_LEVELS_IF_NOT_UPGRADED",
+            "label": "Hide Upgrade Levels If Not Upgraded"
+          },
+          {
+            "bit": 5,
+            "name": "UPDATE_INTERACTIONS",
+            "label": "Update Interactions"
+          },
+          {
+            "bit": 6,
+            "name": "UPDATE_DOESNT_LEAVE_PROGRESSIVE_WIN_HISTORY",
+            "label": "No Progressive Win History"
+          },
+          {
+            "bit": 7,
+            "name": "IGNORE_ITEM_HISTORY_TRACKER",
+            "label": "Ignore Item History Tracker"
+          },
+          {
+            "bit": 8,
+            "name": "IGNORE_ITEM_LEVEL_CAP_IN_PVP",
+            "label": "Ignore Item Level Cap In PvP"
+          },
+          {
+            "bit": 9,
+            "name": "DISPLAY_AS_HEIRLOOM",
+            "label": "Display As Heirloom"
+          },
+          {
+            "bit": 10,
+            "name": "SKIP_USE_CHECK_ON_PICKUP",
+            "label": "Skip Use Check On Pickup"
+          },
+          {
+            "bit": 12,
+            "name": "DONT_DISPLAY_IN_GUILD_NEWS",
+            "label": "Don't Display In Guild News"
+          },
+          {
+            "bit": 13,
+            "name": "PVP_TOURNAMENT_GEAR",
+            "label": "PvP Tournament Gear"
+          },
+          {
+            "bit": 14,
+            "name": "REQUIRES_STACK_CHANGE_LOG",
+            "label": "Requires Stack Change Log"
+          },
+          {
+            "bit": 16,
+            "name": "HIDE_NAME_SUFFIX",
+            "label": "Hide Name Suffix"
+          },
+          {
+            "bit": 17,
+            "name": "PUSH_LOOT",
+            "label": "Push Loot"
+          },
+          {
+            "bit": 18,
+            "name": "DONT_REPORT_LOOT_LOG_TO_PARTY",
+            "label": "Don't Report Loot Log To Party"
+          },
+          {
+            "bit": 19,
+            "name": "ALWAYS_ALLOW_DUAL_WIELD",
+            "label": "Always Allow Dual Wield"
+          }
+        ]
+      },
+      "itemFlagsExtra": {
+        "flags": [
+          {
+            "bit": 0,
+            "name": "HORDE_ONLY",
+            "label": "Horde Only"
+          },
+          {
+            "bit": 1,
+            "name": "ALLIANCE_ONLY",
+            "label": "Alliance Only"
+          },
+          {
+            "bit": 2,
+            "name": "EXT_COST_REQUIRES_GOLD",
+            "label": "Extended Cost Requires Gold"
+          },
+          {
+            "bit": 8,
+            "name": "NEED_ROLL_DISABLED",
+            "label": "Need Roll Disabled"
+          },
+          {
+            "bit": 9,
+            "name": "CASTER_WEAPON",
+            "label": "Caster Weapon"
+          },
+          {
+            "bit": 13,
+            "name": "SHOW_BEFORE_DISCOVERED",
+            "label": "Show Before Discovered"
+          },
+          {
+            "bit": 14,
+            "name": "HAS_NORMAL_PRICE",
+            "label": "Has Normal Price"
+          },
+          {
+            "bit": 17,
+            "name": "BNET_ACCOUNT_BOUND",
+            "label": "Battle.net Account Bound"
+          },
+          {
+            "bit": 21,
+            "name": "CANNOT_BE_TRANSMOG",
+            "label": "Cannot Be Transmogrified"
+          },
+          {
+            "bit": 22,
+            "name": "CANNOT_TRANSMOG",
+            "label": "Cannot Transmogrify"
+          },
+          {
+            "bit": 23,
+            "name": "CAN_TRANSMOG",
+            "label": "Can Transmogrify"
+          },
+          {
+            "bit": 30,
+            "name": "DISENCHANT_TO_LOOT_TABLE",
+            "label": "Disenchant to Loot Table"
+          }
+        ]
+      },
+      "questFlags": {
+        "flags": [
+          {
+            "bit": 0,
+            "name": "STAY_ALIVE",
+            "label": "Stay Alive"
+          },
+          {
+            "bit": 1,
+            "name": "PARTY_ACCEPT",
+            "label": "Party Accept"
+          },
+          {
+            "bit": 2,
+            "name": "EXPLORATION",
+            "label": "Exploration"
+          },
+          {
+            "bit": 3,
+            "name": "SHARABLE",
+            "label": "Sharable"
+          },
+          {
+            "bit": 4,
+            "name": "HAS_CONDITION",
+            "label": "Has Condition"
+          },
+          {
+            "bit": 5,
+            "name": "HIDE_REWARD_POI",
+            "label": "Hide Reward POI"
+          },
+          {
+            "bit": 6,
+            "name": "RAID",
+            "label": "Raid"
+          },
+          {
+            "bit": 7,
+            "name": "TBC",
+            "label": "Expansion Only"
+          },
+          {
+            "bit": 8,
+            "name": "NO_MONEY_FROM_XP",
+            "label": "No Money From XP"
+          },
+          {
+            "bit": 9,
+            "name": "HIDDEN_REWARDS",
+            "label": "Hidden Rewards"
+          },
+          {
+            "bit": 10,
+            "name": "TRACKING",
+            "label": "Tracking"
+          },
+          {
+            "bit": 11,
+            "name": "DEPRECATE_REPUTATION",
+            "label": "Deprecate Reputation"
+          },
+          {
+            "bit": 12,
+            "name": "DAILY",
+            "label": "Daily"
+          },
+          {
+            "bit": 13,
+            "name": "FLAGS_PVP",
+            "label": "PvP"
+          },
+          {
+            "bit": 14,
+            "name": "UNAVAILABLE",
+            "label": "Deprecated / Unavailable"
+          },
+          {
+            "bit": 15,
+            "name": "WEEKLY",
+            "label": "Weekly"
+          },
+          {
+            "bit": 16,
+            "name": "AUTOCOMPLETE",
+            "label": "Auto Complete"
+          },
+          {
+            "bit": 17,
+            "name": "DISPLAY_ITEM_IN_TRACKER",
+            "label": "Display Item in Tracker"
+          },
+          {
+            "bit": 18,
+            "name": "OBJ_TEXT",
+            "label": "Disable Completion Text"
+          },
+          {
+            "bit": 19,
+            "name": "AUTO_ACCEPT",
+            "label": "Auto Accept"
+          },
+          {
+            "bit": 20,
+            "name": "PLAYER_CAST_ACCEPT",
+            "label": "Player Cast Accept"
+          },
+          {
+            "bit": 21,
+            "name": "PLAYER_CAST_COMPLETE",
+            "label": "Player Cast Complete"
+          },
+          {
+            "bit": 22,
+            "name": "UPDATE_PHASE_SHIFT",
+            "label": "Update Phase Shift"
+          },
+          {
+            "bit": 23,
+            "name": "SOR_WHITELIST",
+            "label": "Scroll of Resurrection Whitelist"
+          },
+          {
+            "bit": 24,
+            "name": "LAUNCH_GOSSIP_COMPLETE",
+            "label": "Launch Gossip Complete"
+          },
+          {
+            "bit": 25,
+            "name": "REMOVE_EXTRA_GET_ITEMS",
+            "label": "Remove Extra Get Items"
+          },
+          {
+            "bit": 26,
+            "name": "HIDE_UNTIL_DISCOVERED",
+            "label": "Hide Until Discovered"
+          },
+          {
+            "bit": 27,
+            "name": "PORTRAIT_FROM_LOG",
+            "label": "Portrait From Log"
+          },
+          {
+            "bit": 28,
+            "name": "SHOW_ITEM_WHEN_COMPLETE",
+            "label": "Show Item When Complete"
+          },
+          {
+            "bit": 29,
+            "name": "LAUNCH_GOSSIP_ACCEPT",
+            "label": "Launch Gossip Accept"
+          },
+          {
+            "bit": 30,
+            "name": "ITEM_GLOW_ON_COMPLETE",
+            "label": "Item Glow on Complete"
+          },
+          {
+            "bit": 31,
+            "name": "FAIL_ON_LOGOUT",
+            "label": "Fail on Logout"
+          }
+        ]
+      },
+      "smartEventFlags": {
+        "flags": [
+          {
+            "bit": 0,
+            "name": "NOT_REPEATABLE",
+            "label": "Not Repeatable"
+          },
+          {
+            "bit": 1,
+            "name": "DIFFICULTY_0",
+            "label": "Difficulty 0"
+          },
+          {
+            "bit": 2,
+            "name": "DIFFICULTY_1",
+            "label": "Difficulty 1"
+          },
+          {
+            "bit": 3,
+            "name": "DIFFICULTY_2",
+            "label": "Difficulty 2"
+          },
+          {
+            "bit": 4,
+            "name": "DIFFICULTY_3",
+            "label": "Difficulty 3"
+          },
+          {
+            "bit": 7,
+            "name": "DEBUG_ONLY",
+            "label": "Debug Only"
+          },
+          {
+            "bit": 8,
+            "name": "DONT_RESET",
+            "label": "Dont Reset"
+          }
+        ]
+      }
+    }
+  },
+  "translations": {
+    "en-US": {
+      "enums": {
+        "creatureType": {
+          "14": "Wild Pet"
+        },
+        "itemSocketColor": {
+          "16": "Hydraulic / Sha-Touched",
+          "32": "Cogwheel"
+        },
+        "classes": {
+          "MONK": "Monk"
+        },
+        "races": {
+          "GOBLIN": "Goblin",
+          "WORGEN": "Worgen",
+          "PANDAREN_NEUTRAL": "Pandaren",
+          "PANDAREN_ALLIANCE": "Pandaren (Alliance)",
+          "PANDAREN_HORDE": "Pandaren (Horde)"
+        },
+        "itemStatType": {
+          "35": "PvP Resilience Rating",
+          "49": "Mastery Rating",
+          "50": "Extra Armor",
+          "57": "PvP Power"
+        }
+      },
+      "fieldHelp": {
+        "item_template": {
+          "scriptname": {
+            "title": "ScriptName (item_script_names)",
+            "description": "C++ item script name stored in the separate item_script_names table on SkyFire 5.4.8."
+          },
+          "verifiedbuild": {
+            "title": "WDBVerified",
+            "description": "Client build number from which this row was verified (stored as WDBVerified on SkyFire 5.4.8)."
+          }
+        }
+      }
+    },
+    "pt-BR": {
+      "enums": {
+        "creatureType": {
+          "14": "Mascote Selvagem"
+        },
+        "itemSocketColor": {
+          "16": "Hidráulico / Tocado pelo Sha",
+          "32": "Engrenagem"
+        },
+        "classes": {
+          "MONK": "Monge"
+        },
+        "races": {
+          "GOBLIN": "Goblin",
+          "WORGEN": "Worgen",
+          "PANDAREN_NEUTRAL": "Pandaren",
+          "PANDAREN_ALLIANCE": "Pandaren (Aliança)",
+          "PANDAREN_HORDE": "Pandaren (Horda)"
+        },
+        "itemStatType": {
+          "35": "Resiliência PvP",
+          "49": "Índice de Maestria",
+          "50": "Armadura Extra",
+          "57": "Poder PvP"
+        }
+      },
+      "fieldHelp": {
+        "item_template": {
+          "scriptname": {
+            "title": "ScriptName (item_script_names)",
+            "description": "Nome do script C++ de item armazenado na tabela separada item_script_names no SkyFire 5.4.8."
+          },
+          "verifiedbuild": {
+            "title": "WDBVerified",
+            "description": "Build do cliente em que este registro foi verificado (coluna WDBVerified no SkyFire 5.4.8)."
+          }
+        }
+      }
+    },
+    "es-ES": {
+      "enums": {
+        "creatureType": {
+          "14": "Mascota salvaje"
+        },
+        "itemSocketColor": {
+          "16": "Hidráulico / Tocado por el Sha",
+          "32": "Engranaje"
+        },
+        "classes": {
+          "MONK": "Monje"
+        },
+        "races": {
+          "GOBLIN": "Goblin",
+          "WORGEN": "Huargen",
+          "PANDAREN_NEUTRAL": "Pandaren",
+          "PANDAREN_ALLIANCE": "Pandaren (Alianza)",
+          "PANDAREN_HORDE": "Pandaren (Horda)"
+        },
+        "itemStatType": {
+          "35": "Temple JcJ",
+          "49": "Índice de maestría",
+          "50": "Armadura adicional",
+          "57": "Poder JcJ"
+        }
+      },
+      "fieldHelp": {
+        "item_template": {
+          "scriptname": {
+            "title": "ScriptName (item_script_names)",
+            "description": "Nombre del script C++ de objeto almacenado en la tabla separada item_script_names en SkyFire 5.4.8."
+          },
+          "verifiedbuild": {
+            "title": "WDBVerified",
+            "description": "Compilación del cliente en la que se verificó este registro (columna WDBVerified en SkyFire 5.4.8)."
+          }
+        }
+      }
+    },
+    "ru-RU": {
+      "enums": {
+        "creatureType": {
+          "14": "Дикий питомец"
+        },
+        "itemSocketColor": {
+          "16": "Гидравлическое / Коснувшееся Ша",
+          "32": "Зубчатое колесо"
+        },
+        "classes": {
+          "MONK": "Монах"
+        },
+        "races": {
+          "GOBLIN": "Гоблин",
+          "WORGEN": "Ворген",
+          "PANDAREN_NEUTRAL": "Пандарен",
+          "PANDAREN_ALLIANCE": "Пандарен (Альянс)",
+          "PANDAREN_HORDE": "Пандарен (Орда)"
+        },
+        "itemStatType": {
+          "35": "Устойчивость в PvP",
+          "49": "Рейтинг искусности",
+          "50": "Дополнительная броня",
+          "57": "PvP-сила"
+        }
+      },
+      "fieldHelp": {
+        "item_template": {
+          "scriptname": {
+            "title": "ScriptName (item_script_names)",
+            "description": "Имя C++-скрипта предмета, хранящееся в отдельной таблице item_script_names в SkyFire 5.4.8."
+          },
+          "verifiedbuild": {
+            "title": "WDBVerified",
+            "description": "Номер сборки клиента (столбец WDBVerified в SkyFire 5.4.8)."
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+id = "rift.engine-trinitycore-335a"
+publisher = "rift"
+verified = true
+name = "TrinityCore 3.3.5a Engine"
+version = "0.0.1"
+description = "Suporte ao TrinityCore para o World of Warcraft 3.3.5a (build 12340)."
+kind = "engine"
+
+[[contributes.engines]]
+spec = "engine.json"
+engine = "trinitycore-335a"
